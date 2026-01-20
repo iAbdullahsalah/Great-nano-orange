@@ -1,0 +1,8535 @@
+
+# 🚀 สุดยอด Nano Banana Pro Prompts
+
+[![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
+[![GitHub stars](https://img.shields.io/github/stars/YouMind-OpenLab/awesome-nano-banana-pro-prompts?style=social)](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+[![Update README](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/actions/workflows/update-readme.yml/badge.svg)](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/actions)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](docs/CONTRIBUTING.md)
+
+> 🎨 คอลเลกชันคำสั่งสร้างสรรค์สำหรับ Google Nano Banana Pro
+
+> 💡 **Note**: หากคุณสนใจคำสั่ง Gemini 3 โปรดดูที่เก็บอื่นของเราที่มีคำสั่งที่คัดเลือกมากกว่า 50 รายการ: https://github.com/YouMind-OpenLab/awesome-gemini-3-prompts
+
+> ⚠️ **ประกาศลิขสิทธิ์**: คำสั่งทั้งหมดรวบรวมจากชุมชนเพื่อการศึกษา หากคุณเชื่อว่าเนื้อหาใดละเมิดสิทธิ์ของคุณ โปรด [เปิดปัญหา](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/issues/new?template=bug-report.yml) และเราจะลบออกทันที
+
+---
+
+[![English](https://img.shields.io/badge/English-Click%20to%20View-lightgrey)](README.md) [![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Click%20to%20View-lightgrey)](README_zh.md) [![繁體中文](https://img.shields.io/badge/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-Click%20to%20View-lightgrey)](README_zh-TW.md) [![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-Click%20to%20View-lightgrey)](README_ja-JP.md) [![한국어](https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-Click%20to%20View-lightgrey)](README_ko-KR.md) [![ไทย](https://img.shields.io/badge/%E0%B9%84%E0%B8%97%E0%B8%A2-Current-brightgreen)](README_th-TH.md) [![Tiếng Việt](https://img.shields.io/badge/Ti%E1%BA%BFng%20Vi%E1%BB%87t-Click%20to%20View-lightgrey)](README_vi-VN.md) [![हिन्दी](https://img.shields.io/badge/%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80-Click%20to%20View-lightgrey)](README_hi-IN.md) [![Español](https://img.shields.io/badge/Espa%C3%B1ol-Click%20to%20View-lightgrey)](README_es-ES.md) [![Español (Latinoamérica)](https://img.shields.io/badge/Espa%C3%B1ol%20(Latinoam%C3%A9rica)-Click%20to%20View-lightgrey)](README_es-419.md) [![Deutsch](https://img.shields.io/badge/Deutsch-Click%20to%20View-lightgrey)](README_de-DE.md) [![Français](https://img.shields.io/badge/Fran%C3%A7ais-Click%20to%20View-lightgrey)](README_fr-FR.md) [![Italiano](https://img.shields.io/badge/Italiano-Click%20to%20View-lightgrey)](README_it-IT.md) [![Português (Brasil)](https://img.shields.io/badge/Portugu%C3%AAs%20(Brasil)-Click%20to%20View-lightgrey)](README_pt-BR.md) [![Português](https://img.shields.io/badge/Portugu%C3%AAs-Click%20to%20View-lightgrey)](README_pt-PT.md) [![Türkçe](https://img.shields.io/badge/T%C3%BCrk%C3%A7e-Click%20to%20View-lightgrey)](README_tr-TR.md)
+
+---
+
+## 🌐 ดูในแกลเลอรีเว็บ
+
+<div align="center">
+
+![Cover](public/images/nano-banana-pro-prompts-cover-en.png)
+
+</div>
+
+**[👉 เรียกดูใน YouMind Nano Banana Pro Gallery](https://youmind.com/th-TH/nano-banana-pro-prompts)**
+
+ทำไมต้องใช้แกลเลอรีของเรา?
+
+| Feature | GitHub README | แกลเลอรี youmind.com |
+|---------|--------------|---------------------|
+| 🎨 รูปแบบภาพ | รายการเชิงเส้น | กริด Masonry ที่สวยงาม |
+| 🔍 ค้นหา | Ctrl+F เท่านั้น | การค้นหาข้อความเต็มพร้อมตัวกรอง |
+| 🤖 สร้างด้วย AI คลิกเดียว | - | สร้างด้วย AI คลิกเดียว |
+| 📱 มือถือ | พื้นฐาน | ตอบสนองอย่างเต็มที่ |
+| 🏷️ หมวดหมู่ | - | เรียกดูตามหมวดหมู่ |
+
+
+### 🏷️ เรียกดูตามหมวดหมู่
+
+- **กรณีการใช้งาน**
+  - [โปรไฟล์ / รูปประจำตัว](https://youmind.com/th-TH/nano-banana-pro-prompts?categories=profile-avatar)
+  - [โพสต์บนโซเชียลมีเดีย](https://youmind.com/th-TH/nano-banana-pro-prompts?categories=social-media-post)
+  - [อินโฟกราฟิก / ภาพประกอบเพื่อการศึกษา](https://youmind.com/th-TH/nano-banana-pro-prompts?categories=infographic-edu-visual)
+  - [ภาพขนาดย่อของ YouTube](https://youmind.com/th-TH/nano-banana-pro-prompts?categories=youtube-thumbnail)
+  - [คอมิก / สตอรี่บอร์ด](https://youmind.com/th-TH/nano-banana-pro-prompts?categories=comic-storyboard)
+  - [การตลาดผลิตภัณฑ์](https://youmind.com/th-TH/nano-banana-pro-prompts?categories=product-marketing)
+  - [ภาพหลักสำหรับอีคอมเมิร์ซ](https://youmind.com/th-TH/nano-banana-pro-prompts?categories=ecommerce-main-image)
+  - [สินทรัพย์เกม](https://youmind.com/th-TH/nano-banana-pro-prompts?categories=game-asset)
+  - [โปสเตอร์ / ใบปลิว](https://youmind.com/th-TH/nano-banana-pro-prompts?categories=poster-flyer)
+  - [การออกแบบแอป / เว็บ](https://youmind.com/th-TH/nano-banana-pro-prompts?categories=app-web-design)
+- **สไตล์**
+  - [การถ่ายภาพ](https://youmind.com/th-TH/nano-banana-pro-prompts?categories=photography)
+  - [ภาพยนตร์ / ภาพนิ่งจากภาพยนตร์](https://youmind.com/th-TH/nano-banana-pro-prompts?categories=cinematic-film-still)
+  - [อนิเมะ / มังงะ](https://youmind.com/th-TH/nano-banana-pro-prompts?categories=anime-manga)
+  - [ภาพประกอบ](https://youmind.com/th-TH/nano-banana-pro-prompts?categories=illustration)
+  - [ภาพร่าง / ลายเส้น](https://youmind.com/th-TH/nano-banana-pro-prompts?categories=sketch-line-art)
+  - [การ์ตูน / นิยายภาพ](https://youmind.com/th-TH/nano-banana-pro-prompts?categories=comic-graphic-novel)
+  - [ภาพเรนเดอร์ 3 มิติ](https://youmind.com/th-TH/nano-banana-pro-prompts?categories=3d-render)
+  - [จิบิ / Q-Style](https://youmind.com/th-TH/nano-banana-pro-prompts?categories=chibi-q-style)
+  - [ไอโซเมตริก](https://youmind.com/th-TH/nano-banana-pro-prompts?categories=isometric)
+  - [พิกเซลอาร์ต](https://youmind.com/th-TH/nano-banana-pro-prompts?categories=pixel-art)
+  - [ภาพวาดสีน้ำมัน](https://youmind.com/th-TH/nano-banana-pro-prompts?categories=oil-painting)
+  - [สีน้ำ](https://youmind.com/th-TH/nano-banana-pro-prompts?categories=watercolor)
+  - [หมึก / สไตล์จีน](https://youmind.com/th-TH/nano-banana-pro-prompts?categories=ink-chinese-style)
+  - [ย้อนยุค / วินเทจ](https://youmind.com/th-TH/nano-banana-pro-prompts?categories=retro-vintage)
+  - [ไซเบอร์พังก์ / ไซไฟ](https://youmind.com/th-TH/nano-banana-pro-prompts?categories=cyberpunk-sci-fi)
+  - [มินิมอลลิสต์](https://youmind.com/th-TH/nano-banana-pro-prompts?categories=minimalism)
+- **เนื้อหาหลัก**
+  - [ภาพบุคคล / เซลฟี่](https://youmind.com/th-TH/nano-banana-pro-prompts?categories=portrait-selfie)
+  - [อินฟลูเอนเซอร์ / นางแบบ](https://youmind.com/th-TH/nano-banana-pro-prompts?categories=influencer-model)
+  - [ตัวละคร](https://youmind.com/th-TH/nano-banana-pro-prompts?categories=character)
+  - [กลุ่ม / คู่](https://youmind.com/th-TH/nano-banana-pro-prompts?categories=group-couple)
+  - [ผลิตภัณฑ์](https://youmind.com/th-TH/nano-banana-pro-prompts?categories=product)
+  - [อาหาร / เครื่องดื่ม](https://youmind.com/th-TH/nano-banana-pro-prompts?categories=food-drink)
+  - [ไอเทมแฟชั่น](https://youmind.com/th-TH/nano-banana-pro-prompts?categories=fashion-item)
+  - [สัตว์ / สิ่งมีชีวิต](https://youmind.com/th-TH/nano-banana-pro-prompts?categories=animal-creature)
+  - [ยานพาหนะ](https://youmind.com/th-TH/nano-banana-pro-prompts?categories=vehicle)
+  - [สถาปัตยกรรม / การตกแต่งภายใน](https://youmind.com/th-TH/nano-banana-pro-prompts?categories=architecture-interior)
+  - [ทิวทัศน์ / ธรรมชาติ](https://youmind.com/th-TH/nano-banana-pro-prompts?categories=landscape-nature)
+  - [ทิวทัศน์เมือง / ถนน](https://youmind.com/th-TH/nano-banana-pro-prompts?categories=cityscape-street)
+  - [แผนภาพ / แผนภูมิ](https://youmind.com/th-TH/nano-banana-pro-prompts?categories=diagram-chart)
+  - [ข้อความ / การจัดพิมพ์](https://youmind.com/th-TH/nano-banana-pro-prompts?categories=text-typography)
+  - [บทคัดย่อ / ความเป็นมา](https://youmind.com/th-TH/nano-banana-pro-prompts?categories=abstract-background)
+
+---
+
+## 📖 สารบัญ
+
+- [🌐 ดูในแกลเลอรีเว็บ](#-view-in-web-gallery)
+- [🤔 Nano Banana Pro คืออะไร?](#-what-is-nano-banana-pro)
+- [📊 สถิติ](#-statistics)
+- [🔥 คำสั่งแนะนำ](#-featured-prompts)
+- [📋 คำสั่งทั้งหมด](#-all-prompts)
+- [🤝 วิธีการมีส่วนร่วม](#-how-to-contribute)
+- [📄 ใบอนุญาต](#-license)
+- [🙏 กิตติกรรมประกาศ](#-acknowledgements)
+- [⭐ ประวัติดาว](#-star-history)
+
+---
+
+## 🤔 Nano Banana Pro คืออะไร?
+
+**Nano Banana Pro** เป็นโมเดล AI แบบหลายรูปแบบล่าสุดของ Google ที่มีคุณสมบัติดังนี้:
+
+- 🎯 **ความเข้าใจแบบหลายรูปแบบ** - ประมวลผลข้อความ รูปภาพ และวิดีโอ
+- 🎨 **การสร้างคุณภาพสูง** - จากสไตล์เหมือนจริงไปจนถึงศิลปะ
+- ⚡ **การทำซ้ำอย่างรวดเร็ว** - การแก้ไขและการเปลี่ยนแปลงอย่างรวดเร็ว
+- 🌈 **สไตล์ที่หลากหลาย** - จากศิลปะพิกเซลไปจนถึงภาพวาดสีน้ำมัน
+- 🔧 **การควบคุมที่แม่นยำ** - องค์ประกอบและแสงที่ละเอียด
+- 📐 **ฉากที่ซับซ้อน** - การเรนเดอร์หลายวัตถุ หลายตัวละคร
+
+📚 **เรียนรู้เพิ่มเติม**: [Nano Banana Pro: 10 กรณีจริง](https://youmind.com/blog/nano-banana-pro-10-real-cases)
+
+### 🚀 การรวม Raycast
+
+คำสั่งบางคำสั่งรองรับ **อาร์กิวเมนต์แบบไดนามิก** โดยใช้ไวยากรณ์ [Raycast Snippets](https://raycast.com/help/snippets) ค้นหาเครื่องหมาย 🚀 Raycast Friendly!
+
+**ตัวอย่าง:**
+```
+A quote card with "{argument name="quote" default="Stay hungry, stay foolish"}"
+by {argument name="author" default="Steve Jobs"}
+```
+
+เมื่อใช้ใน Raycast คุณสามารถแทนที่อาร์กิวเมนต์แบบไดนามิกเพื่อทำซ้ำอย่างรวดเร็ว!
+
+---
+
+## 📊 สถิติ
+
+<div align="center">
+
+| เมตริก | จำนวน |
+|--------|-------|
+| 📝 คำสั่งทั้งหมด | **6018** |
+| ⭐ แนะนำ | **10** |
+| 🔄 อัปเดตล่าสุด | **วันอังคารที่ 20 มกราคม พ.ศ. 2569 เวลา 20 นาฬิกา 38 นาที 09 วินาที UTC** |
+
+</div>
+
+---
+
+## 🔥 คำสั่งแนะนำ
+
+> ⭐ คัดเลือกโดยทีมของเราสำหรับคุณภาพและความคิดสร้างสรรค์ที่ยอดเยี่ยม
+
+### No. 1: การ์ดคำคมแนวนอนพร้อมรูปภาพบุคคลและปรับแต่งภาษาจีน/อังกฤษ
+
+![Language-ZH](https://img.shields.io/badge/Language-ZH-blue)
+![Featured](https://img.shields.io/badge/⭐-Featured-gold)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+ข้อความแจ้งสำหรับการสร้างการ์ดคำคมแนวนอนขนาดใหญ่ที่มีภาพบุคคลที่มีชื่อเสียงเป็นภาพประกอบ โดยมีพื้นหลังสีน้ำตาล ข้อความคำคมเป็นตัวอักษรแบบ serif สีทองอ่อน และการจัดวางที่ข้อความใช้พื้นที่สองในสามและภาพบุคคลใช้พื้นที่หนึ่งในสาม ข้อความคำคมและผู้เขียนสามารถปรับเปลี่ยนได้เพื่อนำไปใช้ซ้ำ
+
+#### 📝 คำสั่ง
+
+```
+การ์ดคำคมขนาดใหญ่ที่มีบุคคลที่มีชื่อเสียงเป็นภาพพื้นหลังสีน้ำตาล และใช้ฟอนต์แบบมีเชิงสีทองอ่อนสำหรับคำคม: “{argument name="famous_quote" default="Stay Hungry, Stay Foolish"}” และข้อความขนาดเล็กกว่า: “—{argument name="author" default="Steve Jobs"}” มีเครื่องหมายอัญประกาศขนาดใหญ่และดูละเอียดอ่อนอยู่หน้าข้อความ รูปภาพบุคคลอยู่ทางซ้าย ข้อความอยู่ทางขวา โดยข้อความกินพื้นที่สองในสามของภาพ และรูปภาพบุคคลกินพื้นที่หนึ่งในสาม พร้อมเอฟเฟกต์การไล่ระดับสีเล็กน้อยบนรูปภาพบุคคล
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1763886933714_5zqn1e_G6QBjQHbgAE3Yt_.jpg" width="700" alt="การ์ดคำคมแนวนอนพร้อมรูปภาพบุคคลและปรับแต่งภาษาจีน/อังกฤษ - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1763886938314_wbcfc7_G6QBiiracAInQ8z.jpg" width="700" alt="การ์ดคำคมแนวนอนพร้อมรูปภาพบุคคลและปรับแต่งภาษาจีน/อังกฤษ - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1763886941069_1d9ace_G6QBii_acAIRxKd.jpg" width="700" alt="การ์ดคำคมแนวนอนพร้อมรูปภาพบุคคลและปรับแต่งภาษาจีน/อังกฤษ - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1763886946388_nwahev_G6QBikOaEAAmYkO.jpg" width="700" alt="การ์ดคำคมแนวนอนพร้อมรูปภาพบุคคลและปรับแต่งภาษาจีน/อังกฤษ - Image 4">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Nicolechan](https://x.com/stark_nico99)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/stark_nico99/status/1991718646570426763)
+- **เผยแพร่เมื่อ:** 21 พฤศจิกายน 2568
+- **ภาษา:** zh
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=151)**
+
+---
+
+### No. 2: ภาพส่วนหัวสไตล์วาดด้วยมือจากรูปภาพ
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+![Featured](https://img.shields.io/badge/⭐-Featured-gold)
+
+#### 📖 คำอธิบาย
+
+ภาพส่วนหัวสไตล์วาดด้วยมือ เป็นรูปคนกำลังแนะนำ Nano Banana Pro
+
+#### 📝 คำสั่ง
+
+```
+สร้างบุคคลที่อัปโหลดใหม่ทั้งหมด
+ทำให้เป็นภาพส่วนหัวสำหรับบทความบันทึกย่อที่บุคคลนั้นแนะนำ “Nano Banana Pro”
+อัตราส่วนภาพ: แนวนอน 16:9
+สไตล์และสี: สไตล์เรียบง่าย วาดด้วยมือ ตัวเอียง พร้อมการไล่ระดับสีน้ำเงินและเขียว
+ข้อความชื่อเรื่อง: “คำอธิบายเชิงลึกเกี่ยวกับ AI ใหม่ของ Google ‘Nano Banana Pro’”
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1763885651870_4szbai_G6VZiROagAAqsIh.jpg" width="700" alt="ภาพส่วนหัวสไตล์วาดด้วยมือจากรูปภาพ - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1763885654537_qf6h9o_G6VZiRWaIAA_9x5.jpg" width="700" alt="ภาพส่วนหัวสไตล์วาดด้วยมือจากรูปภาพ - Image 2">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [セミナー講師専門AIコンシェルジュ｜工藤 晶](https://x.com/akirakudo_ai)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/akirakudo_ai/status/1992096860765561190)
+- **เผยแพร่เมื่อ:** 22 พฤศจิกายน 2568
+- **ภาษา:** ja
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=498)**
+
+---
+
+### No. 3: แผนที่สีน้ำของเยอรมนีพร้อมระบุชื่อรัฐ
+
+![Language-DE](https://img.shields.io/badge/Language-DE-blue)
+![Featured](https://img.shields.io/badge/⭐-Featured-gold)
+
+#### 📖 คำอธิบาย
+
+พรอมต์ภาษาเยอรมันสำหรับสร้างแผนที่ประเทศเยอรมนีสไตล์สีน้ำ โดยที่รัฐสหพันธ์ทั้งหมดมีป้ายกำกับด้วยปากกาลูกลื่น ซึ่งมีประโยชน์สำหรับแผนที่เพื่อการศึกษาหรือแผนที่สไตล์อินโฟกราฟิก
+
+#### 📝 คำสั่ง
+
+```
+สร้างแผนที่ประเทศเยอรมนีในสไตล์สีน้ำ โดยมีชื่อรัฐทั้งหมดกำกับด้วยปากกาลูกลื่น
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1763886061720_fzgqaq_G6RIeSZXgAA7cOf.jpg" width="700" alt="แผนที่สีน้ำของเยอรมนีพร้อมระบุชื่อรัฐ - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Florian Gallwitz](https://x.com/FlorianGallwitz)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/FlorianGallwitz/status/1991796624646091091)
+- **เผยแพร่เมื่อ:** 21 พฤศจิกายน 2568
+- **ภาษา:** de
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=380)**
+
+---
+
+### No. 4: พิเศษวันปีใหม่: ปริศนาสี่ช่องสำหรับอวยพรปี 2026
+
+![Language-ZH](https://img.shields.io/badge/Language-ZH-blue)
+![Featured](https://img.shields.io/badge/⭐-Featured-gold)
+
+#### 📖 คำอธิบาย
+
+ข้อความแจ้งแบบหลายช่องสำหรับ Nano Banana Pro โดยละเอียด สร้างภาพตัดปะแบบตาราง 2x2 ที่มีตัวละครหญิงคนเดียวในชุดและฉากที่แตกต่างกันสี่ชุด กำลังต่อจิ๊กซอว์ที่สะกดคำว่า '2026 New Year's Day Happy' อยู่ตรงกลาง ข้อความแจ้งระบุการคงลักษณะใบหน้า รายละเอียดเสื้อผ้า องค์ประกอบพื้นหลัง และพารามิเตอร์การถ่ายภาพที่แม่นยำสำหรับสไตล์นิตยสารแฟชั่น
+
+#### 📝 คำสั่ง
+
+```
+[ข้อสำคัญ: รักษาลักษณะใบหน้าให้แม่นยำ คงโครงสร้างใบหน้าเดิม ตัวละครในภาพต้องสอดคล้องกับภาพอ้างอิงที่อัปโหลดมาทั้งหมด] ภาพถ่ายสตูดิโอระดับไฮเอนด์ ขนาด 2x2 ตาราง แผงบนซ้าย (พื้นหลังสีกรมท่า): ตัวละครสวมชุดเดรสสีกรมท่าสไตล์เครื่องแบบ ประดับด้วยกระดุมสีทอง ผมดัดลอนวินเทจ พร้อมหมวกเบเรต์สีน้ำเงินและต่างหูมุก เธอถือชิ้นส่วนปริศนาขนาดใหญ่ (ชิ้นส่วนบนซ้าย มีตัวเลข "20" อยู่) ด้วยมือทั้งสองข้าง เคลื่อนเข้าหากึ่งกลางของเฟรม ดวงตาของเธอมุ่งความสนใจไปที่บริเวณปริศนาตรงกลาง สีหน้าจริงจัง พร้อมรอยยิ้มเล็กน้อย พื้นหลังมีลายทางสีกรมท่า สมอเรือ และข้อความ "Set Sail for the New Year" แผงบนขวา (พื้นหลังสีชมพูเชอร์รี่บลอสซัม): ผู้หญิงคนเดียวกันสวมชุดเดรสลูกไม้สีชมพู สร้อยคอมุก ทรงผมเจ้าหญิงพร้อมกิ๊บติดผมรูปดอกกุหลาบสีชมพูและต่างหูคริสตัล เธอถือชิ้นส่วนปริศนาบนขวา (มีตัวเลข "26" อยู่) ด้วยมือทั้งสองข้าง เคลื่อนเข้าหากึ่งกลางเพื่อเชื่อมต่อกับชิ้นส่วนบนซ้าย ดวงตาของเธอมองไปที่รอยต่อของปริศนา สีหน้ามุ่งมั่นและคาดหวัง และร่างกายเอนไปข้างหน้า พื้นหลังมีดอกซากุระสีชมพู ข้อความ "Beautiful Encounter" ผีเสื้อ และกลีบดอกไม้ แผงล่างซ้าย (พื้นหลังสีเขียวมิ้นต์): ผู้หญิงคนเดียวกันสวมชุดเดรสผ้าฝ้ายและผ้าลินินสีเขียวมิ้นต์ ในสไตล์ศิลปะ ผมยาวธรรมชาติ ผ้าคาดผมสีเขียว และต่างหูไม้ เธอถือชิ้นส่วนปริศนาล่างซ้าย (มีข้อความ "New Year's Day" อยู่) ด้วยมือทั้งสองข้าง เคลื่อนขึ้นไปเพื่อเชื่อมต่อกับชิ้นส่วนบนซ้าย ดวงตาของเธอมองไปที่ปริศนา สีหน้าจริงจัง และริมฝีปากเม้มเล็กน้อย พื้นหลังมีพืชสีเขียว ข้อความ "Hope Grows" ต้นอ่อน และใบไม้ แผงล่างขวา (พื้นหลังสีเหลืองมะนาว): ผู้หญิงคนเดียวกันสวมชุดเดรสสีเหลืองลายดอกทานตะวัน ผมเปียผูกโบว์สีเหลือง เธอดันชิ้นส่วนปริศนาล่างขวาชิ้นสุดท้าย (มีข้อความ "Happy" อยู่) เพื่อต่อปริศนาให้สมบูรณ์ ชิ้นส่วนทั้งสี่ชิ้นประกอบกันเป็นลวดลายที่สมบูรณ์แบบ "2026 New Year's Day Happy" ตรงกลางเฟรม เธอเงยหน้าขึ้นมองปริศนาที่ต่อเสร็จแล้ว ใบหน้าเปล่งประกายด้วยรอยยิ้มแห่งความสำเร็จและความสุข ตรงกลางเฟรมมีแสงสีทองและกระดาษโปรย พื้นหลังมีดวงอาทิตย์สีเหลือง ข้อความ "Complete Success" ใบหน้ายิ้ม และดอกทานตะวัน ชิ้นส่วนปริศนามาบรรจบกันจากสี่มุมเข้าสู่ศูนย์กลางเพื่อสร้างภาพที่สมบูรณ์ การแต่งหน้าชัดเจน แสงไฟวงแหวนสว่าง เลนส์ 85 มม. รูรับแสง f/1.8 การจัดองค์ประกอบสี่แผงพร้อมการโต้ตอบกับปริศนา สไตล์นิตยสารแฟชั่น
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1767455034932_ivuvu0_G9V-MszakAEAIBw.jpg" width="700" alt="พิเศษวันปีใหม่: ปริศนาสี่ช่องสำหรับอวยพรปี 2026 - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [松果先森](https://x.com/songguoxiansen)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/songguoxiansen/status/2005822648027091031)
+- **เผยแพร่เมื่อ:** 30 ธันวาคม 2568
+- **ภาษา:** zh
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=4031)**
+
+---
+
+### No. 5: เอกสารสิทธิบัตรโบราณสำหรับสิ่งประดิษฐ์
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Featured](https://img.shields.io/badge/⭐-Featured-gold)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+ข้อความแจ้งที่ออกแบบมาเพื่อสร้างภาพเอกสารสิทธิบัตรของสหรัฐอเมริกาแบบวินเทจจากปลายทศวรรษ 1800 โดยระบุรายละเอียดต่างๆ เช่น ภาพวาดทางเทคนิคที่แม่นยำ, คำอธิบายประกอบที่เขียนด้วยลายมือ, พื้นผิวของกระดาษที่เก่าแก่, รอยด่างจากเชื้อรา, ตราประทับนูน และตราประทับขี้ผึ้ง ซึ่งเหมาะสำหรับสุนทรียภาพทางประวัติศาสตร์หรือเอกสารเก่า
+
+#### 📝 คำสั่ง
+
+```
+เอกสารสิทธิบัตรเก่าแก่สำหรับ {argument name="invention" default="INVENTION"} ซึ่งจัดทำขึ้นตามแบบเอกสารที่ยื่นต่อสำนักงานสิทธิบัตรของสหรัฐอเมริกาในช่วงปลายทศวรรษ 1800 หน้านี้มีภาพวาดทางเทคนิคที่แม่นยำพร้อมตัวเลขกำกับ (รูปที่ 1, รูปที่ 2, รูปที่ 3) แสดงมุมมองด้านหน้า ด้านข้าง และแบบแยกชิ้นส่วน มีข้อความเขียนด้วยลายมือด้วยหมึกปากกาหมึกซึมบรรยายกลไกต่างๆ กระดาษเป็นสีงาช้างเก่าแก่ มีรอยด่างจากเชื้อรา และรอยพับจางๆ ตรารับรองนูนและตราประทับขี้ผึ้งสีแดงปรากฏอยู่ที่มุมด้านหนึ่ง มีลายเซ็นของนักประดิษฐ์และวันที่ปรากฏอยู่ด้านล่าง ภาพรวมทั้งหมดให้ความรู้สึกเหมือนเอกสารเก่าที่ถูกค้นพบใหม่ ซึ่งดูน่าเชื่อถือ มีคุณค่าทางประวัติศาสตร์ และมีความลึกลับเล็กน้อย
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1766940094520_1mg5pd_G8_m2ZVWEAAMG7y.jpg" width="700" alt="เอกสารสิทธิบัตรโบราณสำหรับสิ่งประดิษฐ์ - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1766940095035_8t8iil_G8_mW4FWwAEwERE.jpg" width="700" alt="เอกสารสิทธิบัตรโบราณสำหรับสิ่งประดิษฐ์ - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1766940095188_kt8ksq_G8_m_7hWoAAw19u.jpg" width="700" alt="เอกสารสิทธิบัตรโบราณสำหรับสิ่งประดิษฐ์ - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1766940096864_fhv4oo_G8_nePrXUAAHvgn.jpg" width="700" alt="เอกสารสิทธิบัตรโบราณสำหรับสิ่งประดิษฐ์ - Image 4">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Alexandra Aisling](https://x.com/AllaAisling)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/AllaAisling/status/2004212035333365763)
+- **เผยแพร่เมื่อ:** 25 ธันวาคม 2568
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=3438)**
+
+---
+
+### No. 6: สรุปข่าว AI สไตล์กระดานดำ
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+![Featured](https://img.shields.io/badge/⭐-Featured-gold)
+
+#### 📖 คำอธิบาย
+
+ข้อความแจ้งภาษาญี่ปุ่นสำหรับเปลี่ยนเนื้อหาข่าว AI ให้เป็นแผนภาพกระดานดำสไตล์ครูที่วาดด้วยมือพร้อมคำอธิบาย
+
+#### 📝 คำสั่ง
+
+```
+จากเนื้อหาต่อไปนี้ ให้สรุปข่าวในรูปแบบกระดานดำ ลายมือเขียน และแบ่งเนื้อหาออกเป็นส่วน ๆ พร้อมแผนภาพและคำอธิบายที่เข้าใจง่าย ราวกับว่าครูเป็นผู้เขียน
+—-
+ผลการค้นหาจาก Grok
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1763885620059_vzaj75_G6WfVvIbAAEgvYg.jpg" width="700" alt="สรุปข่าว AI สไตล์กระดานดำ - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1763885622901_pk1vka_G6P2CkracAINIfP.jpg" width="700" alt="สรุปข่าว AI สไตล์กระดานดำ - Image 2">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [ひでもん | AI開発@ニュース発信](https://x.com/okknews)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/okknews/status/1992173611520868372)
+- **เผยแพร่เมื่อ:** 22 พฤศจิกายน 2568
+- **ภาษา:** ja
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=509)**
+
+---
+
+### No. 7: พรอมต์ไดอะแกรม 'Swamp' สำหรับการพัฒนา AI Agent
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+![Featured](https://img.shields.io/badge/⭐-Featured-gold)
+
+#### 📖 คำอธิบาย
+
+คำสั่งแบบ JSON โดยละเอียดสำหรับ Nano Banana Pro เพื่อสร้างไดอะแกรม "Swamp" (รูปแบบมีมยอดนิยมบนอินเทอร์เน็ต) ที่แสดงให้เห็นถึงวงจรการติดอยู่ในวังวนของการพัฒนา AI Agent คำสั่งนี้จะกำหนดโครงสร้างของไดอะแกรม สไตล์ (เรียบง่าย น่ารัก แบบบทบรรณาธิการ) เค้าโครง (เส้นทางนำเข้าตรงๆ ที่นำไปสู่วงวนตามเข็มนาฬิกา) และโหนดเฉพาะพร้อมตัวละคร ภาพ และคำพูด/ความคิด
+
+#### 📝 คำสั่ง
+
+```
+diagram:
+  title: "วงจรการพัฒนา Generative AI Agent ที่ติดหล่ม"
+  style:
+    character: "simple_editorial_cute"
+    tone: "light_like_original"
+    line: "soft_round"
+    shading: "flat_minimal"
+    palette: "muted_editorial"
+    background: "light_beige_or_white"
+
+  rule:
+    first_character_only: "มีเพียงคนแรกเท่านั้นที่แตกต่างกัน"
+    others_same_character: "คนอื่นๆ ทั้งหมดเป็นคนเดียวกัน"
+    anxiety_requires_tech_terms: true
+    dialogue_tone: "คงสำนวนสั้นๆ เบาๆ ของไดอะแกรมต้นฉบับไว้"
+
+layout:
+  intro_track: "ส่วนบนเป็นเส้นตรง (จากซ้ายไปขวา) จากนั้นจะลดระดับลงเพื่อเชื่อมกับวงจร"
+  loop_track: "จัดเรียงเป็นวงกลม โดยมีลูกศรโค้งตามเข็มนาฬิกาไปตามเส้นรอบวง"
+
+nodes:
+  # ===== Upper Section: Straight Introduction =====
+  - id: A
+    zone: "intro"
+    position: "upper_left"
+    actor: "คนอื่น (วิศวกรอาวุโส)"
+    visual: "กำลังชี้ไปที่แล็ปท็อป"
+    item: "หน้าจอเดโม AI Agent"
+    says: "มันจะทำให้คุณมีความสุข"
+    arrow_to: { id: B, shape: "straight", direction: "right" }
+
+  - id: B
+    zone: "intro"
+    position: "upper_center"
+    actor: "ตัวเอก (คนเดียวกัน)"
+    visual: "โบกมือเบาๆ"
+    says: "แม้แต่ Agent ง่ายๆ..."
+    arrow_to: { id: C, shape: "straight", direction: "right" }
+
+  - id: C
+    zone: "intro"
+    position: "upper_right"
+    actor: "ตัวเอก (คนเดียวกัน)"
+    visual: "กำลังรันโค้ดตัวอย่าง"
+    item: "ตัวอย่าง LangChain / CrewAI"
+    arrow_to: { id: D, shape: "straight", direction: "down" }
+
+  # ===== D: Awakening Point =====
+  - id: D
+    zone: "connector"
+    position: "right_outer_before_loop"
+    actor: "ตัวเอก (คนเดียวกัน)"
+    visual:
+      face: "ตาเบิกกว้าง (น่ารัก)"
+      effect: "เส้นประกายความคิดเล็กๆ"
+      posture: "โน้มตัวไปข้างหน้า"
+    state: "ตื่นตัว"
+    says: "Agent นี่มันบ้าไปแล้ว..."
+    micro_text: "(ตื่นตัวตรงนี้)"
+    arrow_to:
+      id: E
+      shape: "gentle_curve"
+      direction: "down_into_ring"
+
+  # ===== Loop Start (Must rotate from here) =====
+  - id: E
+    zone: "loop"
+    position: "loop_right_upper"
+    actor: "ตัวเอก (คนเดียวกัน)"
+    visual: "กุมหัว (น่ารัก)"
+    state: "เริ่มวิตกกังวล/หงุดหงิด"
+    says: "หงุดหงิด"
+    thought_terms:
+      - "Prompt Design"
+      - "Tool Selection"
+      - "Memory Design"
+    thought_text: "มันไม่ทำงานตามที่ตั้งใจไว้..."
+    arrow_to: { id: F, shape: "curved_along_ring", direction: "clockwise" }
+
+  - id: F
+    zone: "loop"
+    position: "loop_right_lower"
+    actor: "ตัวเอก (คนเดียวกัน)"
+    visual: "ล้อมรอบด้วยโค้ดและ Log"
+    state: "ความหงุดหงิดเข้าครอบงำ"
+    says: "อยู่ในสภาวะหงุดหงิด"
+    callout: "วนลูป! หลุด! หลอน!"
+    thought_terms:
+      - "RAG"
+      - "Function Calling"
+      - "Tool-Use"
+    arrow_to: { id: G, shape: "curved_along_ring", direction: "clockwise" }
+
+  - id: G
+    zone: "loop"
+    position: "loop_bottom"
+    actor: "ตัวเอก (คนเดียวกัน)"
+    visual: "เต็มไปด้วย Sticky Note และไดอะแกรม"
+    says: "ร่างกายค่อยๆ พัฒนาความทนทาน และการใช้งานก็เพิ่มขึ้น"
+    items:
+      - "Agent Architecture Diagram"
+      - "Role Assignment Memo"
+      - "State Transition Flow"
+    arrow_to: { id: H, shape: "curved_along_ring", direction: "clockwise" }
+
+  - id: H
+    zone: "loop"
+    position: "loop_left_lower"
+    actor: "ตัวเอก (คนเดียวกัน)"
+    visual: "ทำงานได้ดี ยกกำปั้นเล็กน้อย"
+    state: "ความพึงพอใจชั่วคราว"
+    says: "ความปรารถนาได้รับการตอบสนองชั่วคราว"
+    arrow_to: { id: I, shape: "curved_along_ring", direction: "clockwise" }
+
+  - id: I
+    zone: "loop"
+    position: "loop_left_upper"
+    actor: "ตัวเอก (คนเดียวกัน)"
+    visual: "กำลังคิดอีกครั้ง"
+    state: "หมกมุ่น/ความคิดครอบงำ"
+    says: "กำลังคิดถึง Agent"
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1766667407596_i77nzi_G8ybmHWagAUO-CF.jpg" width="700" alt="พรอมต์ไดอะแกรม 'Swamp' สำหรับการพัฒนา AI Agent - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Studio Veco|日本一ダサい画像を生成する人](https://x.com/studio_veco)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/studio_veco/status/2003147059298443496)
+- **เผยแพร่เมื่อ:** 22 ธันวาคม 2568
+- **ภาษา:** ja
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=3132)**
+
+---
+
+### No. 8: สมุดบันทึกความฝัน Kirby เป่าฟองสบู่
+
+![Language-ZH](https://img.shields.io/badge/Language-ZH-blue)
+![Featured](https://img.shields.io/badge/⭐-Featured-gold)
+
+#### 📖 คำอธิบาย
+
+ภาพน่ารัก ๆ สำหรับภาพประกอบสไตล์ไดอารี่ชวนฝันของ Kirby สีชมพูกำลังนอนหลับอยู่บนดวงดาว เป่าฟองสบู่สีรุ้งท่ามกลางเมฆสีพาสเทลและลูกกวาด
+
+#### 📝 คำสั่ง
+
+```
+สมุดบันทึกความฝัน คิรบี้ สีชมพู นอนหลับอยู่บนดวงดาว กำลังเป่าฟองสบู่สีรุ้งออกจากปาก โทนสีมาการองละมุน สติกเกอร์รูปเมฆและลูกกวาด รายละเอียดระยิบระยับคล้ายสีเทียน ชวนฝันและหวานละมุน
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1763886710060_ndpy3q_G6RHoGna4AArBDN.jpg" width="700" alt="สมุดบันทึกความฝัน Kirby เป่าฟองสบู่ - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [松果先森](https://x.com/songguoxiansen)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/songguoxiansen/status/1991795708308189668)
+- **เผยแพร่เมื่อ:** 21 พฤศจิกายน 2568
+- **ภาษา:** zh
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=217)**
+
+---
+
+### No. 9: ฉากห้องโอตาคุแบบเซลฟี่หน้ากระจกที่มีรายละเอียด
+
+![Language-ZH](https://img.shields.io/badge/Language-ZH-blue)
+![Featured](https://img.shields.io/badge/⭐-Featured-gold)
+
+#### 📖 คำอธิบาย
+
+คำสั่ง Nano Banana ที่ละเอียดมาก ๆ สำหรับภาพเซลฟี่หน้ากระจกของผู้หญิงในมุมคอมพิวเตอร์โอตาคุโทนสีฟ้า พร้อมรายละเอียดสเปกตัวละคร สภาพแวดล้อม แสง กล้อง และคำสั่งเชิงลบอย่างครบถ้วน
+
+#### 📝 คำสั่ง
+
+```
+### ฉาก
+เซลฟี่หน้ากระจกในมุมคอมพิวเตอร์สไตล์โอตาคุ โทนสีฟ้า
+
+### ตัวแบบ
+* การแสดงออกทางเพศ: หญิง
+* อายุ: ประมาณ 25 ปี
+* เชื้อชาติ: เอเชียตะวันออก
+* รูปร่าง: ผอมเพรียว มีเอวคอด สัดส่วนร่างกายเป็นธรรมชาติ
+* สีผิว: โทนกลางอ่อน
+* ทรงผม:
+    * ความยาว: ผมยาวถึงเอว
+    * สไตล์: ผมตรงปลายงอนเล็กน้อย
+    * สี: น้ำตาลกลาง
+* ท่าโพส:
+    * ท่ายืน: ยืนในท่า contrapposto เล็กน้อย
+    * มือขวา: ถือสมาร์ทโฟนบังหน้า (ปกปิดตัวตน)
+    * แขนซ้าย: ห้อยลงข้างลำตัวอย่างเป็นธรรมชาติ
+    * ลำตัว: เอนตัวไปด้านหลังเล็กน้อย เผยให้เห็นเอวและหน้าท้อง
+* เครื่องแต่งกาย:
+    * เสื้อ: เสื้อคาร์ดิแกนถักครอปสีฟ้าอ่อน ติดกระดุมสองเม็ดบนสุด มองเห็นบราสไตล์ฝรั่งเศสสีฟ้าจางๆ
+    * กางเกง: กางเกงยีนส์ขาสั้นมาก มีโบว์ริบบิ้นผ้าซาตินสีฟ้าผูกอยู่ข้างสะโพกแต่ละข้าง
+    * ถุงเท้า: ถุงเท้าเหนือเข่าลายขวางสีฟ้าสลับขาว
+    * เครื่องประดับ: เคสโทรศัพท์มาสคอตน่ารักสีฟ้า
+
+### สภาพแวดล้อม
+* คำอธิบาย: มุมคอมพิวเตอร์ในห้องนอนมองผ่านกระจกติดผนัง
+* เฟอร์นิเจอร์:
+    * โต๊ะสีขาว
+    * จอภาพเดี่ยวแสดงภาพพื้นหลังสีฟ้าอ่อน (ไม่มีข้อความที่อ่านได้)
+    * คีย์บอร์ดเชิงกลพร้อมปุ่มกดสีขาววางอยู่บนแผ่นรองเมาส์สีฟ้า
+    * เมาส์วางอยู่บนแผ่นรองเมาส์สีฟ้าขนาดเล็ก
+    * เคสคอมพิวเตอร์ตั้งอยู่ทางด้านขวาพร้อมไฟเคสสีฟ้า
+    * ฟิกเกอร์อนิเมะสามตัววางอยู่บนหรือใกล้เคสคอมพิวเตอร์
+    * โปสเตอร์รูปเจดีย์บนผนัง
+    * โคมไฟตั้งโต๊ะรูปแมวที่มีการเน้นสีฟ้า
+    * แก้วน้ำใส
+    * ต้นไม้ใบเขียวสูงข้างหน้าต่าง (ทางด้านซ้ายของเฟรม)
+* การเปลี่ยนสี: แทนที่องค์ประกอบสีชมพูทั้งหมด (เสื้อผ้าและการตกแต่งห้อง) ด้วยโทนสีฟ้า (ตั้งแต่สีฟ้าอ่อนไปจนถึงสีฟ้าคราม/สีฟ้าอมม่วง)
+
+### แสง
+* แหล่งกำเนิดแสง: แสงธรรมชาติจากหน้าต่างบานใหญ่ทางด้านซ้ายของกล้อง ผ่านผ้าม่านโปร่งแสง
+* คุณภาพแสง: แสงนุ่มนวล กระจาย
+* สมดุลแสงขาว (K): 5200
+
+### กล้อง
+* โหมด: กล้องหลังสมาร์ทโฟนถ่ายผ่านกระจก (ไม่มีโหมดภาพบุคคล/โบเก้)
+* ทางยาวโฟกัสเทียบเท่า (มม.): 26
+* ระยะห่าง (ม.):
+    * ตัวแบบถึงกระจก: 0.6
+    * กล้องถึงกระจก: 0.5
+* การเปิดรับแสง:
+    * รูรับแสง (f): 1.8
+    * ISO: 100
+    * ความเร็วชัตเตอร์ (s): 0.01
+    * การชดเชยแสง (EV): -0.3
+* โฟกัส: โฟกัสที่ลำตัวและกางเกงขาสั้นในภาพสะท้อนจากกระจก
+* ระยะชัดลึก: ระยะชัดลึกตามธรรมชาติของสมาร์ทโฟน พื้นหลังมองเห็นได้ชัดเจนโดยไม่มีการเบลอเทียม
+* องค์ประกอบภาพ:
+    * อัตราส่วนภาพ: 1:1
+    * การครอป: ตั้งแต่ศีรษะถึงกลางต้นขา; รวมโต๊ะ จอภาพ เคสคอมพิวเตอร์ และต้นไม้ในเฟรม
+    * มุม: มุมสูงเล็กน้อยจากมุมมองของกระจก
+    * หมายเหตุองค์ประกอบภาพ: ให้ตัวแบบอยู่ตรงกลาง เพื่อหลีกเลี่ยงการบิดเบี้ยวของขอบภาพมุมกว้าง ให้เธอยืนห่างออกไปเล็กน้อยแล้วค่อยครอปเป็นสี่เหลี่ยมในภายหลัง
+
+### ข้อความเชิงลบ
+* การปรากฏของสีชมพู/ม่วงแดงทุกที่
+* ฟิลเตอร์ความงาม/ผิวที่เรียบเนียนเกินไป; ผิวที่ไม่มีรูขุมขน
+* กายวิภาคที่เกินจริงหรือบิดเบี้ยว
+* NSFW, ผ้าโปร่งแสง, ความผิดพลาดของเครื่องแต่งกาย
+* โลโก้, ชื่อแบรนด์, หรือข้อความส่วนติดต่อผู้ใช้ที่อ่านได้
+* การเบลอโหมดภาพบุคคลปลอม, ความรู้สึกแบบ CGI/ภาพประกอบ
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1763889946850_689z0h_G23i3sJW0AASGUw.jpg" width="700" alt="ฉากห้องโอตาคุแบบเซลฟี่หน้ากระจกที่มีรายละเอียด - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [宝玉](https://x.com/dotey)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/dotey/status/1976485558319722711)
+- **เผยแพร่เมื่อ:** 10 ตุลาคม 2568
+- **ภาษา:** zh
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=553)**
+
+---
+
+### No. 10: ภาพอุกิโยเอะสมัยเอโดะที่ตีความฉากสมัยใหม่ขึ้นมาใหม่
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Featured](https://img.shields.io/badge/⭐-Featured-gold)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+คำสั่งภาพที่มีโครงสร้างสูงเพื่อแสดงฉากในยุคปัจจุบันที่ถูกสร้างสรรค์ใหม่ให้เป็นภาพพิมพ์แกะไม้แบบอุคิโยเอะของญี่ปุ่นในยุคเอโดะ พร้อมคำแนะนำโดยละเอียดเกี่ยวกับเทคโนโลยีที่ผิดยุคสมัย องค์ประกอบ พื้นผิว และสี
+
+#### 📝 คำสั่ง
+
+```
+ภาพพิมพ์แกะไม้แบบอุคิโยเอะ (Ukiyo-e) สมัยเอโดะของญี่ปุ่น ให้ความรู้สึกเหมือนเป็นการร่วมมือกันอย่างเหนือจริงระหว่างปรมาจารย์อย่างโฮกูไซ (Hokusai) และฮิโรชิเงะ (Hiroshige) ที่นำเทคโนโลยีสมัยใหม่มาตีความใหม่ผ่านมุมมองแบบโบราณ
+
+**ฉาก:** {argument name="modern scene" default="สี่แยกชิบูย่าที่พลุกพล่าน"}
+
+**ตรรกะการแปลงโฉมแบบเอโดะ:**
+ตัวละครสวมชุดกิโมโนสมัยเอโดะ แต่ทำกิจกรรมที่ทันสมัย เทคโนโลยีทั้งหมดถูกแปลงเป็นสิ่งของแบบเอโดะที่เหนือจริง:
+*   สมาร์ทโฟนกลายเป็นม้วนกระดาษเรืองแสงที่มีภาพประกอบที่ผู้คนกำลังตั้งใจอ่าน
+*   สถานีรถไฟใต้ดินและรถไฟกลายเป็นตู้รถไฟตะขาบไม้ขนาดใหญ่ที่เคลื่อนที่ไปตามฝูงชน
+*   ตึกระฟ้าถูกจินตนาการใหม่เป็นเจดีย์ไม้สูงตระหง่านที่ทอดยาวขึ้นไปบนเมฆที่น่าทึ่ง
+*   หุ่นยนต์และเมชาปรากฏเป็นโกเลมไม้แกะสลักขนาดใหญ่ที่สวมเกราะ
+
+องค์ประกอบภาพใช้มุมมองแบบแบนราบพร้อมเส้นขอบหมึกแกะสลักด้วยมือที่หนาและชัดเจน พื้นหลังมีลวดลายคลื่นอุคิโยเอะที่จัดจ้านและเมฆหมุนวนที่น่าทึ่ง โดยมีภูเขาไฟฟูจิอยู่ไกลๆ ที่ขอบฟ้า
+
+ภาพต้องดูเหมือนเป็นภาพพิมพ์จริง ไม่ใช่ภาพวาดดิจิทัล
+*   พื้นผิว: มีลายไม้ที่ชัดเจนและเส้นใยกระดาษหยาบตลอดทั้งภาพ
+*   ความไม่สมบูรณ์ของการพิมพ์: มีรอยหมึกซึมให้เห็น จำลองการพิมพ์ด้วยมือโดยมีสีเหลื่อมกันเล็กน้อยเพื่อความสมจริง
+*   โทนสี: จำกัดเฉพาะสีจากแร่ธาตุแบบดั้งเดิมอย่างเคร่งครัด โดยเน้นการใช้สีน้ำเงินปรัสเซียน สีแดงชาด และสีเหลืองโอเคอร์หม่น
+*   แสง: แสงนุ่มนวล แบนราบ ไม่มีเงา และไม่มีการไล่ระดับสีแบบดิจิทัล
+
+อัตราส่วนภาพเป็นโปสเตอร์แนวตั้ง 3:4 ใส่ตัวอักษรญี่ปุ่นแนวตั้งที่อธิบายฉากและตราประทับศิลปินสีแดงแบบดั้งเดิมที่มุมหนึ่ง
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1764915832381_renotr_G7FuPlzbYAAsuo2.jpg" width="700" alt="ภาพอุกิโยเอะสมัยเอโดะที่ตีความฉากสมัยใหม่ขึ้นมาใหม่ - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [VoxcatAI](https://x.com/VoxcatAI)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/VoxcatAI/status/1995497350543110411)
+- **เผยแพร่เมื่อ:** 1 ธันวาคม 2568
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=811)**
+
+---
+
+## 📋 คำสั่งทั้งหมด
+
+> 📝 เรียงตามวันที่เผยแพร่ (ใหม่ล่าสุดก่อน)
+
+### No. 1: โปรไฟล์ / รูปประจำตัว - ภาพถ่ายบุคคลครึ่งตัวด้านข้างแบบสตูดิโอขาวดำ
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+พรอมต์ Nano Banana Pro แบบกระชับ สำหรับภาพถ่ายสตูดิโอขาวดำที่สมจริงเป็นพิเศษของชายหนุ่มในมุมด้านข้าง โดยใช้ภาพอ้างอิงที่แนบมา และระบุขนาดและจำนวนผลลัพธ์
+
+#### 📝 คำสั่ง
+
+```
+{
+  "Use the attached image of the person as reference. Hyper-realistic black and white studio portrait of the young man in side profile, natural hair gently falling around his face. Strong rim light accentuating his jawline and nose, dark minimalist background. Expression thoughtful and serene, cinematic lighting creating dramatic contrast and fine photographic detail.",
+  "size": "{argument name=\"image size\" default=\"1024x1024\"}",
+  "n": {argument name=\"number of images\" default=\"1\"}
+}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1764909188004_owsg5r_G6fQALWbMAAa0C-.jpg" width="600" alt="โปรไฟล์ / รูปประจำตัว - ภาพถ่ายบุคคลครึ่งตัวด้านข้างแบบสตูดิโอขาวดำ - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [K](https://x.com/ChillaiKalan__)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/ChillaiKalan__/status/1992790080503902651)
+- **เผยแพร่เมื่อ:** 24 พฤศจิกายน 2568
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=778)**
+
+---
+
+### No. 2: โปรไฟล์ / รูปประจำตัว - ภาพถ่ายสแนปช็อตศูนย์อาหารห้างสรรพสินค้า Sony CyberShot ปี 2005
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+ภาพพรอมต์ที่สร้างภาพถ่ายฟู้ดคอร์ทในห้างสรรพสินค้าด้วยกล้องดิจิทัลยุคแรก ๆ ที่มีวัยรุ่น แฟลชจ้า ตราประทับวันที่ และสุนทรียภาพแบบ Myspace
+
+#### 📝 คำสั่ง
+
+```
+ภาพถ่ายดิจิทัลความละเอียดต่ำที่ถ่ายด้วยกล้อง Sony CyberShot ปี 2005 กลุ่มวัยรุ่นกำลังสังสรรค์กันอยู่ในศูนย์อาหารของห้างสรรพสินค้า แฟลชจากกล้องที่สว่างจ้ามากจนส่วนที่สว่างที่สุดของภาพดูขาวโพลน มีจุดรบกวนดิจิทัลในส่วนที่เป็นเงา พื้นผิวของผิวหนังดูมันวาวเล็กน้อยเนื่องจากการประมวลผลแบบดิจิทัลในยุคแรก มีการประทับวันที่สีส้มปรากฏขึ้นที่มุมขวาล่างระบุว่า "{argument name="date stamp in english" default="04/12/2005"}" ถ่ายแบบไม่ตั้งใจ มุมกล้องดูแปลก ๆ ให้ความรู้สึกเหมือนภาพถ่ายใน Myspace
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1764909293283_f5655t_G7QK4bqbsAEzqlB.jpg" width="600" alt="โปรไฟล์ / รูปประจำตัว - ภาพถ่ายสแนปช็อตศูนย์อาหารห้างสรรพสินค้า Sony CyberShot ปี 2005 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1764909295848_nioupc_G7QK4b-acAA2_c9.jpg" width="600" alt="โปรไฟล์ / รูปประจำตัว - ภาพถ่ายสแนปช็อตศูนย์อาหารห้างสรรพสินค้า Sony CyberShot ปี 2005 - Image 2">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Marky @ Easy-Peasy.AI](https://x.com/easy_peasy_ai)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/easy_peasy_ai/status/1996232508162310472)
+- **เผยแพร่เมื่อ:** 3 ธันวาคม 2568
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=747)**
+
+---
+
+### No. 3: โปรไฟล์ / รูปประจำตัว - ภาพบุคคลสไตล์บรรณาธิการ: แฟลชเซลฟี่ในยามค่ำคืน
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+JSON prompt ที่มีความเฉพาะเจาะจงสูงสำหรับการสร้างภาพเซลฟี่พอร์ตเทรตระยะใกล้ที่สมจริงเป็นพิเศษ ถ่ายในเวลากลางคืนโดยใช้แฟลชโทรศัพท์โดยตรง เพื่อให้ได้ลุคที่ดูเป็นธรรมชาติแต่เหมือนภาพจากนิตยสาร โดยกำหนดให้มีการล็อกอัตลักษณ์ใบหน้าอย่างเคร่งครัด รายละเอียดรูปลักษณ์ของแบบ (ผมดำสนิท, โซ่ไข่มุกประดับศีรษะ) และระบุแสงและพื้นหลัง (เลานจ์สลัว, โบเก้ไฮไลท์)
+
+#### 📝 คำสั่ง
+
+```
+{
+  "generation_request": {
+    "meta_data": {
+      "tool": "NanoBanana Pro",
+      "task_type": "photoreal_selfie_flash_nightlife_editorial",
+      "version": "v1.0_PEARL_HEADCHAIN_SELFIE_FLASH_NO_AI_LOOK_NO_TEXT",
+      "priority": "highest"
+    },
+
+    "references": {
+      "reference_image_1": {
+        "source": "UPLOAD_REFERENCE_IMAGE (OPTIONAL)",
+        "purpose": "FACE_IDENTITY_AND_GLAM_STYLE_LOCK",
+        "strict_lock": true,
+        "face_similarity_priority": "MAX",
+        "no_identity_blending": true,
+        "no_beautify": true,
+        "no_age_shift": true,
+        "preserve_skin_texture": true,
+        "preserve_facial_proportions": true,
+        "preserve_expression": true
+      }
+    },
+
+    "output_settings": {
+      "aspect_ratio": "4:5",
+      "orientation": "portrait",
+      "resolution_target": "ultra_high_res",
+      "render_style": "flash_candid_editorial",
+      "sharpness": "flash_crisp_face_soft_background",
+      "film_grain": "subtle_35mm",
+      "color_grade": "warm_night_flash_neutral_skin",
+      "dynamic_range": "natural_not_hdr",
+      "skin_rendering": "real_texture_editorial_finish"
+    },
+
+    "creative_prompt": {
+      "scene_summary": "ภาพเซลฟี่โคลสอัพที่สมจริงเป็นพิเศษในเวลากลางคืนพร้อมแฟลชโทรศัพท์โดยตรง หญิงสาวสวยสง่าผมยาวตรงสีดำสนิทมองกล้องด้วยสีหน้ามั่นใจและแอบงอนเล็กน้อย เธอสวมเครื่องประดับศีรษะไข่มุกและคริสตัลที่สลับซับซ้อน (ลายตาข่าย) คลุมแนวไรผมพร้อมจี้ห้อยเล็กๆ และต่างหูไข่มุกยาว ชุดเป็นเดรสคล้องคอผ้าชิมเมอร์สีงาช้างที่หรูหรา ปกปิดพอประมาณพร้อมรอยพับผ้าที่สมจริง ภาพรวมคือความหรูหราของชีวิตกลางคืน ถ่ายแบบ candid แต่ดูเป็นงาน editorial ด้วยผิวที่สะอาดและโครงสร้างใบหน้าที่สมบูรณ์แบบ",
+
+      "environment": {
+        "location": "เลานจ์ในร่ม-กลางแจ้งที่สลัว / ทางเข้าวิลล่าในเวลากลางคืน",
+        "background": "คานไม้สีเข้ม, แสงไฟสลัวๆ จากไฟตกแต่ง, ระยะชัดตื้น, โบเก้ไฮไลท์",
+        "lighting": "แฟลชโทรศัพท์โดยตรงเป็นแสงหลัก, แสงเติมจากสภาพแวดล้อมน้อยที่สุด, แสงสะท้อนที่สมจริงบนไข่มุก"
+      },
+
+      "subject": {
+        "appearance": {
+          "hair": "ผมยาวตรงสีดำ, เงางามแต่เป็นธรรมชาติ, เห็นเส้นผมชัดเจน, ไม่ดูเหมือนแว็กซ์",
+          "makeup": "แต่งหน้าแบบซอฟต์แกลม, อายไลเนอร์คมกริบ, คิ้วคมชัด, บลัชออนบางเบา, ลิปสติกนู้ดเงางาม, รูขุมขนที่สมจริง",
+          "skin": "ผิวที่มีพื้นผิวจริง, ไม่มีการปรับให้เรียบ, ไม่ดูเหมือนพลาสติก"
+        },
+        "accessories": {
+          "headpiece": "เครื่องประดับศีรษะไข่มุกและคริสตัลลายตาข่าย, ลายตาข่ายสมมาตรพาดผ่านด้านบนศีรษะ, จี้ไข่มุกเล็กๆ ห้อยลงมาที่หน้าผากและด้านข้าง, ประกายระยิบระยับที่สมจริง",
+          "earrings": "ต่างหูไข่มุกยาว, สง่างาม, แสงสะท้อนที่สมจริง"
+        },
+        "wardrobe": {
+          "dress": "เดรสคล้องคอผ้าชิมเมอร์สีงาช้าง, คอเสื้อที่สง่างาม, ปกปิดพอประมาณ, การทิ้งตัวของผ้าที่สมจริงและประกายระยิบระยับเล็กๆ"
+        },
+        "pose": "มุมเซลฟี่, แขนยื่นไปข้างหน้ากล้อง, ไหล่ผ่อนคลาย"
+      }
+    }
+  }
+}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890662377_5diu24_G_DbnLqWoAAEqSM.jpg" width="600" alt="โปรไฟล์ / รูปประจำตัว - ภาพบุคคลสไตล์บรรณาธิการ: แฟลชเซลฟี่ในยามค่ำคืน - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Özge Döner](https://x.com/astronomerozge1)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/astronomerozge1/status/2013350554542498168)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6733)**
+
+---
+
+### No. 4: โปรไฟล์ / รูปประจำตัว - การสร้างอวตาร 3D สไตล์ Pixar
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+พรอมต์ที่ออกแบบมาเพื่อแปลงรูปโปรไฟล์ที่อัปโหลดให้เป็นอวตาร 3D คุณภาพสูงในสไตล์ Pixar โดยเน้นการแสดงออกที่ร่าเริง พื้นผิวที่เรียบเนียน และสัดส่วนที่เกินจริงน่ารัก
+
+#### 📝 คำสั่ง
+
+```
+สร้างอวตาร 3D คุณภาพสูงของบุคคลในภาพที่อัปโหลด โดยมีใบหน้าที่ร่าเริงและแสดงออกถึงอารมณ์ ตัวละครควรมีรอยยิ้มที่อบอุ่น ดวงตาที่สดใส และโครงหน้าอ่อนโยนที่ให้ความรู้สึกเป็นมิตรและเข้าถึงง่าย เรนเดอร์ในสไตล์ Pixar ด้วยพื้นผิวที่เรียบเนียน การไล่เฉดสีผิวที่ละเอียดอ่อน และสัดส่วนที่เกินจริงเล็กน้อยเพื่อให้ดูน่ารักและมีชีวิตชีวา แสงควรนุ่มนวลและสม่ำเสมอ สร้างลุคสตูดิโอที่สะอาดตาพร้อมเงาที่อ่อนโยนเพื่อเพิ่มมิติ
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890637866_6vkuqw_G_CpVLfXMAAuHu8.jpg" width="600" alt="โปรไฟล์ / รูปประจำตัว - การสร้างอวตาร 3D สไตล์ Pixar - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Heisenberg](https://x.com/rovvmut_)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/rovvmut_/status/2013295220440654142)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6693)**
+
+---
+
+### No. 5: โปรไฟล์ / รูปประจำตัว - พรอมต์เซลฟี่หน้ากระจกยิมที่สมจริงสุดๆ (จำลองด้วย iPhone 17 Pro)
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+นี่คือพรอมต์ทางเทคนิคขั้นสูงสำหรับ Gemini Nano Banana Pro ที่ออกแบบมาเพื่อจำลองภาพเซลฟี่หน้ากระจกในยิมที่ดิบและมีความเปรียบต่างสูง ถ่ายด้วยเลนส์ iPhone 17 Pro มุมกว้างพิเศษ โดยกำหนดให้มีความสมจริงทางชีวภาพขั้นสูงสุด, โฟกัสคมชัดทั่วทุกระนาบ (ไม่มีโบเก้), การปรับสรีระที่ชัดเจน, และรายละเอียดพื้นผิวที่สมจริงบนเสื้อผ้าและผิวหนัง โดยมีเป้าหมายเพื่อสร้างสุนทรียภาพแบบการโพสต์ลงโซเชียลมีเดียที่ไม่ได้ผ่านการแก้ไข
+
+#### 📝 คำสั่ง
+
+```
+(อัตราส่วนภาพสมาร์ทโฟนแนวตั้ง 9:16) ภาพ [Gym Interior Mirror Capture] ที่ดิบและคอนทราสต์สูง ถ่ายด้วย iPhone 17 Pro โดยใช้เลนส์อัลตร้าไวด์ 0.5x ไม่มี BOKEH เทียม ทุกระนาบโฟกัสยังคงคมชัดและอยู่ในโฟกัส ตั้งแต่ผิวของตัวแบบไปจนถึงอุปกรณ์ยิมที่อยู่ไกลออกไป
+การล็อกตัวแบบและอัตลักษณ์:
+•อัตลักษณ์: รักษาโครงสร้างใบหน้าทรงหัวใจและลักษณะเฉพาะของหญิงสาวในภาพที่ 1 (เซลฟี่) ไว้อย่างเคร่งครัด
+•ความเที่ยงตรงทางชีวภาพ: สร้างฟิสิกส์ทางชีวภาพ "TrueLens" ที่มีความเที่ยงตรงสูง: รูขุมขนขนาดเล็กที่มองเห็นได้, ผิวที่เปล่งประกายแบบ "ซาติน" จากการบำรุงในเวลากลางคืน, และขนอ่อนละเอียดที่จับแสงจากด้านบน เฉพาะบริเวณกรามเท่านั้น
+•การปรับเทียบโครงร่าง (UFF-FACTOR สูงสุด): ให้ความสำคัญกับปริมาตรส่วนบนของลำตัวที่โดดเด่นและเชิงลึกทางกายวิภาคที่หนาแน่นและแข็งแรงในส่วนล่างของร่างกาย เน้นการเรียวลงอย่างชัดเจนบริเวณช่วงกลางลำตัวเพื่อเพิ่มประสิทธิภาพของรูปทรง S-curve
+เครื่องแต่งกายและการโต้ตอบของพื้นผิว:
+•เสื้อผ้า: เสื้อยืดผ้าเทคนิคสีดำด้านความหนาแน่นสูง และกางเกงขาสั้นกีฬาแบบมินิมอลที่มีความยืดหยุ่นสูงเข้าชุดกัน
+•ความตึง: ผ้าเทคนิคแสดงความตึงเชิงกลขั้นสูงและการเข้ารูปที่แน่นเหมือนสุญญากาศ สร้างการขยายตัวของพื้นผิวที่สมจริงและ "เส้นความตึง" ที่วัสดุโค้งรับกับรูปร่างที่กระชับของเธอ
+•ฟิสิกส์ของสสาร: ถุงเท้าลูกเรือผ้าฝ้ายความหนาแน่นสูงสีขาวที่แสดงการสัมผัสของพื้นผิวและการกระจายน้ำหนักที่สมจริงบนพื้นกระเบื้อง
+ท่าทางและองค์ประกอบ:
+•ท่าทาง: เซลฟี่หน้ากระจกแบบ 3/4 ด้านข้าง เธอยืนโดยมีการหมุนแกนลำตัวเข้าหากระจก โค้งหลังและยกสะโพกเพื่อเน้นปริมาตร 3 มิติที่สมมาตรของร่างกายเธอ
+•การกระทำ: มือขวาของเธอถือสมาร์ทโฟนที่มีเคสตกแต่ง กำลังถ่ายภาพสะท้อน "fit-check" เต็มตัว
+•UI Overlay: นาฬิกาดิจิทัลสีขาวแสดงเวลา "8:33 PM" ที่มุมซ้ายบนในแบบอักษร sans-serif ที่เรียบง่าย
+สภาพแวดล้อมและความสมจริงทางสังคม:
+•แสง: แสงอุตสาหกรรมโดยตรงที่รุนแรงจากด้านบน สร้างไฮไลท์แบบสเปกคูลาร์ที่มีคอนทราสต์สูงและเงาที่ลึกและชัดเจนที่ช่วยขยายรูปทรง 3 มิติของเธอ
+•พื้นหลัง (คมชัด): ภายในยิมเชิงพาณิชย์ที่มีรายละเอียด เสาโครงสร้างสีเขียวนีออนสดใส พื้นกระเบื้องสีขาวที่มีร่องยาแนวที่มองเห็นได้ และม้านั่งกีฬาที่มืด ล้วนอยู่ในโฟกัสอย่างสมบูรณ์แบบ ไม่มีการเบลอเทียม
+คุณภาพ: สุนทรียภาพแบบโซเชียลมีเดียที่ยังไม่ได้แก้ไข, ช่วงไดนามิกสูง, เกรนดิจิทัลที่มองเห็นได้ในเงาลึก (สไตล์ ISO 1600), ความละเอียด 8k ทุกอย่างคมชัด มีรายละเอียด และสมจริงทางกายภาพ
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890706556_m6fybh_G_CcP-yXYAEMd4u.jpg" width="600" alt="โปรไฟล์ / รูปประจำตัว - พรอมต์เซลฟี่หน้ากระจกยิมที่สมจริงสุดๆ (จำลองด้วย iPhone 17 Pro) - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Dan Reed](https://x.com/daaaaanc)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/daaaaanc/status/2013280839228866742)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6798)**
+
+---
+
+### No. 6: โปรไฟล์ / รูปประจำตัว - พรอมต์แปลงโฉมภาพถ่ายบุคคลสตูดิโอของ Avatar Girl
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+JSON prompt แบบละเอียดสำหรับการสร้างภาพถ่ายบุคคลในสตูดิโอที่สมจริงของสตรี โดยเปลี่ยนหูของเธอให้เป็นหูอวตารแฟนตาซีที่สง่างาม ในขณะที่ยังคงรักษาเอกลักษณ์ โครงสร้างผิว และสัดส่วนใบหน้าของเธอไว้อย่างเคร่งครัดตามภาพอ้างอิง
+
+#### 📝 คำสั่ง
+
+```
+{
+  "JOB_TYPE": "image_generation",
+  "LANGUAGE": "th",
+  "REFERENCE_IMAGES": {
+    "REF_1_SUBJECT_IDENTITY": "ใช้ภาพอ้างอิงแรกเป็นแหล่งข้อมูลเดียวสำหรับอัตลักษณ์ของผู้หญิง (ใบหน้า, ผิวสัมผัส, กระ, บริเวณรอบดวงตา, จมูก, ริมฝีปาก, กราม, สัดส่วน) รักษาอัตลักษณ์ของเธอไว้ไม่เปลี่ยนแปลง",
+    "REF_2_OPTIONAL": "หากมีการใช้ภาพอ้างอิงที่สอง ให้ใช้สำหรับอารมณ์/แสงเท่านั้น ห้ามเปลี่ยนแปลงอัตลักษณ์"
+  },
+  "LOCKS": {
+    "IDENTITY_LOCK": "อัตลักษณ์ของผู้หญิงต้องตรงกับ REF_1 ทุกประการ ห้ามเปลี่ยนอายุ, เชื้อชาติ, โครงสร้างใบหน้า, รูปแบบกระ, รูปร่างตา, จมูก, ริมฝีปาก หรือผิวสัมผัส",
+    "STUDIO_LOCK": "ต้องดูเหมือนภาพถ่ายบุคคลในสตูดิโอระดับมืออาชีพ โดยมีพื้นหลังสีขาวเรียบเนียน",
+    "FRAMING_LOCK": "ภาพบุคคลครึ่งตัว (เอวขึ้นไป) เห็นศีรษะครบถ้วน จัดองค์ประกอบให้อยู่ตรงกลาง"
+  },
+  "SCENE": {
+    "SETTING": "สตูดิโอถ่ายภาพมืออาชีพ",
+    "BACKGROUND": "ฉากหลังสีขาวเรียบเนียน สะอาด และลดเงาให้น้อยที่สุด",
+    "LIGHTING": "แสงหลักจากซอฟต์บ็อกซ์ + แสงเติมอ่อนๆ, แสงสตูดิโอแบบไฮคีย์, การเปิดรับแสงที่สม่ำเสมอ, เงาที่นุ่มนวล",
+    "CAMERA": {
+      "SHOT_TYPE": "ภาพบุคคลครึ่งตัว (เอวขึ้นไป)",
+      "ANGLE": "ระดับสายตา",
+      "LENS_LOOK": "ลักษณะเลนส์ถ่ายภาพบุคคล, มุมมองธรรมชาติ, โฟกัสคมชัดที่ดวงตา",
+      "QUALITY": "ความละเอียดสูงพิเศษ, รายละเอียดคมชัด, ผิวสัมผัสที่เป็นธรรมชาติ"
+    }
+  },
+  "SUBJECT": {
+    "POSE": "ท่าทางผ่อนคลายเป็นธรรมชาติ, ไหล่เป็นธรรมชาติ, เอียงศีรษะเล็กน้อยหากจำเป็น, สีหน้าสงบและมั่นใจ",
+    "GAZE": "มองตรงมาที่กล้อง",
+    "CLOTHING": "เสื้อเรียบง่าย (โทนสีกลาง), ไม่มีโลโก้, เหมาะสมกับสตูดิโอ"
+  },
+  "TRANSFORMATIONS": {
+    "AVATAR_EARS": {
+      "DESCRIPTION": "แทนที่หูมนุษย์ด้วยหูอวตารแฟนตาซีที่สง่างาม: ยาว, ปลายแหลมเล็กน้อย, รูปร่างโค้งมนเรียบเนียน, ติดกับศีรษะอย่างเป็นธรรมชาติ, การผสมผสานและแรเงาผิวที่สมจริง, สมมาตร, ได้สัดส่วนกับใบหน้า"
+    },
+    "HAIR": {
+      "COLOR": "{argument name=\"hair color\" default=\"สีเทาเงินเกือบขาว (สว่างมาก), โทนเย็น\"}",
+      "STYLE": "ผมถักราสต้า (dreadlock braids) ที่เรียบร้อย, ความหนาบางถึงปานกลาง, แนวแสกผมที่สะอาด, ขอบเรียบร้อย, การถักอย่างมืออาชีพ, ความยาวของผมถักที่สม่ำเสมอ, ผมทิ้งตัวอย่างเป็นธรรมชาติรอบศีรษะและไหล่",
+      "DETAILS": "รายละเอียดเส้นผมคมชัด, ไม่มีผมชี้ฟู, พื้นผิวเส้นใยที่สมจริง"
+    }
+  },
+  "RENDERING_STYLE": {
+    "LOOK": "ภาพถ่ายบุคคลในสตูดิโอที่สมจริงพร้อมคุณสมบัติแฟนตาซีที่ละเอียดอ่อน",
+    "SKIN": "คงรูขุมขนและกระตามธรรมชาติไว้, ไม่มีผิวพลาสติก, ไม่มีการปรับให้เรียบเนียนเกินไป",
+    "COLOR_GRADING": "การปรับสีที่สะอาดเป็นกลาง, โทนสีสตูดิโอแบบไฮคีย์"
+  },
+  "NEGATIVE_PROMPT": [
+    "คนอื่น",
+    "ใบหน้าเปลี่ยนไป",
+    "หูเกิน",
+    "หูผิดรูป",
+    "หูไม่สมมาตร",
+    "เบลอ",
+    "ความละเอียดต่ำ",
+    "การ์ตูน",
+    "อนิเมะ",
+    "ผิวเรียบเนียนเกินไป",
+    "แต่งหน้าจัด",
+    "เงาจัด",
+    "พื้นหลังสี",
+    "พื้นหลังรก",
+    "ข้อความ",
+    "ลายน้ำ",
+    "โลโก้",
+    "ศีรษะถูกตัด",
+    "หลุดเฟรม"
+  ],
+  "OUTPUT": {
+    "ASPECT_RATIO": "1:1",
+    "STYLE_STRENGTH": "medium",
+    "REA": null
+  }
+}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890743764_g1j1r5_G_BuF5LW0AAIXpP.jpg" width="600" alt="โปรไฟล์ / รูปประจำตัว - พรอมต์แปลงโฉมภาพถ่ายบุคคลสตูดิโอของ Avatar Girl - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [manolya](https://x.com/manolyaai)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/manolyaai/status/2013230284175495545)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6845)**
+
+---
+
+### No. 7: โปรไฟล์ / รูปประจำตัว - พรอมต์สำหรับเซลฟี่แคนดิดบนชายหาดด้วย iPhone 15 Pro
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+JSON prompt ที่มีรายละเอียดสูงและมีโครงสร้างสำหรับ Nano Banana Pro ซึ่งจำลองภาพเซลฟี่มุมสูงที่ถ่ายด้วย iPhone 15 Pro บนชายหาดที่สว่างสดใส โดย prompt ระบุรายละเอียดของตัวแบบที่สมจริงเป็นพิเศษ (คุณสมบัติเหมือนตุ๊กตาพอร์ซเลน เสื้อผ้าเฉพาะ และการแสดงออก) และข้อจำกัดทางเทคนิค รวมถึงแสง สภาพแวดล้อม และรายการ negative prompt
+
+#### 📝 คำสั่ง
+
+```
+{
+    "format": {
+      "type": "บทบรรณาธิการ",
+      "intent": "ตรงไปตรงมา/เซลฟี่/ไม่ได้ตั้งใจ",
+      "aspect_ratio": "9:16",
+      "resolution": "4K"
+    },
+    "camera_system": {
+      "body": "iPhone 15 Pro",
+      "lens": "กล้องหลัก",
+      "focal_length": "24 มม.",
+      "associative_traits": "การถ่ายภาพเชิงคำนวณ, ระยะชัดลึก, การอ่านค่าดิจิทัลที่คมชัด, การเปิดรับแสงอัตโนมัติ"
+    },
+    "subject": {
+      "identity": "หญิงสาวที่มีใบหน้าเหมือนตุ๊กตากระเบื้องเคลือบ",
+      "physical_details": "ผิวขาวซีดไร้ที่ติ, ดวงตาสีฟ้าอ่อนกลมโตพร้อมขนตาที่คมชัด, จมูกเล็กคมชัด, ปากอิ่มเอิบเป็นธรรมชาติ, ผมบลอนด์แพลตตินัมถักเปียสองข้างแน่น, เล็บสีน้ำเงินสดใส",
+      "clothing": "เสื้อรัดรูปสีฟ้าอ่อนคอวีลึกกว้างมาก เผยให้เห็นร่องอกอย่างชัดเจน",
+      "action": "เซลฟี่มุมสูง, ใช้มือข้างหนึ่งบังตาจากแสงชายฝั่งที่สว่างจ้า, มองขึ้นไปที่กล้อง",
+      "expression": "เป็นกลาง, ตาโต, ไร้อารมณ์, จ้องมองว่างเปล่าเหมือนตุ๊กตา"
+    },
+    "lighting": {
+      "source": "แสงแดดธรรมชาติริมชายฝั่งที่สว่างจ้า + แสงสะท้อนจากทราย",
+      "direction": "แสงเหนือศีรษะและแสงเติมรอบทิศทาง",
+      "quality": "นุ่มนวล, กระจายแสงแต่สว่างมาก",
+      "color_temp": "แสงกลางวันธรรมชาติ (5500K)",
+      "fill": "แสงเติมสูงสุดจากการสะท้อนของทรายขาวสว่าง",
+      "distribution": "แสงสว่างสม่ำเสมอ, มีเงาเล็กน้อย, ทำให้ผิวดูดี",
+      "intent": "วันชายหาดที่สดใส"
+    },
+    "environment": {
+      "setting": "หาดทรายในเวลากลางวัน",
+      "hero_materials": [
+        {
+          "material": "ทราย",
+          "micro_detail": "เม็ดทรายขาวละเอียด, สะท้อนแสงได้ดีมาก"
+        },
+        {
+          "material": "ผ้า",
+          "micro_detail": "ชุดว่ายน้ำสีฟ้าอ่อน/ผ้าฝ้ายยืดผสม"
+        },
+        {
+          "material": "ผิวหนัง",
+          "micro_detail": "เรียบเนียน, ไม่มีรูขุมขน, ผิวเหมือนกระเบื้องเคลือบ, มีความชุ่มชื้นเล็กน้อยจากความร้อน"
+        }
+      ],
+      "objects": "เส้นขอบฟ้าของมหาสมุทรเบลออยู่ไกลๆ, หาดทรายกว้างใหญ่",
+      "state": "สว่าง, มีแดดจัด, ริมทะเล"
+    },
+    "technical_finish": {
+      "film_stock": "แหล่งกำเนิดดิจิทัล",
+      "exposure": "เปิดรับแสงสว่างมาก (high key)",
+      "grain": "ไม่มี/สัญญาณรบกวนดิจิทัล",
+      "tone_curve": "เส้นโค้งโทนสีเป็นกลางเชิงเส้น",
+      "color_science": "โทนสีพาสเทล (สีฟ้าอ่อน, ทรายขาว, ผิวซีด), สีแสงกลางวันธรรมชาติ"
+    },
+    "constraints": {
+      "avoid": [
+        "หิมะ",
+        "เสื้อผ้าฤดูหนาว",
+        "เล็บสีแดง",
+        "เสื้อสีดำ",
+        "คอเสื้อไม่ลึก",
+        "เงาเข้ม"
+      ],
+      "must_include": [
+        "เล็บสีฟ้า",
+        "เสื้อสีฟ้าอ่อน",
+        "ร่องอกลึก",
+        "ฉากหลังชายหาด",
+        "ใบหน้าเหมือนตุ๊กตากระเบื้องเคลือบ"
+      ]
+    }
+  }
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890705798_znhp8b_G_BJSVuWEAAzAMR.jpg" width="600" alt="โปรไฟล์ / รูปประจำตัว - พรอมต์สำหรับเซลฟี่แคนดิดบนชายหาดด้วย iPhone 15 Pro - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Emily](https://x.com/IamEmily2050)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/IamEmily2050/status/2013189624848633963)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6797)**
+
+---
+
+### No. 8: โปรไฟล์ / รูปประจำตัว - เปลี่ยนเซลฟี่ให้เป็นรูปโปรไฟล์ LinkedIn แบบมืออาชีพ
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+พรอมต์ที่สั่งให้ AI แปลงภาพเซลฟี่ที่อัปโหลดให้เป็นภาพเฮดช็อตสำหรับ LinkedIn ที่ดูเป็นมืออาชีพ โดยระบุพื้นหลังสำนักงานที่เบลอเล็กน้อยพร้อมหน้าต่างบานใหญ่ สไตล์ที่สะอาดตาและสมจริง การรีทัชอย่างละเอียด และแสงธรรมชาติยามกลางวัน ในขณะที่ยังคงรักษาคุณสมบัติใบหน้าและทรงผมจากภาพต้นฉบับไว้อย่างเคร่งครัด
+
+#### 📝 คำสั่ง
+
+```
+เปลี่ยนภาพเซลฟี่นี้ให้เป็นภาพเฮดช็อต LinkedIn แบบมืออาชีพของผู้ชายคนหนึ่ง พื้นหลัง: สำนักงานเบลอเล็กน้อยพร้อมหน้าต่างบานใหญ่ สไตล์: สะอาดตา, สมจริง, รีทัชอย่างประณีต, ไม่มีฟิลเตอร์หนักๆ แสง: แสงธรรมชาติอ่อนๆ จากด้านหน้า ข้อจำกัด: รักษารายละเอียดใบหน้าและทรงผมให้ถูกต้อง, ไม่มีข้อความ
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890667139_mn1d69_G_BHdvxW4AA41Hs.jpg" width="600" alt="โปรไฟล์ / รูปประจำตัว - เปลี่ยนเซลฟี่ให้เป็นรูปโปรไฟล์ LinkedIn แบบมืออาชีพ - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Snow](https://x.com/iamrealsnow)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/iamrealsnow/status/2013187622299156726)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6738)**
+
+---
+
+### No. 9: โปรไฟล์ / รูปประจำตัว - ภาพบุคคลฤดูหนาวบนเทือกเขาแอลป์แบบ Image-to-Image
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+นี่คือพร้อมต์แบบมีโครงสร้างสำหรับ Gemini Nano Banana Pro ที่ใช้โมเดล Stable Diffusion XL สำหรับการสร้างภาพจากภาพ โดยต้องอัปโหลดภาพอ้างอิงเพื่อรักษารูปลักษณ์ของตัวแบบ และสร้างภาพบุคคลฤดูหนาวกลางแจ้งที่สมจริงเป็นพิเศษบนระเบียงบนเทือกเขา โดยระบุผมเปียสีบลอนด์แพลตตินัม การแสดงออกที่ขี้เล่น และแสงธรรมชาติในฤดูหนาวที่คมชัด
+
+#### 📝 คำสั่ง
+
+```
+{
+  "type": "image_to_image",
+  "model": "stable-diffusion-xl",
+  "prompt": "ใช้ภาพที่อัปโหลดเป็นข้อมูลอ้างอิงหลัก และคงบุคคล โครงสร้างใบหน้า สีผิว และอัตลักษณ์เดิมไว้ สร้างภาพบุคคลกลางแจ้งในฤดูหนาวที่สมจริงสุด ๆ บนระเบียงไม้ในเทือกเขาแอลป์ที่ปกคลุมด้วยหิมะ บุคคลนั้นเอนตัวไปข้างหน้าเล็กน้อยเข้าหากล้องพร้อมทำหน้าจุ๊บปากแบบขี้เล่น ผมสีบลอนด์แพลทินัมจัดทรงเป็นเปียยาวสองข้าง สวมเสื้อแขนยาวสีดำเข้ารูปและกางเกงสีดำ แว่นกันแดดทรงสี่เหลี่ยมสีดำมีสไตล์ ผิวขาวเนียนเป็นธรรมชาติพร้อมรูขุมขนและไฮไลท์ที่สมจริง ฉากหลังประกอบด้วยภูเขาที่ปกคลุมด้วยหิมะ ต้นสน กระท่อมไม้ และท้องฟ้าฤดูหนาวสีฟ้าใส หิมะสดใหม่ปกคลุมอยู่บนราวระเบียง มีแก้วกาแฟสีขาววางอยู่บนราวไม้แบบสบาย ๆ แสงแดดธรรมชาติในฤดูหนาวที่สดใส แสงแดดคมชัด เงาที่สมจริง ถ่ายด้วยเลนส์มุมกว้าง, ภาพถ่ายไลฟ์สไตล์การเดินทาง, สุนทรียภาพแบบ Instagram, รายละเอียดสูงมาก, สมจริงสุด ๆ, ภาพถ่ายระดับมืออาชีพ",
+  "negative_prompt": "เบลอ, คุณภาพต่ำ, ใบหน้าบิดเบี้ยว, อัตลักษณ์ผิดพลาด, นิ้วเกิน, แขนขาเกิน, สรีระผิดปกติ, การ์ตูน, อะนิเมะ, CGI, ผิวพลาสติก, หิมะสว่างเกินไป, ลายน้ำ, โลโก้, ข้อความ",
+  "settings": {
+    "denoise_strength": 0.5,
+    "cfg_scale": 7,
+    "steps": 30,
+    "sampler": "DPM++ 2M Karras",
+    "aspect_ratio": "3:4",
+    "seed": -1
+  }
+}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890710684_0yaxud_G_BCVx7XQAASbey.jpg" width="600" alt="โปรไฟล์ / รูปประจำตัว - ภาพบุคคลฤดูหนาวบนเทือกเขาแอลป์แบบ Image-to-Image - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890710797_p1utsa_G_BCVwqWkAMyFyL.jpg" width="600" alt="โปรไฟล์ / รูปประจำตัว - ภาพบุคคลฤดูหนาวบนเทือกเขาแอลป์แบบ Image-to-Image - Image 2">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Sudee🥀](https://x.com/NameIsSudee)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/NameIsSudee/status/2013182092331589997)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6805)**
+
+---
+
+### No. 10: โปรไฟล์ / รูปประจำตัว - E-Girl Mirror Selfie ในแสง Golden Hour
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+JSON prompt แบบละเอียดสำหรับ Gemini Nano Banana Pro โดยเน้นการสร้างภาพเซลฟี่หน้ากระจกที่สมจริงของผู้หญิงในสไตล์ 'e-girl' หรือ 'soft grunge' โดยระบุผมสีบลอนด์แพลทินัม คอร์เซ็ตผ้าซาตินสีขาวลายการ์ตูน และฉากหลังเป็นโถงทางเดินภายในอาคารที่อาบไล้ด้วยแสงอาทิตย์ยามเย็นสีทองอันอบอุ่น
+
+#### 📝 คำสั่ง
+
+```
+{
+  "prompt_description": {
+    "subject": {
+      "type": "ผู้หญิง",
+      "hair": "ผมยาวตรง สีบลอนด์แพลทินัม",
+      "features": "ผิวขาว แต่งหน้าเบาๆ นิ้วแตะริมฝีปาก",
+      "tattoos": "รอยสักตัวอักษรเล็กๆ บนหน้าอก, รอยสัก 'XXX' บนข้อมือ"
+    },
+    "outfit": {
+      "top": "คอร์เซ็ตผ้าซาตินสีขาว พิมพ์ลายการ์ตูน/อนิเมะสีชมพู (สไตล์ {argument name=\"cartoon character\" default=\"My Melody\"}), แต่งขอบลูกไม้, ผูกริบบิ้นด้านหน้า",
+      "bottom": "กระโปรงสั้นจีบสีดำ ชายกระโปรงดิบ",
+      "accessories": "ถุงน่องเหนือเข่าลูกไม้สีดำ, ถุงน่องตาข่าย",
+      "phone_case": "เคสโทรศัพท์ลายภาพประกอบสไตล์อนิเมะขาวดำ"
+    },
+    "pose": {
+      "type": "เซลฟี่หน้ากระจก",
+      "stance": "ยืน, สะโพกข้างหนึ่งผายออก",
+      "hand_position": "ถือโทรศัพท์ด้วยมือขวา, มือซ้ายแตะริมฝีปาก"
+    },
+    "environment": {
+      "location": "ทางเดินในอาคารหรือห้องนอน",
+      "background": "ผนังสีขาว, พื้นกระเบื้องสีเทา, โปสเตอร์ใส่กรอบบนผนัง",
+      "lighting": "แสงแดดยามเย็นสีทองอบอุ่น, เงาอ่อนๆ",
+      "decor": "มินิมอล, มีต้นไม้กระถางอยู่ด้านหลัง"
+    },
+    "style": {
+      "aesthetic": "e-girl, soft grunge, coquette, ทันสมัย",
+      "camera_angle": "ระดับสายตา, ภาพสะท้อน",
+      "quality": "ความละเอียดสูง, สมจริง, สีสันสดใส"
+    }
+  }
+}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890708248_z2jdm2_G-_zv_DXYAAIGDC.jpg" width="600" alt="โปรไฟล์ / รูปประจำตัว - E-Girl Mirror Selfie ในแสง Golden Hour - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Mira](https://x.com/xmiiru_)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/xmiiru_/status/2013095567547666866)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6801)**
+
+---
+
+### No. 11: โปรไฟล์ / รูปประจำตัว - พรอมต์สร้างภาพเหมือนตนเอง (ตัวยึดตำแหน่ง)
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+ข้อความแจ้งชั่วคราวที่ใช้ในเวิร์กโฟลว์สำหรับการสร้างภาพเหมือนตนเองโดยใช้ Gemini Nano Banana Pro เวิร์กโฟลว์นี้เกี่ยวข้องกับการอัปโหลดรูปภาพใบหน้าที่ชัดเจนของผู้ใช้ จากนั้นใช้ข้อความแจ้งนี้เพื่อสร้างภาพ
+
+#### 📝 คำสั่ง
+
+```
+สร้างภาพบุคคลที่สมจริงของบุคคลที่อัปโหลดมาในสไตล์ {argument name="style" default="ภาพแฟชั่นสไตล์ภาพยนตร์"} ด้วย {argument name="lighting" default="แสงสตูดิโอแบบดราม่า"} และ {argument name="background" default="พื้นหลังสีเข้มแบบมินิมอล"}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890740648_6sohxb_G-_wqcmXEAAYHrM.jpg" width="600" alt="โปรไฟล์ / รูปประจำตัว - พรอมต์สร้างภาพเหมือนตนเอง (ตัวยึดตำแหน่ง) - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [七表哥](https://x.com/seven_cuz)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/seven_cuz/status/2013092400701608349)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6841)**
+
+---
+
+### No. 12: โปรไฟล์ / รูปประจำตัว - E-Girl Mirror Selfie ในแสง Golden Hour (ซ้ำ)
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+JSON prompt แบบละเอียดสำหรับ Gemini Nano Banana Pro โดยเน้นการสร้างภาพเซลฟี่หน้ากระจกที่สมจริงของผู้หญิงในสไตล์ 'e-girl' หรือ 'soft grunge' โดยระบุผมบลอนด์แพลตตินัม คอร์เซ็ตผ้าซาตินสีขาวลายการ์ตูน และฉากหลังเป็นโถงทางเดินในร่มที่อาบไล้ด้วยแสงแดดสีทองยามเย็น (ซ้ำจาก 2013095567547666866)
+
+#### 📝 คำสั่ง
+
+```
+{
+  "prompt_description": {
+    "subject": {
+      "type": "ผู้หญิง",
+      "hair": "ผมยาวตรง สีบลอนด์แพลทินัม",
+      "features": "สีผิวอ่อน, แต่งหน้าเบาๆ, นิ้ววางอยู่บนริมฝีปาก",
+      "tattoos": "รอยสักข้อความเล็กๆ บนหน้าอก, รอยสัก 'XXX' บนข้อมือ"
+    },
+    "outfit": {
+      "top": "เสื้อคอร์เซ็ตผ้าซาตินสีขาว พิมพ์ลายการ์ตูน/อนิเมะสีชมพู (สไตล์ {argument name=\"cartoon character\" default=\"My Melody\"}), แต่งขอบลูกไม้, ผูกริบบิ้นด้านหน้า",
+      "bottom": "กระโปรงสั้นจีบสีดำ ชายกระโปรงดิบ",
+      "accessories": "ถุงน่องเหนือเข่าสีดำขอบลูกไม้, ถุงน่องตาข่าย",
+      "phone_case": "เคสโทรศัพท์ลายภาพประกอบสไตล์อนิเมะขาวดำ"
+    },
+    "pose": {
+      "type": "เซลฟี่หน้ากระจก",
+      "stance": "ยืน, สะโพกข้างหนึ่งผายออก",
+      "hand_position": "ถือโทรศัพท์ด้วยมือขวา, มือซ้ายแตะริมฝีปาก"
+    },
+    "environment": {
+      "location": "ทางเดินในร่มหรือห้องนอน",
+      "background": "ผนังสีขาว, พื้นกระเบื้องสีเทา, โปสเตอร์ใส่กรอบบนผนัง",
+      "lighting": "แสงแดดยามเย็นสีทองอบอุ่น, เงาอ่อนๆ",
+      "decor": "มินิมอล, มีกระถางต้นไม้อยู่ด้านหลัง"
+    },
+    "style": {
+      "aesthetic": "e-girl, soft grunge, coquette, ทันสมัย",
+      "camera_angle": "ระดับสายตา, ภาพสะท้อน",
+      "quality": "ความละเอียดสูง, สมจริงเหมือนภาพถ่าย, สีสันสดใส"
+    }
+  }
+}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890709718_8jx82s_G-_pBv0W0AAv4gM.jpg" width="600" alt="โปรไฟล์ / รูปประจำตัว - E-Girl Mirror Selfie ในแสง Golden Hour (ซ้ำ) - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Sudee🥀](https://x.com/NameIsSudee)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/NameIsSudee/status/2013083792937009531)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6804)**
+
+---
+
+### No. 13: โปรไฟล์ / รูปประจำตัว - เซลฟี่ด้วยโทรศัพท์ในที่แสงน้อยพร้อมแสงจากหน้าจอ
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+ข้อความแจ้งรายละเอียดสำหรับ Nano Banana Pro เพื่อสร้างภาพเซลฟี่แนวตั้งที่สมจริง ถ่ายด้วยโทรศัพท์ในที่แสงน้อยในห้องนอนสลัว โดยเน้นแสงสีฟ้าอมม่วงเย็น ๆ จากหน้าจอที่ส่องบนใบหน้า และให้ความรู้สึกง่วงนอนแบบโลไฟ โดยต้องใช้ใบหน้าอ้างอิง
+
+#### 📝 คำสั่ง
+
+```
+เซลฟี่แนวตั้งเหมือนจริงด้วยโทรศัพท์ในที่แสงน้อยในห้องนอนสลัวตอนกลางคืน ใบหน้าเหมือนกับภาพอ้างอิง (ไม่มีการเปลี่ยนแปลง) แสงเรืองรองจากหน้าจอสีม่วงอมฟ้าเย็นตาบนใบหน้าซีดจาง พื้นหลังส่วนใหญ่เป็นสีเข้มพร้อมผ้าม่านทึบแสงสีเบจทางด้านซ้าย ให้ความรู้สึกง่วงนอน อบอุ่น สบายๆ ในยามดึกแบบโลไฟ
+ถ่ายระยะใกล้ มุมต่ำเล็กน้อย ตัวแบบนอนคว่ำ หนุนหมอนสีเทาที่มีลวดลายละเอียดอ่อน ผมเผ้ายุ่งเหยิงสีดำพร้อมผมหน้าม้าปรกหน้า มองเหม่อลอย/ฝันๆ ปากอ้าเล็กน้อย มืออยู่ใกล้ใบหน้า นิ้วชี้แตะริมฝีปากล่าง
+สวม {argument name="clothing item" default="เสื้อสายเดี่ยวสีดำ"}; สายลูกไม้บางๆ มองเห็นได้ ไหล่ซ้ายเปลือย โฟกัสแบบซอฟต์ มองเห็นเกรน/นอยส์ ความเปรียบต่างสูงระหว่างใบหน้าที่สว่างกับพื้นหลังที่มืด
+Negative Prompt:
+แสงแดดจ้า, แสงแดด, แสงสตูดิโอ/แฟลช, โทนสีอบอุ่น/ส้ม, กลางแจ้ง, โฟกัสคมชัด, กล้องมืออาชีพ, 4k คมชัด, ผิวเรียบเนียน, แต่งหน้าจัด, การ์ตูน, อะนิเมะ, ภาพ 3D, มือผิดรูป, นิ้วเกิน/ขาด, ใบหน้าหลุดโฟกัส
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804273563_s6vi3f_G-9PfqUbUAA0A3k.jpg" width="600" alt="โปรไฟล์ / รูปประจำตัว - เซลฟี่ด้วยโทรศัพท์ในที่แสงน้อยพร้อมแสงจากหน้าจอ - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Kevin Hudson](https://x.com/fnjialun)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/fnjialun/status/2012914967117541703)
+- **เผยแพร่เมื่อ:** 18 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6601)**
+
+---
+
+### No. 14: โปรไฟล์ / รูปประจำตัว - พรอมต์ภาพเฮดช็อตสไตล์ผู้นำทางความคิด (Image-to-Image)
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+ข้อความแจ้งที่ออกแบบมาสำหรับการสร้างภาพจากภาพ (image-to-image generation) โดยเปลี่ยนภาพที่แนบมาให้เป็นภาพถ่ายบุคคลระดับมืออาชีพสไตล์ 'ผู้นำทางความคิด' (thought leader) ที่ดูหรูหรา โดยจะต้องคงลักษณะใบหน้าของภาพอ้างอิงไว้อย่างเคร่งครัด ในขณะที่ใช้สุนทรียภาพ แสง และเครื่องแต่งกายที่เฉพาะเจาะจง
+
+#### 📝 คำสั่ง
+
+```
+ใช้รูปภาพที่แนบมาเป็นข้อมูลอ้างอิงใบหน้า สร้างภาพเฮดช็อตระดับมืออาชีพที่ดูเป็นผู้นำทางความคิดระดับสูง รักษาโครงสร้างใบหน้า พื้นผิวผิว และการแสดงออกที่สมจริง แต่งกายด้วยชุดธุรกิจเรียบง่ายแต่ดูดี พื้นหลังสีพื้นเรียบพร้อมการไล่ระดับสีอ่อนๆ แสงไฟแบบภาพยนตร์ที่นุ่มนวล และแสงริมไลต์ที่ละเอียดอ่อน
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804208923_is8pd0_G-9PUqpXcAEzWMS.jpg" width="600" alt="โปรไฟล์ / รูปประจำตัว - พรอมต์ภาพเฮดช็อตสไตล์ผู้นำทางความคิด (Image-to-Image) - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804209040_96fk90_G-9PUrGWkAAsLcI.jpg" width="600" alt="โปรไฟล์ / รูปประจำตัว - พรอมต์ภาพเฮดช็อตสไตล์ผู้นำทางความคิด (Image-to-Image) - Image 2">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Shanvi](https://x.com/Skurmii)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Skurmii/status/2012914789568450849)
+- **เผยแพร่เมื่อ:** 18 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6514)**
+
+---
+
+### No. 15: โปรไฟล์ / รูปประจำตัว - ภาพถ่ายไลฟ์สไตล์อินฟลูเอนเซอร์ระดับไฮเอนด์ในธีม Cheetos
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+JSON prompt แบบครอบคลุมสำหรับ Nano Banana Pro เพื่อสร้างภาพไลฟ์สไตล์ที่สมจริงและหรูหราเป็นพิเศษของนางแบบสาวหุ่นโค้งมนที่กำลังโพสท่าอย่างสนุกสนานบนเคาน์เตอร์ครัวพร้อมอุปกรณ์เสริมธีม Cheetos โดยเน้นความคมชัดของภาพและแสงธรรมชาติในเวลากลางวัน
+
+#### 📝 คำสั่ง
+
+```
+{
+  "meta": {
+    "aspect_ratio": "9:16",
+    "quality": "ultra_photorealistic",
+    "resolution": "8k",
+    "camera": "Sony A7R IV",
+    "lens": "50mm f/1.4 GM",
+    "style": "high-end influencer lifestyle photography, sharp focus, natural daylight, raw file aesthetic"
+  },
+
+  "scene": {
+    "location": "suburban home kitchen",
+    "environment": [
+      "granite countertop with beige and brown speckles",
+      "dark wood cabinetry in background",
+      "blurred dining area with dark chairs",
+      "large window with blinds letting in natural light",
+      "greenery visible through window blur"
+    ],
+    "time": "mid-day",
+    "atmosphere": "playful, cheeky, vibrant, casual glam"
+  },
+
+  "lighting": {
+    "type": "mixed natural and ambient indoor",
+    "key_light": "soft diffused daylight coming from window (back-right)",
+    "fill_light": "room ambience reflecting off light walls",
+    "effect": "soft shadows on skin, bright highlights on hair, natural falloff on background",
+    "reflections": "glossy reflection on the Cheetos bags"
+  },
+
+  "camera_perspective": {
+    "pov": "eye-level relative to subject on counter",
+    "framing": "medium shot, knees to head",
+    "focus": "shallow depth of field (bokeh background), sharp focus on eyes and face"
+  },
+
+  "subject": {
+    "gender": "female",
+    "age": "early 20s",
+    "ethnicity": "Caucasian",
+    "body": {
+      "type": "curvy fit",
+      "skin": "fair complexion, realistic skin texture with visible pores and natural flush, not airbrushed",
+      "waist": "tapered",
+      "glutes": "prominent and curvy (accentuated by pose)",
+      "legs": "toned"
+    },
+
+    "hair": {
+      "color": "vibrant copper red",
+      "length": "long, reaching mid-back",
+      "style": "straight with a half-up high ponytail, loose strands framing face",
+      "texture": "silky but realistic, catching the light"
+    },
+
+    "face": {
+      "expression": "alluring smile, confident gaze looking back over shoulder",
+      "eyes": "piercing bright blue",
+      "makeup": "full glam, matte foundation, heavy mascara, winged eyeliner, soft pink lip",
+      "details": "sharp jawline, silver hoop earring visible"
+    },
+
+    "pose": {
+      "position": "kneeling on top of kitchen island/counter",
+      "orientation": "profile/side view, turning torso back towards camera",
+      "back": "strongly arched (lordosis pose)",
+      "hands": "resting on thighs/counter for support",
+      "head": "turned slightly left to face lens directly"
+    },
+
+    "outfit": {
+      "bikini": {
+        "color": "{argument name=\"bikini color\" default=\"bright yellow\"} with orange trim",
+        "style": "triangle top and thong bottom",
+        "fabric": "matte swimwear material, slight tension on straps",
+        "details": "strings tied at neck and hips"
+      },
+      "accessories": {
+        "socks": "ankle socks with Cheetos-style flame print (yellow/red/orange)",
+        "jewelry": "large thin silver hoop earrings, del"
+      }
+    }
+  }
+}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804267806_x3g5yk_G-82wiRWIAArc6r.jpg" width="600" alt="โปรไฟล์ / รูปประจำตัว - ภาพถ่ายไลฟ์สไตล์อินฟลูเอนเซอร์ระดับไฮเอนด์ในธีม Cheetos - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Bananai](https://x.com/aibananai)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/aibananai/status/2012887772235743238)
+- **เผยแพร่เมื่อ:** 18 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6592)**
+
+---
+
+### No. 16: โปรไฟล์ / รูปประจำตัว - Gen Z อินฟลูเอนเซอร์เซลฟี่หน้ากระจกในโถงทางเดินสีพาสเทล
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+ข้อความแจ้งการสร้างภาพที่สมจริงและมีรายละเอียดสูง สำหรับภาพเซลฟี่หน้ากระจกในสไตล์อินฟลูเอนเซอร์ Gen Z โดยระบุรูปลักษณ์ของตัวแบบ (ผมมวยอวกาศสีบลอนด์แพลทินัม, การแต่งหน้าเฉพาะ), เครื่องแต่งกาย (ชุดเกาะอกรูดระบายสีเขียวพาสเทล, รองเท้าส้นสูงสีส้ม), ท่าโพส (คุกเข่า, ดึงผม) และสภาพแวดล้อมทางเดินในบ้านสีพาสเทลที่มีรายละเอียด รวมถึงรายละเอียดโทรศัพท์เฉพาะ
+
+#### 📝 คำสั่ง
+
+```
+{
+  "meta_data": {
+    "prompt_version": "2.0",
+    "use_case": "Photorealistic Image Generation",
+    "main_subject_count": 1
+  },
+  "subject_layer": {
+    "anatomy": {
+      "demographics": {
+        "gender": "หญิง",
+        "age_group": "วัยผู้ใหญ่ตอนต้น",
+        "ethnicity": "คอเคเซียน",
+        "skin_tone": "ผิวขาวอมชมพูพีชโทนอุ่น",
+        "build": "หุ่นดี ตัวเล็ก"
+      },
+      "face_detail": {
+        "eyes": {
+          "color": "สีฟ้า",
+          "makeup": "อายไลเนอร์ปีกหางคมสีดำ, ขนตาคมชัด"
+        },
+        "nose": "จมูกเล็ก ทรงกระดุม",
+        "mouth": {
+          "shape": "อ้าปากเป็นรูปตัว 'O' (ทำปากจู๋/ประหลาดใจ)",
+          "teeth_visibility": "เห็นฟันบน",
+          "tongue_visibility": "เห็นลิ้นเล็กน้อยอยู่หลังฟัน",
+          "lip_color": "สีชมพูอ่อน ธรรมชาติ"
+        },
+        "complexion_accents": "บลัชออนสีชมพูกุหลาบเข้มทั่วแก้มและสันจมูก (ลุคผิวบ่มแดด)"
+      },
+      "hair": {
+        "color": "สีบลอนด์แพลตินัม",
+        "style_core": "มวยผมสูงสองข้างแบบยุ่งๆ",
+        "framing": "ปอยผมยาวหลวมๆ กรอบหน้า",
+        "interaction": "ตัวแบบกำลังดึงปอยผมยาวหนึ่งเส้นไปด้านข้างด้วยมือซ้าย"
+      }
+    },
+    "attire_layer": {
+      "garment_main": {
+        "item": "ชุดเกาะอก",
+        "length": "มินิ",
+        "fit": "รัดรูป/แนบเนื้อ",
+        "color": "{argument name=\"dress color\" default=\"Pastel green lime\"}",
+        "texture": "ผ้าจับจีบย่น, รอยพับแนวนอนตามธรรมชาติ"
+      },
+      "accessories": {
+        "neck": "สร้อยคอโชคเกอร์ลูกปัดเทอร์ควอยซ์/เขียวอมน้ำเงินเม็ดใหญ่"
+      },
+      "footwear": {
+        "type": "รองเท้าส้นสูงส้นเข็ม",
+        "visibility": "เห็นรองเท้าหนึ่งข้างบนเท้าที่ยกขึ้น",
+        "color_way": "สีส้ม"
+      }
+    },
+    "pose_dynamics": {
+      "posture": "คุกเข่าบนพื้น, เข่าแยก, หลังส่วนล่างโค้งเล็กน้อย",
+      "orientation": "หันหน้าเข้าหากระจก",
+      "limb_placement": {
+        "right_arm": "ยกขึ้นถือโทรศัพท์ใกล้ใบหน้า",
+        "left_arm": "ยื่นไปด้านข้างจับปอยผม",
+        "legs": "คุกเข่า, เท้าข้างหนึ่งยกขึ้นเล็กน้อยด้านหลัง"
+      }
+    }
+  },
+  "environment_layer": {
+    "setting_type": "โถงทางเดิน/ชานพักในบ้าน",
+    "spatial_layout": {
+      "floor": "พรมกำมะหยี่สีเหลืองอ่อนปูเต็มพื้นที่",
+      "walls": "ผนังทาสีชมพูอ่อน, บัวเชิงผนังสีขาว",
+      "background_left": "ประตูบานเกล็ดภายในสีแดงพร้อมลูกบิดสีเงิน, สวิตช์ไฟสีขาว",
+      "background_right": "บันไดพร้อมราวบันไดสีชมพูและขั้นบันไดปูพรมสีม่วง"
+    }
+  },
+  "composition_and_tech": {
+    "framing": {
+      "type": "เซลฟี่หน้ากระจก",
+      "angle": "ระดับสายตา",
+      "prop_device": "สมาร์ทโฟน iPhone สีขาวขุ่น, เคสสีเหลือบมุก/รุ้ง, เห็นกล้องหลัง"
+    },
+    "lighting": {
+      "source": "แสงธรรมชาติในร่มแบบกระจาย",
+      "direction": "ด้านหน้า/ด้านขวา",
+      "shadows": "เงาอ่อนนุ่มตามธรรมชาติบนผนังด้านหลัง"
+    },
+    "aesthetic_style": {
+      "visual_core": "ภาพสมจริง",
+      "vibe": "Gen Z Infl"
+    }
+  }
+}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804290245_yyhrbj_G-8HddUX0AAJbA4.jpg" width="600" alt="โปรไฟล์ / รูปประจำตัว - Gen Z อินฟลูเอนเซอร์เซลฟี่หน้ากระจกในโถงทางเดินสีพาสเทล - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804290325_vsx8to_G-8w2MhWsAANB8i.jpg" width="600" alt="โปรไฟล์ / รูปประจำตัว - Gen Z อินฟลูเอนเซอร์เซลฟี่หน้ากระจกในโถงทางเดินสีพาสเทล - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804290419_4oztcw_G-8w2OvWIAAvfYU.jpg" width="600" alt="โปรไฟล์ / รูปประจำตัว - Gen Z อินฟลูเอนเซอร์เซลฟี่หน้ากระจกในโถงทางเดินสีพาสเทล - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804291792_2opmkn_G-8HddUWsAA21S7.jpg" width="600" alt="โปรไฟล์ / รูปประจำตัว - Gen Z อินฟลูเอนเซอร์เซลฟี่หน้ากระจกในโถงทางเดินสีพาสเทล - Image 4">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [KeorUnreal](https://x.com/KeorUnreal)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/KeorUnreal/status/2012881277297311760)
+- **เผยแพร่เมื่อ:** 18 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6621)**
+
+---
+
+### No. 17: โปรไฟล์ / รูปประจำตัว - เซลฟี่หน้ากระจกสมจริงด้วยผมทรง Space Buns และชุดเดรสสีชมพู (ซ้ำ)
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+JSON prompt แบบละเอียดสำหรับ Nano Banana Pro เพื่อสร้างภาพเซลฟี่ในกระจกที่สมจริงของหญิงสาวที่กำลังคุกเข่าอยู่บนพื้นพรม สวมชุดเกาะอกสีชมพูพาสเทลและรองเท้าผ้าใบหุ้มข้อสูง โดยเน้นที่การแสดงออกทางสีหน้า ทรงผม (มวยอวกาศ) และรายละเอียดการจัดวางสภาพแวดล้อม
+
+#### 📝 คำสั่ง
+
+```
+{
+  "meta_data": {
+    "prompt_version": "2.0",
+    "use_case": "Photorealistic Image Generation",
+    "main_subject_count": 1
+  },
+  "subject_layer": {
+    "anatomy": {
+      "demographics": {
+        "gender": "หญิง",
+        "age_group": "วัยผู้ใหญ่ตอนต้น",
+        "ethnicity": "คอเคเซียน",
+        "skin_tone": "ผิวขาวอมชมพูพีช",
+        "build": "ผอมเพรียว ร่างเล็ก"
+      },
+      "face_detail": {
+        "eyes": {
+          "color": "น้ำเงิน/เทา",
+          "makeup": "อายไลเนอร์สีดำคมกริบแบบวิงค์, ขนตาคมชัด"
+        },
+        "nose": "จมูกเล็ก ทรงกระดุม",
+        "mouth": {
+          "shape": "อ้าปากเป็นรูปตัว 'O' (ทำปากจู๋/ประหลาดใจ)",
+          "teeth_visibility": "เห็นฟันบน",
+          "tongue_visibility": "เห็นลิ้นเล็กน้อยอยู่หลังฟัน",
+          "lip_color": "สีชมพูอ่อน ธรรมชาติ"
+        },
+        "complexion_accents": "ปัดแก้มสีชมพูกุหลาบเข้มทั่วแก้มและสันจมูก (ดูเหมือนผิวบ่มแดด)"
+      },
+      "hair": {
+        "color": "บลอนด์เข้มถึงน้ำตาลอ่อน",
+        "style_core": "มวยผมสูงสองข้างแบบยุ่งๆ",
+        "framing": "ปอยผมยาวหลวมๆ ปรกหน้า",
+        "interaction": "ตัวแบบกำลังดึงปอยผมยาวหนึ่งเส้นไปด้านข้างด้วยมือซ้าย"
+      }
+    },
+    "attire_layer": {
+      "garment_main": {
+        "item": "ชุดเกาะอก",
+        "length": "มินิ",
+        "fit": "รัดรูป/แนบเนื้อ",
+        "color": "{argument name=\"dress color\" default=\"Pastel pink\"}",
+        "texture": "ผ้าจับจีบย่น, รอยพับแนวนอนตามธรรมชาติ"
+      },
+      "accessories": {
+        "neck": "สร้อยคอโชคเกอร์ลูกปัดขนาดใหญ่สีฟ้าอมเขียว/เขียวอมน้ำเงิน"
+      },
+      "footwear": {
+        "type": "รองเท้าผ้าใบหุ้มข้อ",
+        "visibility": "เห็นรองเท้าหนึ่งข้างบนเท้าที่ยกขึ้น",
+        "color_way": "พื้นสีขาวพร้อมแผงสีน้ำเงินกรมท่าและสีเทา"
+      }
+    },
+    "pose_dynamics": {
+      "posture": "คุกเข่าอยู่บนพื้น, เข่าแยกออกจากกัน, หลังส่วนล่างโค้งเล็กน้อย",
+      "orientation": "หันหน้าเข้าหากระจก",
+      "limb_placement": {
+        "right_arm": "ยกขึ้นถือโทรศัพท์ใกล้ใบหน้า",
+        "left_arm": "เหยียดออกไปด้านข้างจับปอยผม",
+        "legs": "คุกเข่า, เท้าข้างหนึ่งยกขึ้นเล็กน้อยด้านหลัง"
+      }
+    }
+  },
+  "environment_layer": {
+    "setting_type": "โถงทางเดิน/ชานพักในบ้าน",
+    "spatial_layout": {
+      "floor": "พรมกำมะหยี่สีเทาอ่อนปูเต็มพื้นที่",
+      "walls": "ผนังทาสีฟ้าอมเทาอ่อน, บัวเชิงผนังสีขาว",
+      "background_left": "ประตูบานเกล็ดภายในสีขาวพร้อมลูกบิดสีเงิน, สวิตช์ไฟสีขาว",
+      "background_right": "บันไดพร้อมราวบันไดสีขาวและขั้นบันไดปูพรมสีเทา"
+    }
+  },
+  "composition_and_tech": {
+    "framing": {
+      "type": "เซลฟี่หน้ากระจก",
+      "angle": "ระดับสายตา",
+      "prop_device": "สมาร์ทโฟนสีขาว, เคสสีเหลือบมุก/รุ้ง, เห็นกล้องหลัง"
+    },
+    "lighting": {
+      "source": "แสงธรรมชาติภายในอาคารแบบกระจาย",
+      "direction": "ด้านหน้า/ขวา",
+      "shadows": "เงาอ่อนๆ เป็นธรรมชาติบนผนังด้านหลัง"
+    },
+    "aesthetic_style": {
+      "visual_core": "ภาพเสมือนจริง",
+      "vibe": ""
+    }
+  }
+}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804287979_vtssaf_G-8kul8XQAEeLFK.jpg" width="600" alt="โปรไฟล์ / รูปประจำตัว - เซลฟี่หน้ากระจกสมจริงด้วยผมทรง Space Buns และชุดเดรสสีชมพู (ซ้ำ) - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Emer](https://x.com/emer_web3)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/emer_web3/status/2012867953574936773)
+- **เผยแพร่เมื่อ:** 18 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6617)**
+
+---
+
+### No. 18: โปรไฟล์ / รูปประจำตัว - เซลฟี่หน้ากระจกสมจริงแบบ Photorealistic พร้อมทรงผม Space Buns และชุดเดรสสีชมพู
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+JSON prompt แบบละเอียดสำหรับ Nano Banana Pro เพื่อสร้างภาพเซลฟี่ในกระจกที่สมจริงของหญิงสาวที่กำลังคุกเข่าอยู่บนพื้นพรม สวมชุดเดรสเกาะอกสีชมพูพาสเทลและรองเท้าผ้าใบหุ้มข้อสูง โดยเน้นที่การแสดงออกทางสีหน้า ทรงผม (space buns) และรายละเอียดของสภาพแวดล้อม
+
+#### 📝 คำสั่ง
+
+```
+{
+  "meta_data": {
+    "prompt_version": "2.0",
+    "use_case": "Photorealistic Image Generation",
+    "main_subject_count": 1
+  },
+  "subject_layer": {
+    "anatomy": {
+      "demographics": {
+        "gender": "หญิง",
+        "age_group": "วัยผู้ใหญ่ตอนต้น",
+        "ethnicity": "คอเคเซียน",
+        "skin_tone": "ผิวขาวอมชมพูพีชโทนอุ่น",
+        "build": "ผอมเพรียว ร่างเล็ก"
+      },
+      "face_detail": {
+        "eyes": {
+          "color": "น้ำเงิน/เทา",
+          "makeup": "อายไลเนอร์สีดำคมชัดแบบวิงค์, ขนตาคมชัด"
+        },
+        "nose": "จมูกเล็ก ทรงกระดุม",
+        "mouth": {
+          "shape": "อ้าปากเป็นรูปตัว 'O' (ทำปากจู๋/ประหลาดใจ)",
+          "teeth_visibility": "เห็นฟันบน",
+          "tongue_visibility": "เห็นลิ้นเล็กน้อยอยู่หลังฟัน",
+          "lip_color": "สีชมพูอ่อน ธรรมชาติ"
+        },
+        "complexion_accents": "ปัดแก้มสีชมพูกุหลาบเข้มทั่วแก้มและสันจมูก (ดูเหมือนผิวบ่มแดด)"
+      },
+      "hair": {
+        "color": "บลอนด์เข้มถึงน้ำตาลอ่อน",
+        "style_core": "มวยผมสูงสองข้างแบบยุ่งๆ",
+        "framing": "ปอยผมยาวหลวมๆ กรอบหน้า",
+        "interaction": "ตัวแบบกำลังดึงปอยผมยาวเส้นหนึ่งไปด้านข้างด้วยมือซ้าย"
+      }
+    },
+    "attire_layer": {
+      "garment_main": {
+        "item": "ชุดเกาะอก",
+        "length": "สั้นเหนือเข่า",
+        "fit": "รัดรูป/แนบเนื้อ",
+        "color": "{argument name=\"dress color\" default=\"Pastel pink\"}",
+        "texture": "ผ้าจับจีบย่น, รอยพับแนวนอนตามธรรมชาติ"
+      },
+      "accessories": {
+        "neck": "สร้อยคอโชคเกอร์ลูกปัดขนาดใหญ่สีเทอร์ควอยซ์/เขียวอมน้ำเงิน"
+      },
+      "footwear": {
+        "type": "รองเท้าผ้าใบหุ้มข้อ",
+        "visibility": "เห็นรองเท้าหนึ่งข้างบนเท้าที่ยกขึ้น",
+        "color_way": "พื้นสีขาวพร้อมแผงสีน้ำเงินกรมท่าและสีเทา"
+      }
+    },
+    "pose_dynamics": {
+      "posture": "คุกเข่าอยู่บนพื้น, เข่าแยกออกจากกัน, หลังส่วนล่างโค้งเล็กน้อย",
+      "orientation": "หันหน้าเข้าหากระจก",
+      "limb_placement": {
+        "right_arm": "ยกขึ้นถือโทรศัพท์ใกล้ใบหน้า",
+        "left_arm": "ยื่นออกไปด้านข้างจับปอยผม",
+        "legs": "คุกเข่า, เท้าข้างหนึ่งยกขึ้นเล็กน้อยด้านหลัง"
+      }
+    },
+    "environment_layer": {
+      "setting_type": "โถงทางเดิน/ชานพักในบ้าน",
+      "spatial_layout": {
+        "floor": "พรมกำมะหยี่สีเทาอ่อนปูเต็มพื้นที่",
+        "walls": "ทาสีฟ้าอมเทาอ่อน, บัวเชิงผนังสีขาว",
+        "background_left": "ประตูบานเกล็ดภายในสีขาวพร้อมลูกบิดสีเงิน, สวิตช์ไฟสีขาว",
+        "background_right": "บันไดพร้อมราวบันไดสีขาวและขั้นบันไดปูพรมสีเทา"
+      }
+    },
+    "composition_and_tech": {
+      "framing": {
+        "type": "เซลฟี่หน้ากระจก",
+        "angle": "ระดับสายตา",
+        "prop_device": "สมาร์ทโฟนสีขาว, เคสสีเหลือบมุก/รุ้ง, เห็นกล้องหลัง"
+      },
+      "lighting": {
+        "source": "แสงธรรมชาติภายในอาคารแบบกระจาย",
+        "direction": "ด้านหน้า/ขวา",
+        "shadows": "เงาอ่อนๆ เป็นธรรมชาติบนผนังด้านหลัง"
+      },
+      "aesthetic_style": {
+        "visual_core": "ภาพเสมือนจริง",
+        "vibe": ""
+      }
+    }
+  }
+}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804277697_9ns3jh_G-8HddUX0AAJbA4.jpg" width="600" alt="โปรไฟล์ / รูปประจำตัว - เซลฟี่หน้ากระจกสมจริงแบบ Photorealistic พร้อมทรงผม Space Buns และชุดเดรสสีชมพู - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804278178_tuzoub_G-8HddUWsAA21S7.jpg" width="600" alt="โปรไฟล์ / รูปประจำตัว - เซลฟี่หน้ากระจกสมจริงแบบ Photorealistic พร้อมทรงผม Space Buns และชุดเดรสสีชมพู - Image 2">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Melisa♡](https://x.com/xmliisu)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/xmliisu/status/2012835782151594157)
+- **เผยแพร่เมื่อ:** 18 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6607)**
+
+---
+
+### No. 19: โปรไฟล์ / รูปประจำตัว - ภาพเซลฟี่สมาร์ทโฟนมุมสูงกับแมวดำ
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+ข้อความแจ้งการสร้างภาพที่มีเทคนิคสูง มุ่งเน้นไปที่การจำลองภาพเซลฟี่มุมสูงจากด้านบนที่ถ่ายด้วยกล้องสมาร์ทโฟน ข้อความแจ้งนี้กำหนดโหมดความล้มเหลวของกล้องอย่างละเอียด (การตัดแสงจ้า, สัญญาณรบกวนสี), การบิดเบี้ยวของเลนส์ (barrel เล็กน้อย), และเอฟเฟกต์การถ่ายภาพเชิงคำนวณ (การปรับผิวให้เรียบเนียน, sharpening halos) เพื่อเพิ่มความสมจริงทางกายภาพและเลียนแบบสุนทรียภาพเฉพาะตัว โดยมีผู้หญิงและแมวดำเป็นจุดเด่น
+
+#### 📝 คำสั่ง
+
+```
+{
+  "intent": {
+    "image_type": "selfie",
+    "era_preset": "modern_standard",
+    "notes": "เพิ่มความสมจริงทางกายภาพสูงสุดด้วยการกำหนดปฏิสัมพันธ์ระหว่างแสงกับวัสดุ และโหมดความล้มเหลวของเซ็นเซอร์"
+  },
+  "subjects": {
+    "count": 1,
+    "primary": {
+      "type": "person",
+      "age_range": "20-25",
+      "gender_presentation": "female",
+      "region_target": "unspecified",
+      "expression": "เป็นกลาง, มองขึ้นไป",
+      "pose": "มองตรงมาที่กล้องจากด้านล่าง",
+      "gaze": "มองเข้าไปในเลนส์"
+    },
+    "additional": [
+      {
+        "type": "black cat",
+        "position": "ระดับพื้น, มองขึ้นไป",
+        "material": "ขนหนาแน่นแบบออร์แกนิกพร้อมหนวดโปร่งแสง"
+      }
+    ]
+  },
+  "framing_and_perspective": {
+    "framing": "high_angle_plunging",
+    "subject_fill_ratio": 0.82,
+    "camera_angle": "directly_overhead_downward",
+    "distance": "arm_length",
+    "camera_class": "smartphone_front",
+    "lens_equiv_mm": 24,
+    "distortion": {
+      "type": "mild_barrel",
+      "strength_1to5": 4
+    },
+    "perspective_effects": {
+      "foreground_scale_emphasis_1to5": 5,
+      "nose_emphasis_1to5": 3,
+      "ear_recession_1to5": 4
+    },
+    "depth_of_field": {
+      "mode": "minimal",
+      "strength_1to5": 2,
+      "focus_target": "eyes"
+    }
+  },
+  "lighting_and_exposure": {
+    "key_light": {
+      "type": "overhead_panel",
+      "direction": "top_down",
+      "hardness_1to5": 5,
+      "halo_bloom_1to5": 2
+    },
+    "exposure_behavior": {
+      "auto_exposure": true,
+      "hdr_tone_mapping_1to5": 4,
+      "overall_brightness_1to5": 5,
+      "contrast_1to5": 3,
+      "shadow_depth_1to5": 2,
+      "highlight_overflow_1to5": 5
+    },
+    "failure_modes_active": {
+      "highlight_clipping": true,
+      "shadow_chroma_noise": true,
+      "denoise_smear": false,
+      "sharpen_halos": true,
+      "motion_blur": false,
+      "jpeg_ringing_banding": false,
+      "banding_in_gradients": false,
+      "focus_falloff_edge_softness": true
+    }
+  },
+  "computational_pipeline": {
+    "skin_smoothing": {
+      "method": "edge_aware",
+      "strength_1to5": 2,
+      "specular_preservation": "required"
+    },
+    "sharpening": {
+      "strength_1to5": 3,
+      "halo_risk_1to5": 2
+    },
+    "noise_and_denoise": {
+      "shadow_chroma_noise_1to5": 3,
+      "denoise_smear_1to5": 2,
+      "grain_strength_1to5": 2
+    },
+    "compression": {
+      "jpeg_artifacts_1to5": 1,
+      "banding_risk_1to5": 1
+    },
+    "white_balance": {
+      "mode": "auto",
+      "highlight_temp_bias": "cool",
+      "shadow_temp_bias": "neutral"
+    }
+  },
+  "region_and_face_feature_sliders": {
+    "non_stereotype_policy": "sliders_over_labels",
+    "beauty_mark_under_right_eye": false,
+    "sliders_1to5": {
+      "face_oval_vline_1to5": 3,
+      "cheekbone_prominence_1to5": 3,
+      "brow_definition_1to5": 3,
+      "eye_emphasis_1to5": 4,
+      "eyelid_crease_definition_1to5": 3,
+      "nose_bridge_definition_1to5": 3,
+      "lip_fullness_1to5": 3
+    }
+  }
+}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804295304_b0lxqb_G-8FTwBXgAEjkOg.jpg" width="600" alt="โปรไฟล์ / รูปประจำตัว - ภาพเซลฟี่สมาร์ทโฟนมุมสูงกับแมวดำ - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Emily](https://x.com/IamEmily2050)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/IamEmily2050/status/2012833771528307100)
+- **เผยแพร่เมื่อ:** 18 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6627)**
+
+---
+
+### No. 20: โพสต์บนโซเชียลมีเดีย - ภาพโฆษณาหนังสือสไตล์ Train-ad
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+ข้อความแจ้ง (Prompt) ภาษาญี่ปุ่นแบบละเอียดสำหรับการสร้างโฆษณาแนวหนังสือธุรกิจขนาด 16:9 ที่มีรูปภาพหนังสือเฉพาะพร้อมจุดเน้นข้อความภาษาญี่ปุ่น
+
+#### 📝 คำสั่ง
+
+```
+โปรดสร้างภาพโฆษณา
+
+==== ข้อมูลจำเพาะของโฆษณา ===
+- อัตราส่วนภาพ: 16:9 (แนวนอน)
+- ผลิตภัณฑ์ที่จะโฆษณา: หนังสือในภาพที่แนบมาแรก
+- จุดดึงดูดสายตาหลัก: วางหนังสือจากภาพที่แนบมาแรกในลักษณะสามมิติ
+- ภาษา: ญี่ปุ่น
+- สไตล์: โฆษณาสำหรับหนังสือธุรกิจ
+
+# ข้อความที่จะรวม:
+- ข้อความนำ: 【ตัดสินใจพิมพ์ซ้ำภายในหนึ่งสัปดาห์หลังวางจำหน่าย】
+
+หนังสือ “{argument name="book_title_en" default="Designing from Zero with AI"}” วางจำหน่ายแล้วและกำลังไปได้สวย
+
+อันดับหนังสือขายดีของ Amazon
+ติดอันดับ 1 ในหมวดการออกแบบเชิงพาณิชย์ (ณ วันที่ 10/15)
+https://t.co/QxbYpfFVj6
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1763885539326_yao7in_G6WBYReawAAcp2x.jpg" width="600" alt="โพสต์บนโซเชียลมีเดีย - ภาพโฆษณาหนังสือสไตล์ Train-ad - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [KAWAI](https://x.com/kawai_design)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/kawai_design/status/1992142466255114727)
+- **เผยแพร่เมื่อ:** 22 พฤศจิกายน 2568
+- **ภาษา:** ja
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=532)**
+
+---
+
+### No. 21: โพสต์บนโซเชียลมีเดีย - ภาพบุคคลในร้านอาหารกลางแจ้งที่ลอนดอนพร้อม Nano Banana Pro
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+ภาพถ่ายสมจริงของหญิงสาวในร้านอาหารกลางแจ้งอันเงียบสงบในลอนดอนเช้าวันหนึ่งของเดือนมีนาคมที่อากาศสดชื่น โดยมีระยะชัดตื้นและให้ความรู้สึกเหมือนถ่ายด้วยโทรศัพท์แบบแคนดิด
+
+#### 📝 คำสั่ง
+
+```
+สร้างภาพเสมือนจริงของหญิงสาวคนหนึ่งกำลังนั่งอยู่ในร้านอาหารกลางแจ้งบรรยากาศสบาย ๆ ในกรุง {argument name="city in english" default="London"} ในเช้าวันพุธที่อากาศเย็นสบายของเดือนมีนาคม ปี {argument name="year in english" default="2025"} ท้องฟ้าปลอดโปร่ง อากาศในฤดูใบไม้ผลิสดชื่น และเมืองรู้สึกสงบขณะที่กำลังตื่นขึ้นมา เธอเป็นจุดโฟกัสของภาพ โดยสวมผ้าพันคอเบา ๆ กำลังคนชาเบา ๆ พลางมองออกไปด้านข้างด้วยสีหน้าครุ่นคิด ทุกสิ่งที่อยู่เบื้องหลังเธอ ตั้งแต่บริกรที่กำลังเคลื่อนไหวไปจนถึงการจราจรยามเช้าที่เบาบาง ควรจะเบลออย่างนุ่มนวล ทำให้ภาพมีบรรยากาศที่เป็นธรรมชาติและเป็นกันเองราวกับเป็นช่วงเวลาที่ถ่ายด้วยโทรศัพท์มือถือแบบไม่ได้ตั้งใจ
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1764909307226_bcwb2i_G7QIraQaoAANflM.jpg" width="600" alt="โพสต์บนโซเชียลมีเดีย - ภาพบุคคลในร้านอาหารกลางแจ้งที่ลอนดอนพร้อม Nano Banana Pro - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1764909309972_89pbp7_G7QIrrebwAAGCPK.jpg" width="600" alt="โพสต์บนโซเชียลมีเดีย - ภาพบุคคลในร้านอาหารกลางแจ้งที่ลอนดอนพร้อม Nano Banana Pro - Image 2">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Johnn](https://x.com/john_my07)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/john_my07/status/1996230085645623770)
+- **เผยแพร่เมื่อ:** 3 ธันวาคม 2568
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=743)**
+
+---
+
+### No. 22: โพสต์บนโซเชียลมีเดีย - พรอมต์คอมโพสิตโปรโมตโซเชียลมีเดีย
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+พรอมต์ Nano Banana Pro ที่มีโครงสร้างสูง ซึ่งออกแบบมาเพื่อสร้างภาพคอมโพสิต โดยที่ตัวละคร (อ้างอิงจากภาพต้นฉบับ) ถูกซ้อนทับลงบนภาพหน้าจอของหน้าโปรไฟล์โซเชียลมีเดีย โดยกำลังชี้ไปที่ปุ่ม 'ติดตาม' อย่างชัดเจน พรอมต์นี้ระบุถึงความสอดคล้องของตัวตน มุมมองเซลฟี่มุมสูง และท่าทางมือที่ละเอียดเพื่อเลียนแบบการกดปุ่มติดตาม โดยมีเป้าหมายเพื่อสร้างสไตล์โปรโมทแบบอินฟลูเอนเซอร์
+
+#### 📝 คำสั่ง
+
+```
+{
+  "edit_type": "creative_composite_layering",
+  "source": {
+    "_hint": "ตรรกะพื้นฐาน: ตัวละคร (อ้างอิง 1) ซ้อนทับอยู่ด้านบนของภาพพื้นหลัง (อ้างอิง 2)",
+    "mode": "EDIT",
+    "reference_images": {
+      "first": "foreground_character_person",
+      "second": "background_scenery_or_pattern"
+    },
+    "preserve_from_first": {
+      "same_person_or_group": true,
+      "same_faces": true,
+      "same_hairstyles": true,
+      "same_outfits": true
+    }
+  },
+  "identity": {
+    "keep_identity_consistent": true,
+    "expression": "bright_engaging_smile_at_camera"
+  },
+  "camera_effect": {
+    "_hint": "สไตล์เซลฟี่มุมสูง สร้างความลึกระหว่างมือกับใบหน้า",
+    "perspective": "high_angle_shot_looking_down",
+    "style": "social_media_call_to_action",
+    "depth_of_field": "focus_on_face_and_pointing_finger",
+    "framing": "character_centered_with_space_at_top_right"
+  },
+  "pose": {
+    "_hint": "การกระทำหลัก: นอนอยู่แต่กำลังชี้ไปที่พื้นที่ปุ่ม 'ติดตาม' (มุมขวาบน)",
+    "pose_style": "lying_down_or_reclining_on_back",
+    "face_direction": "looking_directly_up_into_lens",
+    "hand_gestures": {
+      "right_hand_action": "pointing_index_finger",
+      "target_direction": "upper_right_corner_45_degrees",
+      "purpose": "mimicking_pressing_subscribe_button",
+      "arm_position": "extended_towards_camera_top_right"
+    },
+    "body_language": "inviting_and_energetic",
+    "style_tags": [
+      "kpop_idol_fan_service",
+      "influencer_promo_style",
+      "dynamic_perspective"
+    ]
+  },
+  "background_integration": {
+    "_hint": "ภาพอ้างอิงที่สองคือพื้นหลัง/พื้น",
+    "method": "full_background_replacement",
+    "target_area": "entire_canvas_behind_character",
+    "content_source": "reference_image_second",
+    "perspective_match": "flat_lay_style",
+    "rules": {
+      "character_must_be_top_layer": true,
+      "leave_space_in_upper_right_for_ui": true
+    }
+  },
+  "composition": {
+    "_hi": ""
+  }
+}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890722190_d6cx29_G_Fa-sGXwAASQrG.jpg" width="600" alt="โพสต์บนโซเชียลมีเดีย - พรอมต์คอมโพสิตโปรโมตโซเชียลมีเดีย - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [BeautyVerse](https://x.com/BeautyVerse_Lab)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/BeautyVerse_Lab/status/2013490554466939282)
+- **เผยแพร่เมื่อ:** 20 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6821)**
+
+---
+
+### No. 23: โพสต์บนโซเชียลมีเดีย - พรอมต์สร้างภาพเสมือนจริงระดับ Ultra-Photorealistic ของ Dark Influencer
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+พรอมต์ในรูปแบบ JSON ที่มีรายละเอียดสูงสำหรับสร้างภาพที่สมจริงเป็นพิเศษของตัวแบบหญิงที่กำลังถ่ายเซลฟี่หน้ากระจกในห้องแต่งตัวของเพนต์เฮาส์หรู โดยเน้นความสมจริงแบบอินฟลูเอนเซอร์ในที่มืด แสงน้อย และผิวสัมผัสที่เป็นธรรมชาติ
+
+#### 📝 คำสั่ง
+
+```
+{
+  "meta": {
+    "aspect_ratio": "9:16",
+    "quality": "ultra_photorealistic",
+    "resolution": "8k",
+    "camera": "iPhone 15 Pro",
+    "lens": "26mm",
+    "style": "dark influencer realism, low light iphone look, natural skin texture, subtle grain, imperfect handheld framing"
+  },
+  "scene": {
+    "location": "penthouse luxury dressing room",
+    "environment": [
+      "floor-to-ceiling mirror panels",
+      "black glossy wardrobe doors",
+      "warm beige velvet chair",
+      "open jewelry tray with scattered items",
+      "dim city skyline visible through glass"
+    ],
+    "time": "after midnight",
+    "atmosphere": "private, expensive, post-party heat, dangerously intimate"
+  },
+  "lighting": {
+    "type": "low ambient + warm accent",
+    "sources": [
+      "warm dim lamp behind subject",
+      "tiny LED strips inside wardrobe shelves",
+      "faint city glow from window"
+    ],
+    "direction": "back + side rim light shaping hips, waist and chest",
+    "effect": "deep shadows, warm highlights on curves, cinematic darkness, subtle iphone noise"
+  },
+  "subject": {
+    "gender": "{argument name=\"gender\" default=\"female\"}",
+    "age_vibe": "young adult",
+    "ethnicity": "eastern european blonde",
+    "body": {
+      "type": "slim hourglass",
+      "chest": "very full and heavy presence",
+      "waist": "tiny",
+      "hips": "round and lifted",
+      "legs": "long, smooth, elegant"
+    },
+    "skin": {
+      "tone": "porcelain with warm low-light glow",
+      "texture": "real pores, natural sheen, not airbrushed"
+    },
+    "hair": {
+      "color": "platinum blonde",
+      "style": "long loose waves",
+      "details": "glossy highlights catching warm lamp light"
+    },
+    "face": {
+      "structure": "very pretty, doll-like",
+      "expression": "cold calm confidence",
+      "eyes": "light blue, half-lidded",
+      "mouth": "full lips slightly parted",
+      "makeup": "soft glam, heavy lashes, subtle contour, glossy lips"
+    }
+  },
+  "pose": {
+    "overall": "mirror selfie, standing 3/4 angle, deep arch",
+    "lower_body": {
+      "legs": "one leg straight, other knee softly bent",
+      "stance": "stable and intentional"
+    },
+    "hips": {
+      "position": "pushed back and slightly tilted",
+      "effect": "hips dominate frame with shadow-silhouette"
+    },
+    "torso": {
+      "arch": "deep lower-back arch",
+      "chest": "forward naturally",
+      "posture": "quiet dominance, monetized confidence"
+    },
+    "arms": {
+      "one_arm": "hand lightly touching mirror edge",
+      "other_arm": "holding phone low near hip"
+    },
+    "head": {
+      "tilt": "slight tilt",
+      "gaze": "looking at phone screen through mirror, unbothered"
+    }
+  },
+  "outfit": {
+    "clothing": {
+      "top": {
+        "type": "ultra-thin black stretch crop top",
+        "fit": "tight, braless, slight transparency under warm light",
+        "details": "fabric tension and subtle contour visible, tasteful but obvious"
+      },
+      "bott": "..."
+    }
+  }
+}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890742772_2kidkw_G-fbe_DWIAEJy3e.jpg" width="600" alt="โพสต์บนโซเชียลมีเดีย - พรอมต์สร้างภาพเสมือนจริงระดับ Ultra-Photorealistic ของ Dark Influencer - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [babydoll](https://x.com/bananababydoll)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/bananababydoll/status/2013488410506179036)
+- **เผยแพร่เมื่อ:** 20 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6843)**
+
+---
+
+### No. 24: โพสต์บนโซเชียลมีเดีย - พรอมต์ตารางทรงผมรับปีใหม่ (ผู้หญิง)
+
+![Language-ZH](https://img.shields.io/badge/Language-ZH-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+พรอมต์สำหรับ Nano Banana Pro ที่ออกแบบมาเพื่อสร้างภาพคอลลาจขนาด 4x3 ของผู้หญิงคนเดียวกัน โดยมีทรงผมที่หลากหลาย (ผมตรงยาว, ผมหางม้าสูง, ผมมวยยุ่ง, ผมสั้นปิกซี่ ฯลฯ) โดยเน้นความสอดคล้องของลักษณะใบหน้าอย่างเคร่งครัด, เสื้อผ้า/การแต่งหน้าที่เป็นกลาง, แสงสตูดิโอที่นุ่มนวล และผิวที่ดูสมจริงระดับภาพถ่าย เพื่อสร้างชุดภาพบุคคลระดับมืออาชีพสำหรับเป็นแรงบันดาลใจในการทำผม
+
+#### 📝 คำสั่ง
+
+```
+นี่คือภาพคอลลาจคุณภาพสูงที่แสดงบุคคลคนเดียวกันที่มีลักษณะใบหน้าและการแสดงออกที่เหมือนกันทุกประการ โดยจัดแสดงในหลายเฟรม แต่ละเฟรมมีทรงผมที่แตกต่างกัน แต่ละเฟรมแสดงทรงผมที่เป็นเอกลักษณ์ เช่น {argument name="Hairstyle List" default="ผมยาวตรง, ผมหางม้าสูง, ผมมวยยุ่ง, ผมซอยสั้น, ผมเปียคาด, ผมดัดลอนอ่อน, ผมบ๊อบสั้นหน้าม้า, ผมมวยต่ำ, ผมเปียข้าง และผมดัดลอนหลวม"}. ภาพถ่ายทั้งหมดใช้เสื้อผ้าและเครื่องสำอางที่เป็นกลาง แสงสตูดิโอที่นุ่มนวล พื้นหลังเบลอโทนอุ่น ผิวสัมผัสที่สมจริง ความสมมาตรของใบหน้าที่สม่ำเสมอ รายละเอียดที่ชัดเจน สไตล์ความงามแบบบรรณาธิการ การจัดวางแบบตาราง 4x3 และเป็นภาพถ่ายบุคคลระดับมืออาชีพ
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890721130_1ebzv7_G_FVPjNW0AAQGr2.jpg" width="600" alt="โพสต์บนโซเชียลมีเดีย - พรอมต์ตารางทรงผมรับปีใหม่ (ผู้หญิง) - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Michelle](https://x.com/Michell81147285)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Michell81147285/status/2013485190346350696)
+- **เผยแพร่เมื่อ:** 20 มกราคม 2569
+- **ภาษา:** zh
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6820)**
+
+---
+
+### No. 25: โพสต์บนโซเชียลมีเดีย - พรอมต์ภาพบุคคลสไตล์วินเทจคาสิโนสุดหรู
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+นี่คือพรอมต์ Nano Banana แบบละเอียดสำหรับสร้างภาพบุคคลแนววินเทจและสง่างามของแบบที่นั่งอยู่บนเก้าอี้สตูลสูงในคาสิโน โดยระบุเครื่องแต่งกายของแบบ (ชุดเดรสสลิปมินิสีดำพร้อมสายรัดเพชรพลอย รองเท้าแตะแพลตฟอร์มหนา), สภาพแวดล้อม (พรมลาย Psychedelic, เก้าอี้บาร์บุผ้าสีแดง, ป้ายไฟเครื่องสล็อต) และการตั้งค่ากล้องทางเทคนิค (แฟลชตรงจากกล้อง, มุมต่ำมาก, การจำลองกล้องดิจิทัลคอมแพคยุค 2000) เพื่อให้ได้ภาพที่มีคอนทราสต์สูงและสุนทรียภาพแบบย้อนยุคของลาสเวกัส
+
+#### 📝 คำสั่ง
+
+```
+{
+  "image_generation_request": {
+    "meta_settings": {
+      "aspect_ratio": "9:16",
+      "model_version": "v6.0",
+      "stylize_value": 250,
+      "quality": "High"
+    },
+    "subject_definition": {
+      "identity_source": {
+        "method": "Image Reference",
+        "instruction": "คงลักษณะใบหน้าและทรงผมจากภาพอ้างอิงที่อัปโหลดไว้อย่างเคร่งครัด"
+      },
+      "body_language": {
+        "pose": "นั่งอยู่บนเก้าอี้สตูลสูง ลำตัวเอียง 30 องศาไปทางซ้าย ขาไขว้อย่างสง่างามที่หัวเข่าเพื่อยืดสรีระให้ดูสูงเพรียว",
+        "hands": "วางอย่างสบายๆ บนต้นขาด้านบน นิ้วมือผ่อนคลาย โชว์แหวน",
+        "gaze": "มองลงเล็กน้อยไปที่เลนส์กล้องหรือมองตรงไปที่แฟลช"
+      }
+    },
+    "fashion_and_styling": {
+      "garment_main": {
+        "item": "ชุดเดรสสลิปมินิสีดำ",
+        "fabric": "ผ้าซาตินหรือผ้าไหมผสมที่มีความเงางามสูง",
+        "fit": "รัดรูปแนบเนื้อ ทรงบอดี้คอน",
+        "details": [
+          "สายเดี่ยวเส้นเล็กประดับเพชรระยิบระยับ",
+          "คอเสื้อเว้าลึก",
+          "ชายกระโปรงสั้นเหนือเข่าเผยเรียวขา"
+        ]
+      },
+      "footwear": {
+        "item": "รองเท้าแตะแพลตฟอร์ม",
+        "style": "ส้นตึกหนา ได้รับแรงบันดาลใจจากยุค 1990s/Y2K",
+        "material": "หนังแก้วสีดำหรือผ้าซาติน",
+        "details": "สายรัดข้อเท้าหัวเข็มขัดสีเงิน, แบบเปิดนิ้วเท้า"
+      }
+    },
+    "jewelry": {
+      "ears": "ต่างหูห่วงเงินสเตอร์ลิงขนาดใหญ่",
+      "hands": "แหวนซ้อนกันหลายวงทำจากเงินละเอียดอ่อน"
+    },
+    "environmental_context": {
+      "location": "พื้นคาสิโนสไตล์วินเทจ",
+      "flooring": {
+        "type": "พรมลวดลาย",
+        "texture": "ไนลอนที่ผ่านการใช้งานมาแล้ว",
+        "design": "ลวดลายวนเวียนแบบไซคีเดลิกในโทนสีเขียวอมน้ำเงิน, ส้มไหม้, และน้ำเงินรอยัลบลู",
+        "vibe": "สุนทรียภาพแบบลาสเวกัสยุคเรโทร"
+      },
+      "furniture": {
+        "item": "เก้าอี้บาร์คาสิโน",
+        "material": "เบาะหนังเทียมสีแดงแบบบุปุ่ม",
+        "base": "ฐานโลหะสีบรอนซ์หรือทองแดงที่หมองคล้ำพร้อมที่พักเท้า"
+      },
+      "props_and_background": {
+        "primary_prop": "ตู้สล็อตแมชชีน",
+        "prop_details": "ป้ายไฟส่องสว่างอ่านว่า '{argument name=\"Slot Machine Marquee\" default=\"TRIPLE JACKPOT GEMS\"}', ปุ่มเรืองแสง, แสงสะท้อนจากหน้าจอกระจก",
+        "atmosphere": "ฉากหลังที่เต็มไปด้วยควัน ผู้คนพลุกพล่าน สลัวๆ พร้อมแสงโบเก้จากเครื่องจักรอื่นๆ"
+      }
+    },
+    "photography_technical": {
+      "camera_simulation": "กล้องดิจิทัลคอมแพคยุคต้นปี 2000 (เช่น Sony Cybershot หรือ Canon PowerShot)",
+      "lighting_style": {
+        "type": "แฟลชตรงจากกล้อง",
+        "characteristics": [
+          "เงาคมชัดอยู่ด้านหลังตัวแบบโดยตรง",
+          "คอนทราสต์สูง",
+          "แสงสะท้อนที่สว่างจ้าเกินไปบนผิวหนังและเนื้อผ้า",
+          "ขอบภาพมืด (Vignetted corners)"
+        ]
+      },
+      "composition": {
+        "angle": "มุมต่ำมาก (Worm's-eye view)",
+        "focus": "โฟกัสคมชัดที่ตัวแบบ, พื้นหลังเบลอเล็กน้อย",
+        "framing": "ภาพเต็มตัวเน้น"
+      }
+    }
+  }
+}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890722879_12446f_G_EOXDUXMAARheL.jpg" width="600" alt="โพสต์บนโซเชียลมีเดีย - พรอมต์ภาพบุคคลสไตล์วินเทจคาสิโนสุดหรู - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Adam也叫吉米](https://x.com/Adam38363368936)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Adam38363368936/status/2013406753770119423)
+- **เผยแพร่เมื่อ:** 20 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6822)**
+
+---
+
+### No. 26: โพสต์บนโซเชียลมีเดีย - ชุดเลานจ์แวร์เรโทรสุดอบอุ่นพร้อมขนเฟอร์เทียมฟูฟ่อง
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+ข้อความแจ้งสำหรับ Nano Banana Pro ที่เน้นการสร้างภาพ 'ชุดอยู่บ้านสุดยอด' ด้วยสุนทรียภาพแบบนิตยสารแฟชั่นที่ให้ความรู้สึกสบาย เทคนิคสำคัญคือการซ้อนคำว่า 'Shaggy faux fur' และ 'Long pile' เพื่อให้ได้ความฟูฟ่องสูงสุด ผสมผสานกับเฟอร์นิเจอร์ย้อนยุคเพื่อสร้างบรรยากาศที่มีสไตล์และสะดวกสบาย
+
+#### 📝 คำสั่ง
+
+```
+สร้างภาพ 'ชุดอยู่บ้านสุดหรู' ได้สำเร็จ หัวใจสำคัญคือการเลเยอร์ "{argument name="material1" default="Shaggy faux fur"}" และ "{argument name="material2" default="Long pile"}" เพื่อให้ได้เนื้อสัมผัสที่ฟูฟ่องนี้ เมื่อรวมกับเฟอร์นิเจอร์ย้อนยุค ก็จะสร้างบรรยากาศ Cozy ที่ชวนให้นึกถึงนิตยสารแฟชั่น
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890731238_orcxmo_G_ECNkPWoAAexds.jpg" width="600" alt="โพสต์บนโซเชียลมีเดีย - ชุดเลานจ์แวร์เรโทรสุดอบอุ่นพร้อมขนเฟอร์เทียมฟูฟ่อง - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890731224_365i9r_G_ECNkPWQAAKPLn.jpg" width="600" alt="โพสต์บนโซเชียลมีเดีย - ชุดเลานจ์แวร์เรโทรสุดอบอุ่นพร้อมขนเฟอร์เทียมฟูฟ่อง - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890731264_6a6xnv_G_ECNjraoAIhBrg.jpg" width="600" alt="โพสต์บนโซเชียลมีเดีย - ชุดเลานจ์แวร์เรโทรสุดอบอุ่นพร้อมขนเฟอร์เทียมฟูฟ่อง - Image 3">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [はると@AIクリエイター](https://x.com/ai_buty)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/ai_buty/status/2013392950676594917)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6832)**
+
+---
+
+### No. 27: โพสต์บนโซเชียลมีเดีย - บทบรรณาธิการ: การถ่ายภาพบนมือถือบนเครื่องบินส่วนตัวของพนักงานต้อนรับบนเครื่องบิน
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+JSON พรอมต์ที่มีรายละเอียดสูงสำหรับสร้างภาพถ่ายมือถือที่สมจริงเป็นพิเศษ (สไตล์ iPhone 15 Pro Max) ของพนักงานต้อนรับบนเครื่องบินหุ่นอวบอิ่มบนลานจอดเครื่องบินถัดจากเครื่องบินเจ็ตส่วนตัว โดยระบุเครื่องแต่งกายของเธอ (กระโปรงทรงดินสอสีน้ำเงินเข้ม, เสื้อบิกินี่ลูกไม้เล็กน้อย), ท่าทางที่ดูมีชีวิตชีวา, แสงแดดยามบ่ายที่จัดจ้าน และความงามแบบโซเชียลมีเดียที่ดูเป็นธรรมชาติ
+
+#### 📝 คำสั่ง
+
+```
+[
+  {
+    "metadata": {
+      "title": "ภาพบรรณาธิการแอร์โฮสเตสบนเครื่องบินเจ็ตส่วนตัว",
+      "style": "ภาพถ่ายมือถือแบบสมจริงขั้นสูง",
+      "target_device": "iPhone 15 Pro Max"
+    },
+    "subject": {
+      "age": "ช่วงอายุ 30 กลางๆ",
+      "ethnicity": "คอเคเซียน/เมดิเตอร์เรเนียนผสม",
+      "hair": {
+        "style": "ผมลอนยาวแบบออมเบร",
+        "color": "โคนผมสีน้ำตาลเข้มไล่ระดับไปจนถึงปลายผมสีบลอนด์ทองที่ดูเหมือนถูกแดดเลีย",
+        "texture": "มีวอลลุ่มและนุ่มสลวย"
+      },
+      "physique": {
+        "body_type": "หุ่นนาฬิกาทรายที่ดูอวบอิ่มและฟิตเฟิร์ม",
+        "bust": "หน้าอกอวบอิ่มเป็นธรรมชาติ เห็นร่องอกชัดเจน",
+        "features": "สะโพกผายโค้งมน เอวคอด ผิวพรรณเปล่งปลั่ง"
+      },
+      "makeup": "แต่งหน้าแบบธรรมชาติบางเบา มาสคาร่าอ่อนๆ ลิปกลอสสีนู้ด ไฮไลท์ที่ให้ความโกลว์อย่างละเอียด",
+      "expression": "มั่นใจ มีเสน่ห์ ยิ้มเล็กน้อยอย่างขี้เล่น"
+    },
+    "pose": {
+      "description": "ท่าโพสแบบ 'สาวๆ' ที่ดูมีชีวิตชีวา",
+      "hand_placement": {
+        "right_hand": "วางบนเอวอย่างมั่นคงเพื่อเน้นส่วนโค้งของสะโพก",
+        "left_hand": "ยกขึ้นเหนือศีรษะอย่างสง่างาม นิ้วกางออกเล็กน้อย"
+      },
+      "posture": "ถ่ายน้ำหนักไปที่ขาข้างหนึ่ง หลังแอ่นเล็กน้อย"
+    },
+    "attire": {
+      "outerwear": "ชุดเครื่องแบบแอร์โฮสเตสสีน้ำเงินเข้มแบบมืออาชีพ เสื้อเบลเซอร์สั่งตัดคลุมไหล่หรืออาจไม่มี",
+      "top": "เสื้อเชิ้ตสีขาวสะอาดตาแบบมีกระดุม ปลดกระดุมด้านบนเพื่อเผยให้เห็นเนินอกเล็กน้อย",
+      "undergarment": "เห็นชุดชั้นในบิกินี่ลูกไม้สีดำมีลวดลายโผล่ออกมาเล็กน้อยจากช่องเปิดของเสื้อเชิ้ต",
+      "bottom": "กระโปรงทรงดินสอสีน้ำเงินเข้มเอวสูง รัดรูป",
+      "accessories": "ต่างหูห่วงทองขนาดเล็ก สร้อยคอทองคำเส้นเล็ก"
+    },
+    "environment": {
+      "location": "ลานจอดเครื่องบิน สนามบิน ข้างเครื่องบินเจ็ตส่วนตัวสุดหรู",
+      "jet_details": "ลำตัวเครื่องบินสีขาวเมทัลลิกเพรียวบาง ตกแต่งด้วยโครเมียม ประตูบันไดเครื่องบินกางออก",
+      "background": "ท้องฟ้าสีครามสดใส ไอระเหยจากความร้อนของรันเวย์ที่อยู่ไกลออกไป พื้นคอนกรีตที่อาบไล้ด้วยแสงแดด"
+    },
+    "photography": {
+      "camera_model": "iPhone 15 Pro, กล้องหลัก",
+      "focal_length": "เลนส์มุมกว้าง 24 มม.",
+      "lighting": "แสงแดดยามบ่ายที่จัดจ้าน เงาธรรมชาติ คอนทราสต์สูง แสงแฟลร์เล็กน้อย",
+      "technical_traits": "ระยะชัดลึกสูง รายละเอียดผิวคมชัด การประมวลผล HDR บนมือถือ ความละเอียด 4k สไตล์ภาพถ่ายโซเชียลมีเดียแบบเป็นธรรมชาติ",
+      "composition": "ภาพเต็มตัว มุมกล้องต่ำเล็กน้อยเพื่อเน้นความสูงและส่วนโค้งเว้า"
+    }
+  }
+]
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890658898_88efkj_G_D49X3W4AAqNyk.jpg" width="600" alt="โพสต์บนโซเชียลมีเดีย - บทบรรณาธิการ: การถ่ายภาพบนมือถือบนเครื่องบินส่วนตัวของพนักงานต้อนรับบนเครื่องบิน - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890658913_ku55jm_G_D49XqWgAApZv8.jpg" width="600" alt="โพสต์บนโซเชียลมีเดีย - บทบรรณาธิการ: การถ่ายภาพบนมือถือบนเครื่องบินส่วนตัวของพนักงานต้อนรับบนเครื่องบิน - Image 2">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Maya](https://x.com/mayadelmare)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/mayadelmare/status/2013382894891212811)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6727)**
+
+---
+
+### No. 28: โพสต์บนโซเชียลมีเดีย - ภาพพอร์เทรตบรรณาธิการในออฟฟิศที่ได้แรงบันดาลใจจาก Ana de Armas
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+JSON prompt ที่มีรายละเอียดสูงสำหรับสร้างภาพบุคคลระยะใกล้คุณภาพระดับปกนิตยสารที่สมจริงสุด ๆ ของผู้หญิงที่ได้รับแรงบันดาลใจจาก Ana de Armas โดยระบุชุดทูพีซสีแดงสด รูปร่างนักกีฬา ผิวเงางามพร้อมเหงื่อออกเล็กน้อย และพื้นหลังสำนักงานที่เบลออย่างนุ่มนวลพร้อมกองกระดาษ โดยใช้แสงไฟแบบสตูดิโอภาพยนตร์
+
+#### 📝 คำสั่ง
+
+```
+{
+  "type": "image_generation_prompt",
+  "concept": {
+    "description": "ภาพถ่ายบุคคลระยะใกล้คุณภาพระดับปกนิตยสารที่สมจริงสุด ๆ ของผู้หญิงสวยที่มีลักษณะเฉพาะที่ได้รับแรงบันดาลใจจาก {argument name=\"celebrity name\" default=\"Ana de Armas\"}",
+    "intent": "ภาพถ่ายแฟชั่นแนวบรรณาธิการที่มีความสมจริงแบบภาพยนตร์",
+    "originality_note": "ตัวแบบเป็นคนหน้าเหมือนที่ได้รับแรงบันดาลใจจาก Ana de Armas ไม่ใช่ภาพจำลองที่เหมือนเป๊ะ"
+  },
+  "subject": {
+    "gender": "หญิง",
+    "age_range": "ช่วงอายุ 30 ต้น ๆ",
+    "ethnicity": "ละติน่า / ได้รับแรงบันดาลใจจากคิวบา-สเปน",
+    "facial_features": {
+      "structure": "ใบหน้ารูปไข่ที่อ่อนโยน, โหนกแก้มที่สง่างาม, กรามที่ละเอียดอ่อน",
+      "eyes": "ดวงตาโตทรงอัลมอนด์, สีน้ำตาลอบอุ่น, เปลือกตาที่ผ่อนคลาย",
+      "lips": "ริมฝีปากอวบอิ่มเป็นธรรมชาติที่เผยอเล็กน้อย",
+      "expression": "ดูเนือย ๆ, สงบ, เย้ายวนอย่างละเอียดอ่อน, มั่นใจอย่างผ่อนคลาย"
+    },
+    "body_visibility": {
+      "framing": "ภาพถ่ายบุคคลระยะใกล้ที่ขยายลงมาต่ำกว่าเอว",
+      "posture": "ตั้งตรงแต่ผ่อนคลาย, ท่าโพสแบบบรรณาธิการที่เป็นธรรมชาติ"
+    }
+  },
+  "body": {
+      "build": "รูปร่างนักกีฬาและเพรียวบาง",
+      "musculature": [
+        "กล้ามเนื้อหน้าท้องที่ชัดเจน",
+        "แขนที่กระชับ",
+        "ต้นขาที่เฟิร์ม"
+   },
+  "wardrobe": {
+    "outfit_type": "ชุดสองชิ้น",
+    "color": "สีแดงสดเข้ม",
+    "top": {
+      "style": "เข้ารูป, เรียบง่าย, ทันสมัย",
+      "fabric": "ผ้าเรียบเนียน, สะท้อนแสงเล็กน้อย"
+    },
+    "bottom": {
+      "style": "กระโปรงสั้น",
+      "fit": "เข้ารูป, ทรงทันสมัย",
+      "visibility": "มองเห็นได้ชัดเจนต่ำกว่าเอว"
+    }
+  },
+  "skin_and_texture": {
+    "skin_quality": "รายละเอียดสูง, มองเห็นรูขุมขนตามธรรมชาติ",
+    "finish": "มันวาว, เปล่งประกาย",
+    "effect": "เหงื่อหรือความมันเล็กน้อยบนลำตัวและหน้าอก, เพิ่มความสมจริง",
+    "tone": "โทนอุ่น, เปล่งปลั่งสุขภาพดี"
+  },
+  "hair_and_makeup": {
+    "hair": {
+      "style": "จัดแต่งทรงอย่างอ่อนโยน, ผมลอนคลาย",
+      "color": "สีน้ำตาลเข้ม",
+      "texture": "เงางามตามธรรมชาติพร้อมการเคลื่อนไหวเล็กน้อย"
+    },
+    "makeup": {
+      "style": "การแต่งหน้าแบบบรรณาธิการที่หรูหรา",
+      "details": "ผิวฉ่ำวาว, ดวงตาที่คมชัดอย่างอ่อนโยน, ริมฝีปากธรรมชาติพร้อมกลอสเล็กน้อย"
+    }
+  },
+  "background": {
+    "environment": "ฉากภายในอาคาร",
+    "primary_elements": [
+      "พื้นผิวโต๊ะทำงานหรือโต๊ะ",
+      "กองกระดาษ"
+    ],
+    "paper_details": {
+      "brightness": "สีขาวสว่างบางส่วน",
+      "arrangement": "จัดวางแบบไม่เป็นระเบียบเล็กน้อย, กองซ้อนกัน",
+      "focus": "เบลอเล็กน้อยเพื่อคงความโดดเด่นของตัวแบบ"
+    },
+    "depth_of_field": "ชัดตื้น, โบเก้แบบภาพยนตร์"
+  },
+  "lighting": {
+    "style": "แสงสตูดิโอแบบภาพยนตร์",
+    "key_light": "แสงนุ่มนวลแต่มีทิศทาง, เน้นโครงสร้างใบหน้า",
+    "fill_light": "แสงเติมที่นุ่มนวลเพื่อรักษารายละเอียดผิว",
+    "highlights": "เน้นบริเวณผิวที่มันวาว",
+    "shadows": "เงาที่นุ่มนวล, ควบคุมได้, คอนทราสต์แบบนิตยสาร"
+  },
+  "camera": {
+    "shot_type": "ภาพถ่ายบุคคลระยะใกล้",
+    "lens": "เลนส์ไพรม์ 85 มม.",
+    "aperture": "f/1.8",
+    "focus": "คมชัดที่ดวงตา",
+    "sens"
+  }
+}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890657609_tc4s5n_G_DmfveWsAAMRrU.jpg" width="600" alt="โพสต์บนโซเชียลมีเดีย - ภาพพอร์เทรตบรรณาธิการในออฟฟิศที่ได้แรงบันดาลใจจาก Ana de Armas - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890657539_vhs88q_G_Dmf3UW8AEb1yc.jpg" width="600" alt="โพสต์บนโซเชียลมีเดีย - ภาพพอร์เทรตบรรณาธิการในออฟฟิศที่ได้แรงบันดาลใจจาก Ana de Armas - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890657668_k3r9rb_G_DmfxnXoAAlUIp.jpg" width="600" alt="โพสต์บนโซเชียลมีเดีย - ภาพพอร์เทรตบรรณาธิการในออฟฟิศที่ได้แรงบันดาลใจจาก Ana de Armas - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890658519_89hgql_G_Dmf7EXUAAH--v.jpg" width="600" alt="โพสต์บนโซเชียลมีเดีย - ภาพพอร์เทรตบรรณาธิการในออฟฟิศที่ได้แรงบันดาลใจจาก Ana de Armas - Image 4">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [KeorUnreal](https://x.com/KeorUnreal)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/KeorUnreal/status/2013362480471314461)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6726)**
+
+---
+
+### No. 29: โพสต์บนโซเชียลมีเดีย - พรอมต์การถ่ายภาพเซลฟี่หน้ากระจกด้วย iPhone สำหรับการเปลี่ยนตัวละคร
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+พรอมต์ในรูปแบบ JSON ที่มีรายละเอียดสูง ซึ่งออกแบบมาเพื่อสร้างภาพเซลฟี่ในกระจกด้วย iPhone ที่สมจริงเป็นพิเศษ โดยระบุพารามิเตอร์ทางเทคนิคที่ซับซ้อน เช่น ความละเอียด 8K, การประมวลผล Apple Smart HDR และคุณลักษณะของตัวแบบที่มีรายละเอียด (ท่าทาง, เสื้อผ้า, พื้นผิว) พร้อมทั้งกำหนดให้เปลี่ยนตัวแบบเริ่มต้นด้วยตัวละครอ้างอิงที่ให้มาอย่างชัดเจน ทำให้เหมาะสำหรับการสร้างภาพที่ล็อกอัตลักษณ์
+
+#### 📝 คำสั่ง
+
+```
+{
+  "prompt_type": "iphone_mirror_selfie_photography",
+  "capture_device": {
+    "device": "iPhone Pro",
+    "camera_mode": "Mirror Selfie - Portrait",
+    "lens_equivalent": "เลนส์ไวด์ด้านหลังของ iPhone",
+    "processing": "Apple Smart HDR + Deep Fusion",
+    "look": "เป็นธรรมชาติ, สะอาดตา, ภาพสะท้อนในกระจกที่สมจริง"
+  },
+  "quality": {
+    "resolution": "8K",
+    "sharpness": "ความคมชัดสูงอย่างเป็นธรรมชาติ",
+    "detail_level": "รายละเอียดเล็กๆ น้อยๆ ที่คมชัดมาก",
+    "texture": "เนื้อผ้าจริง, ผิวจริง",
+    "noise": "สัญญาณรบกวนจากเซ็นเซอร์ iPhone ที่ละเอียดอ่อนมาก",
+    "dynamic_range": "แสงสว่างและเงาที่สมดุล"
+  },
+  "subject": {
+    "type": "ตัวละครหญิง",
+    "identity": "{argument name=\"reference character\" default=\"REFERENCE_CHARACTER\"}",
+    "replacement_instruction": "แทนที่ผู้หญิงคนเดิมด้วยตัวละครอ้างอิงที่ให้มา โดยยังคงท่าทาง, สัดส่วนร่างกาย, แสง, การสะท้อน และความสมจริงไว้",
+    "age": "ผู้ใหญ่",
+    "body": {
+      "build": "รูปร่างดี, มีความเป็นผู้หญิง, ส่วนโค้งเว้าที่เป็นธรรมชาติ",
+      "proportions": "กายวิภาคของมนุษย์ที่สมจริง",
+      "skin": "ผิวที่เป็นธรรมชาติ, รูขุมขนที่มองเห็นได้, ไม่มีการปรับผิวให้เรียบเนียน"
+    },
+    "expression": {
+      "emotion": "สงบ, มั่นใจ, ผ่อนคลาย",
+      "face": "สีหน้าเรียบเฉยที่อ่อนโยน",
+      "gaze": "มองหน้าจอโทรศัพท์ผ่านกระจก"
+    },
+    "pose": {
+      "position": "นั่งที่ขอบเตียง",
+      "legs": "ชิดกัน, เท้าแตะพื้น",
+      "arms": "มือข้างหนึ่งถือโทรศัพท์, อีกข้างวางอยู่บนเตียง",
+      "posture": "ตัวตรงแต่ผ่อนคลาย"
+    },
+    "hair": {
+      "style": "ยาว, เป็นลอนอ่อนๆ",
+      "texture": "มีวอลลุ่มตามธรรมชาติ, มองเห็นเส้นผมแต่ละเส้น"
+    }
+  },
+  "clothing": {
+    "outfit": "ชุดบอดี้สูทวันพีซรัดรูป",
+    "design": "{argument name=\"bodysuit design\" default=\"black base with red spider-web pattern\"}",
+    "fit": "เข้ารูป, สไตล์นักกีฬา",
+    "fabric": {
+      "material": "ผ้าใยสังเคราะห์ยืดหยุ่น",
+      "texture": "เรียบเนียนพร้อมความเงางามเล็กน้อย",
+      "behavior": "แนบกระชับกับร่างกายอย่างเป็นธรรมชาติ"
+    }
+  },
+  "environment": {
+    "location": "ห้องนอนสไตล์โมเดิร์นเรียบง่าย",
+    "mirror": "กระจกบานยาวกรอบไม้",
+    "bed": {
+      "style": "โครงเตียงไม้เรียบง่าย",
+      "bedding": "ผ้านวมลายเรียบๆ"
+    },
+    "floor": "พื้นไม้สีอ่อน",
+    "decor": "มินิมอล, สะอาดตา, การตกแต่งภายในโทนอบอุ่น",
+    "atmosphere": "เงียบสงบ, อบอุ่น, พื้นที่ส่วนตัวภายในอาคาร"
+  },
+  "lighting": {
+    "primary_light": "แสงสว่างภายในอาคารโทนอบอุ่น",
+    "secondary_light": "แสงเพดานหรือผนังที่นุ่มนวล",
+    "style": "iPhone indoor Smart HDR",
+    "shadows": "เงาที่นุ่มนวลและเป็นธรรมชาติ",
+    "white_balance": "โทนสีภายในอาคารที่เป็นกลางและอบอุ่น"
+  },
+  "camera": {
+    "angle": "มุมกระจกตรง",
+    "distance": "มองเห็นทั้งตัวในกระจก",
+    "framing": "เซลฟี่กระจกเต็มตัว",
+    "depth_of_field": "ความชัดลึกที่ตื้นตามธรรมชาติจากการประมวลผลแบบ Portrait",
+    "focus": "โฟกัสคมชัดที่ภาพสะท้อนของตัวแบบ"
+  },
+  "style": {
+    "genre": "เซลฟี่กระจก iPhone ที่สมจริง",
+    "aesthetic": "สะอาดตา, ทันสมัย, สมจริงแบบโซเชียลมีเดีย",
+    "color_science": "Apple natura"
+  }
+}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890684295_adr050_G_Dlz8qX0AECzSk.jpg" width="600" alt="โพสต์บนโซเชียลมีเดีย - พรอมต์การถ่ายภาพเซลฟี่หน้ากระจกด้วย iPhone สำหรับการเปลี่ยนตัวละคร - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Clara](https://x.com/veclaraa)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/veclaraa/status/2013362053948268625)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6765)**
+
+---
+
+### No. 30: โพสต์บนโซเชียลมีเดีย - พรอมต์ภาพบุคคลไซเบอร์พังก์สุดเย้ายวน
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+พรอมต์ที่ซับซ้อนและละเอียดสำหรับการสร้างภาพบุคคลไซเบอร์พังก์ความงามแบบแฟชั่นชั้นสูงที่เย้ายวนใจ โดยเน้นแสงนีออนที่เข้มข้น (สีชมพูอมม่วงและสีน้ำเงินไฟฟ้า), เอฟเฟกต์ปริมาตร (ลำแสงส่อง, แสงแฟลร์), คอนทราสต์สูง และรายละเอียดทางเทคนิคเฉพาะ (Sony A1, 85mm f/1.4, ฟิลเตอร์ปริซึม, ความคลาดเคลื่อนสี) พรอมต์นี้ยังรวมถึงรายการพรอมต์เชิงลบที่ครอบคลุมและกำหนดให้ใช้ใบหน้าอ้างอิง
+
+#### 📝 คำสั่ง
+
+```
+"ใช้ใบหน้าจากภาพอ้างอิงตามเดิม"
+  "main_prompt": "ภาพบุคคลไซเบอร์พังก์สุดเย้ายวนภายใต้แสงนีออนจัดจ้าน หญิงสาววัย 20 ต้นๆ ผิวขาวผ่องราวเครื่องเคลือบพร้อมประกายเรืองรองอย่างเป็นธรรมชาติ ผมยาวหยักศกสีน้ำตาลแดงเข้ม/น้ำตาลอมแดงสยายลงบนไหล่เปลือยเปล่า ดวงตาปิดพริ้มด้วยความเคลิบเคลิ้มราวฝัน ขนตายาวหนา ริมฝีปากอวบอิ่มสีนู้ดชมพูระเรื่อ แต่งหน้าอ่อนโยนด้วยสโมกกี้อายบางเบาและโหนกแก้มที่คมชัด เปลือยท่อนบนเผยไหล่และแผ่นหลังส่วนบน ผิวอาบไล้ด้วยแสงนีออนสี {argument name=\"neon color 1\" default=\"magenta-pink\"} สดใส และ {argument name=\"neon color 2\" default=\"electric blue\"} เรืองรอง แสงริมไลท์สีชมพูร้อนแรงเน้นโครงผม คอ และกระดูกไหปลาร้า แสงส่องทะลุเป็นลำแสงและแสงแฟลร์เลนส์ในสเปกตรัมสีชมพูม่วงตัดผ่านอากาศที่เต็มไปด้วยหมอกเงา สีน้ำเงินม่วงเข้มตัดกับไฮไลท์นีออนสว่างสดใส พื้นหลังเป็นคลับนีออนแห่งอนาคตหรือสตูดิโอที่มีหลอดไฟสีชมพูและน้ำเงินเรืองแสง การบิดเบือนสีอย่างรุนแรงที่ขอบสร้างขอบรุ้งพริสมาติก เอฟเฟกต์ดิจิทัลกลิตช์และบลูมบางเบา ภาพถ่ายสมจริงแต่มีสไตล์จัดจ้าน รายละเอียดผิวที่คมชัดเป็นพิเศษพร้อมรูขุมขนที่สมจริง กระบางเบาและตำหนิตามธรรมชาติ เส้นผมแต่ละเส้นจับแสงสะท้อนนีออนและการกระเจิงใต้ผิวหนัง การปรับสีแบบภาพยนตร์ด้วยสีชมพูมาเจนต้าและสีน้ำเงินไฟฟ้าที่โดดเด่น ลุค HDR ที่มีความคอนทราสต์สูง ฟิล์มเกรนบางเบา สุนทรียภาพแบบไซเบอร์-นัวร์ที่เย้ายวนและชวนฝัน ถ่ายด้วย Sony A1 พร้อมเลนส์ 85mm f/1.4 ผ่านฟิลเตอร์ปริซึม ระยะชัดตื้นโฟกัสที่ใบหน้าและเส้นผมพร้อมโบเก้ครีมมี่บนพื้นหลังนีออน แฟชั่นชั้นสูงผสมผสานกับแฟนตาซีไซเบอร์พังก์แบบ Vaporwave บรรยากาศใกล้ชิดและลึกลับ",
+  "negative_prompt": "เบลอ, ความละเอียดต่ำ, มือผิดรูป, นิ้วเกิน, นิ้วติดกัน, กายวิภาคผิดเพี้ยน, ใบหน้าวาดไม่ดี, สัดส่วนผิดเพี้ยน, แขนขาเกิน, มือกลายพันธุ์, น่าเกลียด, ผิดรูป, เป็นกระเบื้อง, หลุดเฟรม, ภาพแตก, ลายเซ็น, ลายน้ำ, ข้อความ, ข้อผิดพลาด, ครอป, คุณภาพแย่ที่สุด, คุณภาพต่ำ, การ์ตูน, อะนิเมะ, ภาพ 3 มิติ, ผิวพลาสติก, เหมือนตุ๊กตา, ผิวแอร์บรัช, แสงนีออนจ้าเกินไป, แสงน้อยเกินไป, แสงแบน, เงาจัด, ผิวซีดไม่มีประกาย, แต่งหน้าจัดเกินไป, หน้าอินสตาแกรม, ปากเป็ด, ยิ้มมีความสุข, ผู้สูงอายุ, เด็ก, ผู้ชาย, ถ่ายภาพหมู่, แสงธรรมชาติ, พื้นหลังสีขาวสะอาด, ไม่มีแสงนีออน, ผิวด้าน, สีซีดจาง, ขาวดำ, เอฟเฟกต์ราคาถูก, ดูสังเคราะห์, มีเสื้อผ้าปกคลุมท่อนบน, ผมตรงยาว, ผมบลอนด์/แดงไม่เข้ากัน, ไม่มีโครมาติกแอเบอร์เรชัน, องค์ประกอบน่าเบื่อ",
+  "style_tags": [
+    "ไซเบอร์พังก์สมจริง",
+    "นีออนสีชมพูมาเจนต้าและสีน้ำเงินไฟฟ้าจัดจ้าน",
+    "ลำแสงและแสงแฟลร์เลนส์",
+    "โครมาติกแอเบอร์เรชันจัดเต็ม",
+    "สีหน้าเย้ายวนหลับตาพริ้ม",
+    "เน้นไหล่และแผ่นหลังเปลือยเปล่า",
+    "ความงามนีออนคอนทราสต์สูง",
+    "Vaporwave ผสมผสานแฟชั่นชั้นสูง",
+    "การปรับสี HDR แบบภาพยนตร์",
+    "ฟิล์มเกรนบางเบา",
+    "แฟนตาซีเย้ายวนลึกลับ"
+  ],
+  "technical": {
+    "aspect_ratio": "3:4 หรือ 4:5 (ภาพบุคคลนีออนแนวตั้ง / สไตล์วอลเปเปอร์)",
+    "lighting": "นีออนหลายแหล่ง: แสงคีย์สีชมพูมาเจนต้าเข้มจากด้านข้าง/ด้านหน้าสร้างแสงริมไลท์"
+  }
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890686395_uuc0f2_G_DhHfeXgAARq6x.jpg" width="600" alt="โพสต์บนโซเชียลมีเดีย - พรอมต์ภาพบุคคลไซเบอร์พังก์สุดเย้ายวน - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Lex](https://x.com/katmanai)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/katmanai/status/2013356556281164257)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6767)**
+
+---
+
+### No. 31: โพสต์บนโซเชียลมีเดีย - ภาพแนวตั้งของทางเดินใต้ดินที่มืดมิด
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+คำสั่งสำหรับการสร้างภาพชายในลักษณะมิดช็อตแบบมีสไตล์ในทางเดินใต้ดินสลัว ๆ โดยใช้แสงคอนทราสต์สูงที่ลำแสงสีขาวคมกริบส่องทะลุฝุ่นที่ลอยฟุ้ง ทำให้เกิดเงาของเขาบางส่วน โดย AI จะต้องใช้ภาพอ้างอิงที่อัปโหลดมาสำหรับใบหน้าอย่างเคร่งครัด และคงไว้ซึ่งบรรยากาศแบบภาพยนตร์ ล้ำยุค และหม่นหมอง
+
+#### 📝 คำสั่ง
+
+```
+สร้างภาพชายคนหนึ่งในระยะกลางแบบมีสไตล์ในอัตราส่วน 4:5 ยืนอยู่ในทางเดินใต้ดินที่สลัว ช่องว่างแนวตั้งในผนังโลหะส่องลำแสงสีขาวคมกริบผ่านฝุ่นที่ลอยฟุ้ง ทำให้เกิดเงาของเขาบางส่วน ใช้ภาพอ้างอิงที่อัปโหลดสำหรับใบหน้า และห้ามเปลี่ยนแปลงลักษณะใบหน้าหรืออัตลักษณ์ใด ๆ เขาสวมเสื้อแจ็คเก็ตบอมเบอร์สีกราไฟต์เข้มที่มีพื้นผิวเมทัลลิกเล็กน้อย แสงคอนทราสต์สูง, เงาลึก, ความตึงเครียดแบบภาพยนตร์และอนาคต, บรรยากาศหม่นหมอง, วัสดุและพื้นผิวผิวที่สมจริง
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890667408_cbjb4a_G_DULo6WwAAgVm0.jpg" width="600" alt="โพสต์บนโซเชียลมีเดีย - ภาพแนวตั้งของทางเดินใต้ดินที่มืดมิด - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Hatman 🎩](https://x.com/hatman)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/hatman/status/2013355785305366538)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6739)**
+
+---
+
+### No. 32: โพสต์บนโซเชียลมีเดีย - ภาพถ่ายบุคคลสไตล์บรรณาธิการคอนทราสต์สูงของ Charli D’Amelio
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+พรอมต์ที่ออกแบบมาเพื่อแทนที่ตัวแบบด้วย Charli D'Amelio โดยยังคงท่าทางและการแสดงออกเฉพาะ (แยกเขี้ยว, ขี้เล่น, ถ่ายจากด้านหลังไหล่) โดยจะระบุรายละเอียดใบหน้า การแต่งหน้า ทรงผมของเธออย่างแม่นยำ และใช้แสงแฟลชด้านหน้าแบบจัดจ้านเพื่อให้ได้ลุคสตูดิโอแบบบรรณาธิการที่มีคอนทราสต์สูง
+
+#### 📝 คำสั่ง
+
+```
+แทนที่ตัวแบบด้วย {argument name="subject name" default="Charli D'Amelio"} คงการแสดงออกที่ดุดัน ขี้เล่น ด้วยการย่นจมูกและอ้าปากเล็กน้อย เผยให้เห็นฟัน ท่าโพสเป็นภาพมุมสูงจากด้านหลังไหล่ โดยที่ลำตัวของเธอหันออกจากกล้อง เผยให้เห็นแผ่นหลัง ขณะที่ศีรษะหันกลับมามองเลนส์ มือขวาของเธอยกขึ้นไปที่ไหล่ซ้าย นิ้วกางออกและเกร็งเล็กน้อย เผยให้เห็นแหวนและรอยสักที่มือ
+ลักษณะใบหน้าเฉพาะของ Charli D’Amelio ได้แก่ ดวงตาสีน้ำตาลกลมโต รูปทรงจมูกที่เป็นเอกลักษณ์ และผิวธรรมชาติที่มีกระเล็กน้อย ถูกรวมเข้ากับสไตล์การแต่งหน้าที่มีอยู่ ซึ่งมีอายไลเนอร์แบบวิงคมกริบและริมฝีปากสีธรรมชาติ ผมของเธอเป็นสีน้ำตาลเข้ม จัดแต่งทรงผมแบบครึ่งหัวขึ้น ครึ่งหัวลงที่ดูมีวอลลุ่มและมีคลื่นเล็กน้อย แสงเป็นแสงแฟลชตรงจากด้านหน้าแบบรุนแรง ซึ่งเป็นลักษณะเฉพาะของการถ่ายภาพสตูดิโอสำหรับนิตยสาร ทำให้เกิดเงาคมชัดบนผนังสีขาวนวลเรียบๆ และเน้นรูขุมขนและรายละเอียดเล็กๆ น้อยๆ บนผิว เธอสวมชุดกำมะหยี่สีเข้มระยิบระยับ หรือชุดผ้าลูกไม้ที่มีพื้นผิวแบบเดียวกัน
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890653667_4easqt_G_DgYFlW8AA6j3O.jpg" width="600" alt="โพสต์บนโซเชียลมีเดีย - ภาพถ่ายบุคคลสไตล์บรรณาธิการคอนทราสต์สูงของ Charli D’Amelio - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [QuestGlitch](https://x.com/AIRevSpot)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/AIRevSpot/status/2013355749733474497)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6717)**
+
+---
+
+### No. 33: โพสต์บนโซเชียลมีเดีย - ฉากโรแมนติกคอมเมดี้ในโรงภาพยนตร์บนม้าหมุนพร้อม Identity Lock
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+พรอมต์ JSON ที่ซับซ้อนและมีข้อจำกัดสูงสำหรับ Nano Banana Pro ซึ่งออกแบบมาเพื่อสร้างฉากภาพยนตร์ที่สมจริงเป็นพิเศษของคู่รักบนม้าหมุนในร่มยามค่ำคืน โดยกำหนดให้มีการล็อกตัวตนอย่างเข้มงวดตามภาพอ้างอิงที่อัปโหลดสองภาพ, การตั้งค่ากล้องเฉพาะ (35 มม., f/2.0), แสงทังสเตนโทนอุ่น และข้อจำกัดโดยละเอียดเกี่ยวกับท่าทางและสภาพแวดล้อมเพื่อให้ได้สุนทรียภาพแบบโรแมนติกคอมเมดี้
+
+#### 📝 คำสั่ง
+
+```
+{
+  "generation_request": {
+    "meta_data": {
+      "tool": "NanoBanana Pro",
+      "task_type": "photoreal_cinematic_carousel_couple_close_scene",
+      "version": "v1.0_CAROUSEL_RIDE_ROMCOM_WARM_LIGHTS_POSE_LOCK",
+      "priority": "highest"
+    },
+    "references": {
+      "female_reference_image": {
+        "slot": 1,
+        "purpose": "FEMALE_IDENTITY_LOCK",
+        "strict_identity_lock": true,
+        "no_beautify": true
+      },
+      "male_reference_image": {
+        "slot": 2,
+        "purpose": "MALE_IDENTITY_LOCK",
+        "strict_identity_lock": true,
+        "no_beautify": true
+      },
+      "composition_reference_image": {
+        "source": "UPLOAD_REFERENCE_IMAGE (OPTIONAL)",
+        "purpose": "EXACT_COMPOSITION_LIGHTING_WARDROBE_ENV_LOCK",
+        "strict_lock": true,
+        "no_layout_drift": true,
+        "preserve_framing": true
+      }
+    },
+    "output_settings": {
+      "aspect_ratio": "4:5",
+      "orientation": "portrait",
+      "resolution": "ultra_high_res",
+      "render_style": "ultra_photoreal_cinematic_lifestyle",
+      "sharpness": "crisp_faces_natural_texture",
+      "film_grain": "subtle_analog",
+      "color_grade": "warm_carnival_golden"
+    },
+    "hard_constraints": [
+      "มีคนเพียง 2 คนเท่านั้น (ผู้หญิง 1 คน ผู้ชาย 1 คน)",
+      "ใบหน้าต้องตรงกับภาพอ้างอิงที่อัปโหลด โดยมีความคล้ายคลึงกันสูงสุด (ไม่มีการปรับเปลี่ยนรูปร่าง, ไม่มีข้อมูลระบุตัวตนผิดเพี้ยน)",
+      "เป็นภาพถ่ายสมจริงเท่านั้น: ผิวมีพื้นผิวธรรมชาติ, ไม่มีฟิลเตอร์เสริมความงาม, ไม่มีผิวเรียบเนียนแบบพลาสติก",
+      "ฉากม้าหมุน: มองเห็นเพดานม้าหมุนที่ตกแต่งอย่างหรูหรา + หลอดไฟวอร์มไลท์ + เสาม้าหมุน + ม้าเพ้นท์",
+      "ตรงกับตรรกะท่าโพสอ้างอิง: คู่รักอยู่บนม้าหมุน มองหน้ากันและยิ้ม",
+      "ไม่มีข้อความที่อ่านได้, ไม่มีโลโก้, ไม่มีลายน้ำ",
+      "กายวิภาคถูกต้อง: มือจับเสาอย่างเป็นธรรมชาติ, ท่าทางสมจริงขณะนั่งบนม้าหมุน"
+    ],
+    "camera": {
+      "style": "ภาพถ่ายไลฟ์สไตล์แบบภาพยนตร์",
+      "lens": "35mm",
+      "aperture": "f/2.0",
+      "focus": "คมชัดที่ใบหน้าทั้งสอง, ค่อยๆ เบลอไปที่พื้นหลัง",
+      "shutter_speed": "1/125",
+      "iso": 800,
+      "white_balance": "warm_tungsten_carnival"
+    },
+    "lighting": {
+      "type": "หลอดไฟม้าหมุน + แสงโดยรอบแบบอบอุ่น",
+      "contrast": "ปานกลาง",
+      "highlights": "แสงสะท้อนนุ่มนวลบนเส้นผมและผ้ายีนส์, ควบคุมบนผิวหนัง",
+      "shadows": "นุ่มนวล, ค่อยๆ จางลงอย่างเป็นธรรมชาติ"
+    },
+    "prompt": {
+      "scene_summary": "ฉากโรแมนติกคอมเมดี้แบบภาพยนตร์ที่สมจริงสุดๆ บนม้าหมุนในร่มยามค่ำคืน เพดานม้าหมุนที่ตกแต่งอย่างหรูหราเต็มกรอบด้านบนด้วยการปั้นแต่งแบบคลาสสิกและแถวของหลอดไฟเรืองแสงสีอบอุ่น ในฉากหน้า มองเห็นหัวม้าหมุนที่ทาสีและเสา พร้อมรายละเอียดวินเทจที่หรูหรา (ขอบสีทอง, ลวดลายอานม้าหลากสีสัน)\n\nมีคนเพียงสองคนเท่านั้น: ผู้ชายนั่งต่ำกว่าเล็กน้อยบนม้าหมุน จับเสาแนวตั้งด้วยมือทั้งสองข้างและเงยหน้ามองผู้หญิงด้วยรอยยิ้มอ่อนโยน ผู้หญิงนั่งบนม้าตัวข้างๆ เอนตัวเข้าหาเขาเล็กน้อย ยิ้มตอบอย่างอบอุ่น ใบหน้าของพวกเขา"
+    }
+  }
+}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890707867_4q2zcp_G_DcduGWQAAl3Hr.jpg" width="600" alt="โพสต์บนโซเชียลมีเดีย - ฉากโรแมนติกคอมเมดี้ในโรงภาพยนตร์บนม้าหมุนพร้อม Identity Lock - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Özge Döner](https://x.com/astronomerozge1)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/astronomerozge1/status/2013351484008620139)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6800)**
+
+---
+
+### No. 34: โพสต์บนโซเชียลมีเดีย - ฉากจูบในลิฟต์ที่สมจริงราวกับภาพยนตร์
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+JSON พรอมต์ที่เฉพาะเจาะจงสูงสำหรับการสร้างภาพนิ่งภาพยนตร์ที่สมจริงเป็นพิเศษระดับโรงภาพยนตร์ของคู่รักที่กำลังจูบกันภายในลิฟต์ โดยมีฉากหลังเป็นประตูลิฟต์สีทองที่กำลังปิดบางส่วน พรอมต์นี้กำหนดให้มีการล็อกอัตลักษณ์อย่างเข้มงวด (ต้องใช้ภาพอ้างอิง), การจัดเฟรมแบบแคนดิดที่ให้ความรู้สึกเหมือนแอบมอง และแสงไฟทังสเตนโทนอุ่นเพื่อสร้างบรรยากาศโรงแรมหรู
+
+#### 📝 คำสั่ง
+
+```
+{
+  "generation_request": {
+    "meta_data": {
+      "tool": "NanoBanana Pro",
+      "task_type": "photoreal_modern_romance",
+      "version": "v1.0_ELEVATOR_DOORS_KISS_CINEMATIC_EN",
+      "priority": "highest",
+      "language": "en"
+    },
+    "references": {
+      "reference_image_1": {
+        "source": "UPLOAD_REFERENCE_IMAGE (OPTIONAL)",
+        "purpose": "COMPOSITION_MOOD_ANCHOR",
+        "strict_lock": false,
+        "preserve_mood": true
+      },
+      "reference_image_female": {
+        "source": "UPLOAD_REFERENCE_IMAGE (OPTIONAL)",
+        "purpose": "FACE_IDENTITY_LOCK_FEMALE",
+        "strict_lock": true,
+        "face_similarity_priority": "MAX",
+        "no_identity_blending": true,
+        "no_beautify": true,
+        "no_age_shift": true,
+        "preserve_skin_texture": true,
+        "preserve_facial_proportions": true
+      },
+      "reference_image_male": {
+        "source": "UPLOAD_REFERENCE_IMAGE (OPTIONAL)",
+        "purpose": "FACE_IDENTITY_LOCK_MALE",
+        "strict_lock": true,
+        "face_similarity_priority": "MAX",
+        "no_identity_blending": true,
+        "no_beautify": true,
+        "no_age_shift": true,
+        "preserve_skin_texture": true,
+        "preserve_facial_proportions": true
+      }
+    },
+    "global_constraints": {
+      "rating": "PG-13",
+      "no_explicit_sexual_content": true,
+      "no_nudity": true,
+      "no_text": true,
+      "no_logos": true,
+      "no_watermark": true
+    },
+    "output_settings": {
+      "aspect_ratio": "9:16",
+      "orientation": "portrait",
+      "resolution_target": "ultra_high_res",
+      "render_style": "ultra_photoreal_cinematic_film_still",
+      "sharpness": "crisp_but_natural",
+      "film_grain": "subtle_35mm",
+      "color_grade": "warm_amber_luxury_hotel",
+      "dynamic_range": "natural_not_hdr",
+      "skin_rendering": "real_texture_no_retouch"
+    },
+    "global_rules": {
+      "camera_language": "85mm, long-shot through partially closing elevator doors, centered symmetry, voyeuristic candid framing, shallow depth of field",
+      "lighting_language": "warm tungsten practicals inside elevator, dim hallway outside, cinematic contrast without HDR",
+      "authenticity_markers": "no AI glow, no over-sharpening, realistic shadows, natural film halation"
+    },
+    "creative_prompt": {
+      "scene_summary": "ฉากภาพยนตร์ที่สมจริงเป็นพิเศษ มองจากโถงทางเดิน: คู่รักกำลังจูบกันในลิฟต์ขณะที่ประตูลิฟต์สีทองกำลังจะปิดลง เหลือช่องว่างแนวตั้งแคบๆ ที่ล้อมกรอบพวกเขาไว้ บรรยากาศให้ความรู้สึกเหมือนอาคารเก่าแก่หรูหราหรือโรงแรมที่มีผนังหินและลิฟต์ทองเหลืองคลาสสิก",
+      "subjects": {
+        "count": 2,
+        "description": "คู่รักผู้ใหญ่จริงจัง สง่างามและทันสมัย",
+        "expression": "เร่าร้อนแต่มีรสนิยม ใกล้ชิดและเปี่ยมสุข",
+        "skin_and_face": "ผิวจริง ไม่มีการรีทัช รูขุมขนธรรมชาติ"
+      },
+      "pose_and_micro_action": "ผู้ชายโน้มตัวลงจูบ; มือข้างหนึ่งโอบรอบเอวผู้หญิง"
+    }
+  }
+}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890674871_fl0e5p_G_DVyG6XQAAVcDg.jpg" width="600" alt="โพสต์บนโซเชียลมีเดีย - ฉากจูบในลิฟต์ที่สมจริงราวกับภาพยนตร์ - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Özge Döner](https://x.com/astronomerozge1)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/astronomerozge1/status/2013344143116734757)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6752)**
+
+---
+
+### No. 35: อินโฟกราฟิก / ภาพประกอบเพื่อการศึกษา - พรอมต์การติดฉลากส่วนผสมผลิตภัณฑ์
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+ทวีตโปรโมตพร้อมต์ที่ออกแบบมาเพื่อ "แยกส่วนประกอบของผลิตภัณฑ์ใดๆ ให้เป็นส่วนผสมที่มีป้ายกำกับได้ในไม่กี่วินาที" ซึ่งบ่งบอกถึงประโยชน์ในการวิเคราะห์หรือแสดงภาพผลิตภัณฑ์ได้อย่างรวดเร็ว
+
+#### 📝 คำสั่ง
+
+```
+หนึ่งพร้อมต์เปลี่ยนผลิตภัณฑ์ให้เป็นส่วนผสมที่มีป้ายกำกับได้ในไม่กี่วินาที
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890736030_yp7pmn_G_AdxkqbYAAqwl-.jpg" width="600" alt="อินโฟกราฟิก / ภาพประกอบเพื่อการศึกษา - พรอมต์การติดฉลากส่วนผสมผลิตภัณฑ์ - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [René Remsik](https://x.com/aitrendz_xyz)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/aitrendz_xyz/status/2013141774274109763)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6838)**
+
+---
+
+### No. 36: อินโฟกราฟิก / ภาพประกอบเพื่อการศึกษา - การถ่ายโอนสไตล์สำหรับอินโฟกราฟิกคำศัพท์ทางการแพทย์
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+ข้อความแจ้งที่ใช้กับ Nano Banana Pro เพื่อปรับใช้สไตล์ภาพที่แตกต่างกัน ไม่ว่าจะเป็นแอนิเมชันดินน้ำมัน, อินโฟกราฟิกแบบละเอียด และภาพประกอบเชิงจิตวิทยา กับคำศัพท์ทางการแพทย์ 'Aichmophobia' (โรคกลัวของมีคม) ซึ่งแสดงให้เห็นถึงความสามารถของเครื่องมือในการตีความองค์ประกอบและเค้าโครงข้อความจากภาพร่างคร่าวๆ
+
+#### 📝 คำสั่ง
+
+```
+Aichmophobia (โรคกลัวของมีคม), {argument name="style" default="สไตล์แอนิเมชันดินน้ำมัน"}, {argument name="detail level" default="อินโฟกราฟิกละเอียด"}, {argument name="depiction" default="ภาพประกอบเชิงจิตวิทยา"}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890727821_48oj5l_G_ASVSWW8AAnV7X.jpg" width="600" alt="อินโฟกราฟิก / ภาพประกอบเพื่อการศึกษา - การถ่ายโอนสไตล์สำหรับอินโฟกราฟิกคำศัพท์ทางการแพทย์ - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890727928_9umekf_G_ASVSbX0AAjLaa.jpg" width="600" alt="อินโฟกราฟิก / ภาพประกอบเพื่อการศึกษา - การถ่ายโอนสไตล์สำหรับอินโฟกราฟิกคำศัพท์ทางการแพทย์ - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890728041_7zgo2g_G_ASVSWWkAA57TX.jpg" width="600" alt="อินโฟกราฟิก / ภาพประกอบเพื่อการศึกษา - การถ่ายโอนสไตล์สำหรับอินโฟกราฟิกคำศัพท์ทางการแพทย์ - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890729703_hurug8_G_ASVSaX0AA2sMW.jpg" width="600" alt="อินโฟกราฟิก / ภาพประกอบเพื่อการศึกษา - การถ่ายโอนสไตล์สำหรับอินโฟกราฟิกคำศัพท์ทางการแพทย์ - Image 4">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [ヤマアラシ｜医療AI戦略家](https://x.com/AIshijimachiman)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/AIshijimachiman/status/2013129199830384930)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** ja
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6828)**
+
+---
+
+### No. 37: อินโฟกราฟิก / ภาพประกอบเพื่อการศึกษา - พรอมต์ภาพถ่ายทางเทคนิค: แผนภาพอาหารระเบิด
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+พรอมต์เชิงแนวคิดสูงที่ออกแบบมาเพื่อแสดงภาพอาหารแบบเลเยอร์ให้เหมือนแบบจำลองทางสถาปัตยกรรมหรือพิมพ์เขียวทางเทคนิค โดยกำหนดให้อาหารถูกตัดตามขวาง มีการระบุเลเยอร์ด้วยแท่งอะคริลิก และมีองค์ประกอบต่างๆ เช่น คนงานก่อสร้างจิ๋ว และข้อมูลจำเพาะของวัสดุ ซึ่งทั้งหมดนี้แสดงผลในรูปแบบภาพวาดทางเทคนิค
+
+#### 📝 คำสั่ง
+
+```
+<instructions>
+Input A: อาหารที่มีหลายชั้น/มีเนื้อสัมผัส (เช่น {argument name="layered dish" default="ลาซานญ่า, บาคลาวา, มิลล์เฟย, ข้าวหมกบริยานี"})
+Input B: แบบจำลองทางกายวิภาค / แบบพิมพ์เขียวทางสถาปัตยกรรม
+เป้าหมาย: ชิ้นอาหารที่กินไปแล้วครึ่งหนึ่ง จัดแสดงเหมือนแบบจำลองทางสถาปัตยกรรม โดยแต่ละชั้นมีป้ายกำกับ แสดงวิศวกรรมโครงสร้างและวิทยาศาสตร์วัสดุของการทำอาหาร
+กฎ:
+จานที่ถูกตัดเป็นหน้าตัดที่สมบูรณ์ ตั้งตรง
+แท่งอะคริลิกพร้อมธงระบุแต่ละชั้น
+เฉพาะคำบรรยายและมาตรวัดที่เกี่ยวข้องกับอาหาร
+พื้นหลังที่เกี่ยวข้องกับอาหาร
+คนงานก่อสร้างจิ๋วบนชั้นต่างๆ
+ประวัติของอาหารที่แสดงบนโปสเตอร์บนผนัง
+บันทึกเคล็ดลับการทำอาหาร
+ข้อมูลจำเพาะของวัสดุ (ความหนาแน่น, ปริมาณความชื้น)
+ชั้นฐานไม่มีป้ายกำกับ
+รวมเครื่องมือทำอาหารขนาดเล็ก
+สุนทรียภาพแบบภาพวาดทางเทคนิคด้วยสีขาวและสีน้ำเงิน
+Output: 1 ภาพ, การถ่ายภาพเชิงเทคนิค, แสงไฟอุตสาหกรรมที่สะอาด, อัตราส่วน 4:5
+</instructions>
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804211731_xigzux_G-wbJpmbQAY6sK4.jpg" width="600" alt="อินโฟกราฟิก / ภาพประกอบเพื่อการศึกษา - พรอมต์ภาพถ่ายทางเทคนิค: แผนภาพอาหารระเบิด - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Gadgetify](https://x.com/Gdgtify)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Gdgtify/status/2012918907305427332)
+- **เผยแพร่เมื่อ:** 18 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6517)**
+
+---
+
+### No. 38: อินโฟกราฟิก / ภาพประกอบเพื่อการศึกษา - อินโฟกราฟิกและพรอมต์ภาพเคลื่อนไหวพิซซ่าระเบิดที่สมจริงเป็นพิเศษ
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+ชุดพรอมต์นี้มีไว้สำหรับสร้างภาพถ่ายอาหารที่สมจริงเป็นพิเศษ ซึ่งรวมถึงพรอมต์การเคลื่อนไหวสำหรับการสร้างวิดีโอ (Kling AI) และพรอมต์รูปภาพสองรายการ: หนึ่งสำหรับพิซซ่าหนึ่งชิ้นที่มีรายละเอียดสูงแบบมาตรฐาน และอีกหนึ่งสำหรับมุมมองอินโฟกราฟิกแบบแยกส่วนของชั้นพิซซ่า
+
+#### 📝 คำสั่ง
+
+```
+Motion Prompt: พิซซ่าเริ่มหมุนเป็นวงกลมในขณะที่ส่วนผสมแยกออกจากกันอย่างนุ่มนวลและแม่นยำ โดยยังคงจัดเรียงและขนาดไว้ การเคลื่อนไหวราบรื่น ไม่มีเอฟเฟกต์เพิ่มเติม
+
+Image 1 :- พิซซ่าเปปเปอโรนีที่เตรียมไว้แบบสมจริงเป็นพิเศษ หนึ่งชิ้น ประกอบเสร็จสมบูรณ์ ชีสมอสซาเรลล่าละลายเยิ้มยืดและหยดลงมาตามขอบ เปปเปอโรนีชิ้นกรอบวางอยู่ด้านบน ซอสมะเขือเทศเข้มข้นอยู่ด้านล่าง แป้งอบสีทองหนา ใบโหระพาสดและเครื่องปรุงรสบางเบาลอยอยู่เหนือพิซซ่าเล็กน้อย พื้นหลังสีขาวบริสุทธิ์สะอาด แสงไฟสำหรับการถ่ายภาพอาหารเชิงพาณิชย์แบบมืออาชีพ เงาธรรมชาติอ่อนๆ ใต้ชิ้นพิซซ่า โฟกัสคมชัด รายละเอียดพื้นผิวสุดขีด ชีสเงางาม ผิวแป้งกรอบ ถ่ายในสตูดิโอ องค์ประกอบเรียบง่าย ไม่มีข้อความ ไม่มีฉลาก ไม่มีมือ สไตล์โฆษณาอาหารระดับพรีเมียม ความละเอียด 8K รายละเอียดสูงเป็นพิเศษ สมจริงเกินจริง
+
+Image 2 :- สร้างอินโฟกราฟิกพิซซ่าชิ้นที่แยกส่วนแบบสมจริงเป็นพิเศษ เลเยอร์บนสุดประกอบด้วยใบโหระพาและอนุภาคเครื่องปรุงรสที่ลอยอยู่ ด้านล่างเป็นชีสละลายที่ยืดออก ชิ้นเปปเปอโรนี เลเยอร์ซอสมะเขือเทศเข้มข้น และฐานแป้งอบนุ่ม พื้นหลังสีขาวสะอาด แสงไฟสำหรับการถ่ายภาพอาหารแบบมืออาชีพ พื้นผิวสมจริง เงาอ่อนๆ เลเยอร์ลอยอยู่ห่างกันอย่างสม่ำเสมอ สไตล์อินโฟกราฟิกที่มีป้ายกำกับ ความละเอียด 8K
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804200487_ks5kcg_G-9KDAEW8AAnJPQ.jpg" width="600" alt="อินโฟกราฟิก / ภาพประกอบเพื่อการศึกษา - อินโฟกราฟิกและพรอมต์ภาพเคลื่อนไหวพิซซ่าระเบิดที่สมจริงเป็นพิเศษ - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [𝐌](https://x.com/Strength04_X)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Strength04_X/status/2012909080785072329)
+- **เผยแพร่เมื่อ:** 18 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6504)**
+
+---
+
+### No. 39: อินโฟกราฟิก / ภาพประกอบเพื่อการศึกษา - พรอมต์ภาพประกอบเรขาคณิตแบบเรียบง่าย
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+เทมเพลตพร้อมต์ที่นำกลับมาใช้ใหม่ได้สำหรับการสร้างภาพประกอบแนวบรรณาธิการที่เรียบง่ายและทันสมัย โดยใช้รูปทรงเรขาคณิตพื้นฐาน, โทนสีที่จำกัด และพื้นที่ว่างจำนวนมาก ส่งผลให้เกิดสุนทรียภาพแบบมินิมอลลิสต์ระดับสูง
+
+#### 📝 คำสั่ง
+
+```
+ภาพประกอบแบบเรียบง่ายของ {argument name="subject" default="[SUBJECT]"} ที่ใช้รูปทรงเรขาคณิตง่ายๆ, โทนสีจำกัด, สไตล์เวกเตอร์ที่สะอาดตา, มีพื้นที่ว่างเยอะ, ภาพประกอบสไตล์โมเดิร์นแบบบรรณาธิการ, เงาอ่อนๆ, เส้นโค้งที่เรียบเนียน, ความเรียบง่ายที่สวยงามสูง
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804221236_rmcu9v_G-84CAKXcAEiuxY.jpg" width="600" alt="อินโฟกราฟิก / ภาพประกอบเพื่อการศึกษา - พรอมต์ภาพประกอบเรขาคณิตแบบเรียบง่าย - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804221219_9czsjo_G-84CBDW8AAwlcS.jpg" width="600" alt="อินโฟกราฟิก / ภาพประกอบเพื่อการศึกษา - พรอมต์ภาพประกอบเรขาคณิตแบบเรียบง่าย - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804221205_fzh2ay_G-84B_QXcAEKejp.jpg" width="600" alt="อินโฟกราฟิก / ภาพประกอบเพื่อการศึกษา - พรอมต์ภาพประกอบเรขาคณิตแบบเรียบง่าย - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804222094_n8oyyc_G-84CDyW0AAQ5gX.jpg" width="600" alt="อินโฟกราฟิก / ภาพประกอบเพื่อการศึกษา - พรอมต์ภาพประกอบเรขาคณิตแบบเรียบง่าย - Image 4">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Aleena Amir](https://x.com/aleenaamiir)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/aleenaamiir/status/2012889189298176327)
+- **เผยแพร่เมื่อ:** 18 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6532)**
+
+---
+
+### No. 40: อินโฟกราฟิก / ภาพประกอบเพื่อการศึกษา - หุ่นจำลองวิทยาศาสตร์การอาหาร: เคมีของช็อกโกแลต
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+ข้อความแจ้งที่ซับซ้อนและมีโครงสร้างสำหรับการสร้างภาพถ่ายไดโอรามา 'วิทยาศาสตร์การอาหาร' ซึ่งแสดงให้เห็นถึงปฏิกิริยาเคมีของอาหาร เช่น ช็อกโกแลต หรือคาราเมล ฉากนี้มีกล่องจัดแสดงรูปตัว L, พื้นหลังตารางธาตุพร้อมตัวอย่างในจานเพาะเชื้อ, หุ่นนักวิทยาศาสตร์ขนาด 1:12 และตัวอักษร 3 มิติขนาดใหญ่ที่ทำจากอาหารนั้นเอง ซึ่งแสดงผลในรูปแบบสมมาตรแบบ 'Wes Anderson'
+
+#### 📝 คำสั่ง
+
+```
+ทำสิ่งนี้สำหรับ {argument name="Food Item" default="caramel"} <instruction>
+ 
+อินพุต A คืออาหารหรือจานที่ซับซ้อน (เช่น ช็อกโกแลต, ขนมปัง, ชีส, กาแฟ)
+แยกส่วนประกอบของหัวข้อออกเป็น 3 ชั้นทางวิทยาศาสตร์:
+     สถานะของสสาร: ระบุ 4–5 ขั้นตอนของการแปรรูป
+         (เช่น เมล็ดโกโก้ -> Nibs -> Liquor -> ผง. ข้าวสาลี -> แป้ง -> โดว์ -> เกล็ดขนมปัง)
+     ตัวอย่างพื้นผิว: ระบุคุณสมบัติทางกายภาพที่จะแสดงเป็นตัวอย่าง
+         (เช่น การหัก/ความเงาสำหรับช็อกโกแลต. ความพรุน/เปลือกสำหรับขนมปัง. เปลือก/ความนุ่มสำหรับชีส)
+     วัสดุ: ระบุสารสำหรับข้อความ 3 มิติ
+         (เช่น ช็อกโกแลตดำขึ้นรูป, เปลือกขนมปังอบ, ขี้ผึ้งแข็ง/ชีส)
+
+  2. ภาชนะ:
+เป้าหมาย: การถ่ายภาพไดโอรามา "วิทยาศาสตร์การอาหาร"
+     ฉาก: กล่องจัดแสดงรูปตัว L (แผ่นหลังแนวตั้ง + พื้นแนวนอน)
+     พื้นผิว: พลาสติกสีครีมหรือสีขาวด้านที่สะอาดตา คล้ายกับชุดอุปกรณ์การศึกษาหรือนิทรรศการในพิพิธภัณฑ์ระดับไฮเอนด์
+     กรอบ: กรอบไม้หรือพลาสติกเรียบง่ายที่ล้อมรอบฉาก
+
+  3. พื้นหลังตารางธาตุ:
+     ตาราง: ผนังแนวตั้งมีตารางที่เรียบร้อยและสมมาตรของจานเพาะเชื้อหรือชามเซรามิกทรงกลม
+     เนื้อหา: จานแต่ละใบมีตัวอย่างของ "สถานะของสสาร" (ขั้นตอนที่ 1)
+     ตัวอย่าง: ใต้จานมีกระเบื้องสี่เหลี่ยมที่แสดง "ตัวอย่างพื้นผิว" (เช่น ช็อกโกแลตที่อุณหภูมิเหมาะสมวางอยู่ข้างช็อกโกแลตที่ขึ้นฝ้า)
+     ป้ายกำกับ: ข้อความทางวิทยาศาสตร์ขนาดเล็กที่อ่านง่าย (ฟอนต์ Serif) พิมพ์โดยตรงบนผนังใต้ตัวอย่างแต่ละชิ้น
+
+  4. พื้น (ห้องปฏิบัติการ):
+     เรื่องราว: หุ่นจำลองนักวิทยาศาสตร์หรือเชฟ (สวมเสื้อกาวน์) ขนาด 1:12 ยืนอยู่ที่โต๊ะทำงานไม้กลาง
+    อุปกรณ์: โต๊ะทำงานเต็มไปด้วยอุปกรณ์เคมี (บีกเกอร์, ขวดรูปชมพู่) และอุปกรณ์ทำอาหาร (ตะกร้อ, เครื่องชั่ง)
+     การทดลอง: หุ่นจำลองกำลังทดสอบหรือวัดผลิตภัณฑ์อาหารอย่างกระตือรือร้น
+
+  5. การจัดเรียงตัวอักษร:
+     ตำแหน่ง: ตัวอักษร 3 มิติขนาดใหญ่และหนาตั้งอยู่บนขอบด้านหน้าสุดของพื้น ทำหน้าที่เป็นสิ่งกีดขวาง
+     โครงสร้าง: ตัวอักษรทำจากอาหารนั้นเอง (เช่น "THE CHEMISTRY OF CHOCOLATE" ขึ้นรูปด้วยช็อกโกแลตดำ)
+     ข้อความ: "THE CHEMISTRY OF {argument name="Input A" default="CHOCOLATE"}"
+
+  ผลลัพธ์: ภาพเดียว, อัตราส่วนภาพ 1:1, แสงไฟสตูดิโอสำหรับผลิตภัณฑ์, ความสมมาตรแบบ "Wes Anderson", สุนทรียภาพเชิงการศึกษา
+</instruction>
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804323526_yo8sqc_G-1VmdxWgAAhdsk.jpg" width="600" alt="อินโฟกราฟิก / ภาพประกอบเพื่อการศึกษา - หุ่นจำลองวิทยาศาสตร์การอาหาร: เคมีของช็อกโกแลต - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804323346_v3d1rj_G-1VmdqW0AA6LfW.jpg" width="600" alt="อินโฟกราฟิก / ภาพประกอบเพื่อการศึกษา - หุ่นจำลองวิทยาศาสตร์การอาหาร: เคมีของช็อกโกแลต - Image 2">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Gadgetify](https://x.com/Gdgtify)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Gdgtify/status/2012873106348482898)
+- **เผยแพร่เมื่อ:** 18 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6666)**
+
+---
+
+### No. 41: อินโฟกราฟิก / ภาพประกอบเพื่อการศึกษา - ภาพประกอบโฆษณานมขนาดเล็ก 3 มิติ สุดแปลกตา
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+ข้อความแจ้งโดยละเอียดสำหรับ Gemini Nano Banana Pro เพื่อสร้างภาพประกอบไดโอรามา 3 มิติขนาดเล็กระดับไฮเอนด์สำหรับ Nestlé โดยมีคนงานตัวจิ๋วควบคุมเครื่องจักรอยู่รอบขวดนมขนาดยักษ์ ในสไตล์แบรนด์อาหารระดับพรีเมียมที่ดูสนุกสนาน โดยมีฉากหลังเป็นทิวทัศน์ฟาร์มที่มีเสน่ห์
+
+#### 📝 คำสั่ง
+
+```
+ภาพประกอบโฆษณาแบบไดโอรามา 3 มิติ ขนาดเล็ก สไตล์หรูหราแปลกตา แสดงฉากการผลิตนม โดยมีสุนทรียภาพของแบรนด์อาหารที่ดูสนุกสนานแต่ก็พรีเมียม ตรงกลางมีขวดนม Nestlé ขนาดใหญ่ที่ตรงกับบรรจุภัณฑ์ Nestlé จริง: ขวดทรงกระบอกสีขาวทึบเรียบเนียน มีส่วนโค้งเล็กน้อย และฉลากโลโก้ Nestlé สีแดงคลาสสิก แข็งแรง ไม่ใช่แก้ว วางอยู่บนแท่นอุตสาหกรรมโลหะโดยตรง นมสดกำลังถูกเทจากภาชนะและท่อที่คนงานกำลังทำงานอยู่ลงในปากขวดที่เปิดอยู่ โดยมีเนื้อครีมที่ดูหรูหรามองเห็นได้ชัดเจนอยู่ภายใน; นมไม่ได้มาจากฟ้าและมีแหล่งที่มาทางกายภาพที่ชัดเจน คนงานตัวจิ๋วในชุดจัมพ์สูทสี {argument name="worker uniform color" default="เหลือง"} สดใส และหมวกนิรภัยสีเหลืองกำลังปฏิบัติงานอย่างกระตือรือร้น: สองคนยืนอยู่บนนั่งร้านโลหะเหนือขวด กำลังเทนมจากภาชนะที่มีหูจับอย่างระมัดระวัง ขณะที่คนอื่นๆ กำลังดันกล่องกระดาษ, นำผลิตภัณฑ์ไปตามสายพานลำเลียง และควบคุมเครื่องจักรผลิตนมขนาดกะทัดรัดด้วยท่าทางที่ประสานงานและมุ่งมั่น ในส่วนหน้า ผลิตภัณฑ์นมเคลื่อนที่ไปตามสายพานลำเลียงอย่างเป็นธรรมชาติ รอบๆ แท่นมีหญ้าสีเขียวชอุ่มพร้อมดอกไม้ป่าสีขาวและสีเหลืองขนาดเล็ก พื้นหลังเป็นทิวทัศน์ฟาร์มที่มีเสน่ห์พร้อมทุ่งหญ้าสีเขียวขจี, โรงนาไม้สีแดงที่มีขอบสีขาว, วัวขาวดำสงบนิ่งกำลังเล็มหญ้าอยู่ใกล้ๆ และกังหันลมสีขาวตัดกับเนินเขาที่อ่อนโยนภายใต้ท้องฟ้าสีฟ้าสดใสที่มีเมฆปุยอ่อนนุ่ม แสงเป็นแสงแดดที่อบอุ่นนุ่มนวลพร้อมเงาที่อ่อนโยนและไฮไลท์ที่ประณีต สร้างรูปลักษณ์โฆษณาที่สะอาดและน่าเชื่อถือ โดยรวมแล้วเป็นภาพประกอบเชิงพาณิชย์ที่ดูสนุกสนาน, มีรายละเอียดมากมาย, พรีเมียม พร้อมองค์ประกอบการเล่าเรื่องที่แข็งแกร่ง, การจัดวางที่สมดุล, โทนสีพาสเทล, ความลึกของภาพที่ลึก, รายละเอียดที่คมชัดเป็นพิเศษ, ความแตกต่างของขนาดจิ๋วแบบภาพยนตร์—เป็นภาพประกอบที่ชัดเจน ไม่ใช่ภาพถ่าย, ไม่ใช่การจัดแสดงโมเดล และไม่ได้ถูกครอบด้วยโดมแก้วหรือตู้โชว์ใดๆ
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804287448_3ga4jo_G-7_3dYW8AEpY0i.jpg" width="600" alt="อินโฟกราฟิก / ภาพประกอบเพื่อการศึกษา - ภาพประกอบโฆษณานมขนาดเล็ก 3 มิติ สุดแปลกตา - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Latte](https://x.com/0xbisc)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/0xbisc/status/2012828926633250902)
+- **เผยแพร่เมื่อ:** 18 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6616)**
+
+---
+
+### No. 42: อินโฟกราฟิก / ภาพประกอบเพื่อการศึกษา - การสร้างภาพผลิตภัณฑ์ 2x2 Grid (สิทธิบัตร/การตลาด)
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+ข้อความแจ้งแบบหลายแผงที่ซับซ้อน ซึ่งออกแบบมาเพื่อแสดงภาพการประดิษฐ์และการตลาดของผลิตภัณฑ์ใหม่ โดยการรวมแนวคิดสองอย่างเข้าด้วยกัน (หรือพัฒนาแนวคิดหนึ่ง) ข้อความแจ้งนี้กำหนดโครงสร้างแบบตาราง 2x2 โดยแต่ละช่องต้องมีสไตล์ภาพที่แตกต่างกัน ได้แก่ ภาพลายเส้นทางเทคนิค (Exploded Patent View), แผนภาพเชิงโครงสร้าง (Functional Diagram), ภาพเรนเดอร์เสมือนจริง (Product Render) และเค้าโครงบรรณาธิการ (Marketing Pitch) ข้อความแจ้งนี้ทำหน้าที่เป็นนักออกแบบอุตสาหกรรม โดยเน้นความเชื่อมโยงระหว่างแผงต่างๆ และความสวยงามแบบมินิมอลของอุปกรณ์อิเล็กทรอนิกส์สำหรับผู้บริโภค
+
+#### 📝 คำสั่ง
+
+```
+Input Variable: {argument name="input objects" default="[INSERT 1 or 2 OBJECTS]"}
+Instruction:
+สวมบทบาทเป็นนักออกแบบอุตสาหกรรมที่มีวิสัยทัศน์กว้างไกลและเสมียนจดสิทธิบัตร สร้างตาราง 2x2 ที่แสดงภาพการประดิษฐ์ผลิตภัณฑ์ใหม่ตามข้อมูลที่ป้อน
+ตรรกะนวัตกรรม:
+วิเคราะห์ฟังก์ชัน: ระบุประโยชน์หลักของ Input A และ Input B
+การหลอมรวม: รวมเข้าเป็นอุปกรณ์เดียวที่ทำงานร่วมกันได้ ซึ่งแก้ปัญหาเฉพาะ (เฉพาะกลุ่ม)
+หากมี 2 Inputs: ผสมผสานเข้าด้วยกัน (เช่น แก้ว + ที่ขูด = แก้วที่ทำความเย็นเองได้พร้อมที่ขูดเครื่องปรุง)
+หากมี 1 Input: พัฒนาให้ก้าวหน้า (เช่น แปรงสีฟัน = ไม้กายสิทธิ์อัจฉริยะที่ฆ่าเชื้อเองได้และฉีดพ่นยาสีฟันได้)
+การสร้างแบรนด์: สร้างชื่อผลิตภัณฑ์ที่น่าสนใจและเป็นทางการ (เช่น "The Breeze-Grate™", "Solar-Brella Pro")
+โครงสร้างภาพ (ตาราง 2x2):
+สำคัญ: ภาพต้องแบ่งออกเป็น 4 ส่วนที่แตกต่างกันด้วยสไตล์ภาพที่แตกต่างกัน
+แผงที่ 1 (ซ้ายบน): มุมมองสิทธิบัตรแบบแยกส่วน
+สไตล์: ภาพลายเส้นทางเทคนิคขาวดำ เส้นบางคมชัด ไม่มีแรเงา
+เนื้อหา: ภาพ "มุมมองแบบแยกส่วน" แบบไอโซเมตริกของอุปกรณ์ แสดงมอเตอร์ภายใน แบตเตอรี่ หรือกลไกที่แยกออกจากตัวเครื่อง
+รายละเอียด: เพิ่มเส้นนำหมายเลข (10, 12, 14) ชี้ไปยังส่วนต่างๆ
+แผงที่ 2 (ขวาบน): แผนภาพการทำงาน
+สไตล์: แผนผังขาวดำพร้อมลูกศรหนา
+เนื้อหา: ภาพตัดขวางหรือภาพ "ขณะใช้งาน" ที่แสดงวิธีการทำงานของอุปกรณ์ ใช้ลูกศรแสดงการกระทำเพื่อแสดงการไหลของอากาศ การหมุน หรือการเคลื่อนที่ของของเหลว
+รายละเอียด: แสดง "ผลลัพธ์" (เช่น ชีสที่ตกลงมา, น้ำที่พ่นออกมา)
+แผงที่ 3 (ซ้ายล่าง): การเรนเดอร์ผลิตภัณฑ์
+สไตล์: ภาพถ่ายสตูดิโอระดับไฮเอนด์ สีสันสดใส เงางาม สุนทรียภาพการออกแบบแบบ "Apple/Braun"
+เนื้อหา: ผลิตภัณฑ์จริงขั้นสุดท้ายวางอยู่บนพื้นผิวสะท้อนแสงสีขาว ควรดูเพรียวบาง ใช้วัสดุเช่น เซรามิกสีขาว, อะลูมิเนียมขัดเงา หรือพลาสติกด้าน
+บริบท: ใส่ของประกอบฉากเล็กๆ เพื่อแสดงขนาด (เช่น ชีสก้อน, เมล็ดกาแฟ, มือ)
+แผงที่ 4 (ขวาล่าง): การนำเสนอทางการตลาด
+สไตล์: การจัดวางนิตยสารเชิงบรรณาธิการ พื้นหลังสีขาว ข้อความสีดำ
+การจัดพิมพ์:
+หัวข้อ: ข้อความ Serif ขนาดใหญ่ ตัวหนา แสดง [ชื่อสิ่งประดิษฐ์]
+เนื้อหา: ข้อความ "Lorem Ipsum" ที่สะอาดตา หรือข้อความที่อ่านง่ายที่อธิบาย "คุณสมบัติปฏิวัติวงการ"
+หัวข้อย่อย: รายการข้อมูลจำเพาะเล็กๆ (เช่น "Dishwasher Safe", "USB-C")
+ไวยากรณ์ภาพ:
+ความสอดคล้องกัน: การออกแบบผลิตภัณฑ์ในแผงที่ 3 ต้องตรงกับภาพลายเส้นในแผงที่ 1 อย่างสมบูรณ์แบบ
+ภาษาการออกแบบ: สุนทรียภาพแบบมินิมอล, ถูกหลักสรีรศาสตร์, เครื่องใช้ไฟฟ้าสำหรับผู้บริโภค แม้ว่าแนวคิดจะดูไร้สาระ แต่การออกแบบต้องดูมีราคาแพง
+ผลลัพธ์: ตาราง 2x2, สื่อผสม (ภาพลายเส้นเทียบกับภาพเสมือนจริง), ความละเอียด 8k, สุนทรียภาพแบบ "Kickstarter Campaign"
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768717570742_yazze1_G-rI4thagAAXCjf.jpg" width="600" alt="อินโฟกราฟิก / ภาพประกอบเพื่อการศึกษา - การสร้างภาพผลิตภัณฑ์ 2x2 Grid (สิทธิบัตร/การตลาด) - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Gadgetify](https://x.com/Gdgtify)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Gdgtify/status/2012487062180549031)
+- **เผยแพร่เมื่อ:** 17 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6466)**
+
+---
+
+### No. 43: อินโฟกราฟิก / ภาพประกอบเพื่อการศึกษา - กระบวนการสร้างสรรค์งานฝีมือสำหรับวัตถุทำมือ
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+นี่คือเทมเพลตพร้อมท์ที่มีโครงสร้างสำหรับสร้างบอร์ดแสดงวิธีการทำงานของช่างฝีมือ ซึ่งออกแบบมาเพื่อบันทึกกระบวนการสร้างสรรค์วัตถุทำมือด้วยภาพ โดยแบ่งภาพออกเป็นสามส่วน ได้แก่ วัตถุดิบ กระบวนการทำ (โดยมีมือและเครื่องมือให้เห็น) และวัตถุที่ทำเสร็จแล้วในบริบท โดยเน้นการเปลี่ยนสไตล์ภาพจากโทนสีเอิร์ธโทนไปเป็นแสงไฟในเวิร์คช็อปที่อบอุ่นและแสงธรรมชาติ
+
+#### 📝 คำสั่ง
+
+```
+บอร์ดแสดงวิธีการของช่างฝีมือสำหรับ [{argument name="handmade object" default="HANDMADE OBJECT"}] — [{argument name="technique" default="TECHNIQUE / TRADITION / ORIGIN"}] ส่วนซ้าย: วัตถุดิบในสภาพที่ยังไม่ผ่านกระบวนการ จัดหาและติดป้ายกำกับ การเปลี่ยนแปลงยังไม่เริ่มต้นขึ้น ส่วนกลาง: การสร้างสรรค์ที่บันทึกเป็นขั้นตอนตามลำดับ มือที่ปรากฏให้เห็นตลอดกระบวนการ ระบุเครื่องมือ จุดตัดสินใจสำคัญที่ระบุไว้ และเวลาที่ใช้ในแต่ละขั้นตอน ส่วนขวา: วัตถุที่ทำเสร็จแล้วในบริบทการใช้งาน มีเครื่องหมายของผู้สร้าง บรรลุวัตถุประสงค์ ชั่วโมงที่มองไม่เห็นแต่ฝังแน่นอยู่ในชิ้นงาน สไตล์ภาพเปลี่ยนจากโทนสีเอิร์ธโทนของวัตถุดิบดิบ ผ่านความอบอุ่นของเวิร์คช็อป ไปสู่บริบทไลฟ์สไตล์ที่มีแสงธรรมชาติ แถบชื่อเรื่องอ่านว่า "[{argument name="object name" default="OBJECT NAME"}] — HANDMADE BY [MAKER], [LOCATION], [HOURS] HOURS"
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768631182847_vuaafy_G-zCpORXEAA_G1F.jpg" width="600" alt="อินโฟกราฟิก / ภาพประกอบเพื่อการศึกษา - กระบวนการสร้างสรรค์งานฝีมือสำหรับวัตถุทำมือ - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768631182766_oy8w28_G-zCTf-aEAA8HCU.jpg" width="600" alt="อินโฟกราฟิก / ภาพประกอบเพื่อการศึกษา - กระบวนการสร้างสรรค์งานฝีมือสำหรับวัตถุทำมือ - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768631183768_fc2h1r_G-zCM3GWUAAj8Fb.jpg" width="600" alt="อินโฟกราฟิก / ภาพประกอบเพื่อการศึกษา - กระบวนการสร้างสรรค์งานฝีมือสำหรับวัตถุทำมือ - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768631184071_q4k6a4_G-zCJNlboAAGpnS.jpg" width="600" alt="อินโฟกราฟิก / ภาพประกอบเพื่อการศึกษา - กระบวนการสร้างสรรค์งานฝีมือสำหรับวัตถุทำมือ - Image 4">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Alexandra Aisling](https://x.com/AllaAisling)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/AllaAisling/status/2012197160276660362)
+- **เผยแพร่เมื่อ:** 16 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6327)**
+
+---
+
+### No. 44: อินโฟกราฟิก / ภาพประกอบเพื่อการศึกษา - โมเดลจิ๋ว 3 มิติแบบไอโซเมตริกของตัวละครทีวีฝั่งตะวันตก
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+พรอมต์สำหรับสร้างโมเดล 3D ไอโซเมตริกขนาดเล็กที่มีรายละเอียดสูงและมีสไตล์ของตัวละครหลักจากซีรีส์ทีวีแนวคาวบอยอเมริกัน โมเดลเหล่านี้จะถูกจัดวางอยู่บนถนนในเมืองโดยมีพื้นหลังสีขาวล้วน และแสดงท่าทางอันเป็นเอกลักษณ์ต่างๆ ภายใต้แสงไฟสตูดิโอที่นุ่มนวล
+
+#### 📝 คำสั่ง
+
+```
+โมเดล 3D ไอโซเมตริกขนาดเล็กที่มีรายละเอียดสูงเป็นพิเศษ สไตล์สวยงาม และน่าทึ่ง นำเสนอตัวละครหลักจากซีรีส์โทรทัศน์แนว {argument name="TV series genre" default="American Western"} ตัวละครแต่ละตัวแสดงท่าไม้ตายอันเป็นเอกลักษณ์ที่แตกต่างกัน ในขณะที่แสงไฟสตูดิโอที่นุ่มนวลสร้างเอฟเฟกต์แสงและเงาที่น่าทึ่ง โมเดล 3D ที่มีรายละเอียดสูงเหล่านี้ถูกจัดวางอยู่บน {argument name="setting" default="city streets"} โดยมีพื้นหลังสีขาวล้วน
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768631173816_nsi334_G-ybd-ObcAERfOr.jpg" width="600" alt="อินโฟกราฟิก / ภาพประกอบเพื่อการศึกษา - โมเดลจิ๋ว 3 มิติแบบไอโซเมตริกของตัวละครทีวีฝั่งตะวันตก - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Favori](https://x.com/yuanguand)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/yuanguand/status/2012154187669545207)
+- **เผยแพร่เมื่อ:** 16 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6312)**
+
+---
+
+### No. 45: อินโฟกราฟิก / ภาพประกอบเพื่อการศึกษา - ภาพตัดขวางโครงสร้างแบบ Exploded-View สำหรับการถ่ายภาพอาหาร
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+พรอมต์ที่ออกแบบมาเพื่อเปลี่ยนภาพถ่ายอาหารพื้นฐานให้เป็นแผนภาพโครงสร้างแบบตัดขวางที่สะอาด มีป้ายกำกับ และแสดงส่วนประกอบแยกออกจากกัน พรอมต์นี้มีจุดประสงค์เพื่อสร้างภาพสไตล์อินโฟกราฟิกที่ส่วนผสมถูกแยกออกจากกันในแนวตั้ง โดยยังคงการจัดตำแหน่งและมาตราส่วนที่สมบูรณ์แบบบนพื้นหลังสตูดิโอสีขาว
+
+#### 📝 คำสั่ง
+
+```
+ใช้ภาพแรกเป็นฐาน สร้างภาพตัดขวางโครงสร้างแบบแยกส่วนที่สะอาดตา แยกส่วนประกอบแต่ละชิ้นในแนวตั้งทีละชิ้น โดยรักษาระยะห่าง การจัดเรียง และมาตราส่วนที่สมบูรณ์แบบ พื้นหลังสตูดิโอสีขาว สไตล์ไดอะแกรมที่มีป้ายกำกับ คมชัดเป็นพิเศษ สมจริง
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768631120017_uzylxq_G-yYo41a4AEQhIx.jpg" width="600" alt="อินโฟกราฟิก / ภาพประกอบเพื่อการศึกษา - ภาพตัดขวางโครงสร้างแบบ Exploded-View สำหรับการถ่ายภาพอาหาร - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Parul Gautam](https://x.com/Parul_Gautam7)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Parul_Gautam7/status/2012151021850747377)
+- **เผยแพร่เมื่อ:** 16 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6244)**
+
+---
+
+### No. 46: อินโฟกราฟิก / ภาพประกอบเพื่อการศึกษา - ภาพสามมิติสถาปัตยกรรมไอโซเมตริกแบบมินิมอล
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+เทมเพลตพร้อมต์สำหรับสร้างภาพ 3D ไอโซเมตริกแบบมินิมอลที่ดูสะอาดตาของส่วนอาคาร พร้อมต์นี้ช่วยให้ปรับแต่งประเภทอาคาร องค์ประกอบภายใน/ภายนอก และสไตล์การตัดส่วนได้ โดยมีเป้าหมายเพื่อสร้างสรรค์สุนทรียภาพแบบจำลองสถาปัตยกรรมขนาดเล็กที่มีแสงสตูดิโอที่นุ่มนวลและวัสดุที่สมจริง
+
+#### 📝 คำสั่ง
+
+```
+ไดโอรามา 3 มิติแบบไอโซเมตริกที่สะอาดตาและเรียบง่ายของส่วน [{argument name="building type" default="BUILDING TYPE"}] โดยมี [{argument name="elements" default="INTERIOR / EXTERIOR ELEMENTS"}] ปรากฏให้เห็นในรูปแบบ [{argument name="style" default="CUTAWAY / OPEN STYLE"}] โครงสร้าง [STRUCTURAL FRAME] ที่เรียบง่าย ป้ายข้อมูล [INFORMATIONAL SIGNAGE] ที่ละเอียดอ่อน พื้นผิว [MATERIAL FINISH] ที่เรียบเนียน แสงสตูดิโอที่นุ่มนวล วัสดุที่สมจริง ขอบโค้งมน สไตล์โมเดลสถาปัตยกรรมขนาดเล็ก รายละเอียดสูง พื้นหลังเป็นกลาง
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768631167212_chnax0_G-xRiuLbQAATRuP.jpg" width="600" alt="อินโฟกราฟิก / ภาพประกอบเพื่อการศึกษา - ภาพสามมิติสถาปัตยกรรมไอโซเมตริกแบบมินิมอล - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768631167249_uq1fis_G-xRiuJbQAE9AKC.jpg" width="600" alt="อินโฟกราฟิก / ภาพประกอบเพื่อการศึกษา - ภาพสามมิติสถาปัตยกรรมไอโซเมตริกแบบมินิมอล - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768631167254_l9b9p2_G-xRiuKbQAA7P5f.jpg" width="600" alt="อินโฟกราฟิก / ภาพประกอบเพื่อการศึกษา - ภาพสามมิติสถาปัตยกรรมไอโซเมตริกแบบมินิมอล - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768631168636_h31pvg_G-xRiuKagAArqTY.jpg" width="600" alt="อินโฟกราฟิก / ภาพประกอบเพื่อการศึกษา - ภาพสามมิติสถาปัตยกรรมไอโซเมตริกแบบมินิมอล - Image 4">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Aleena Amir](https://x.com/aleenaamiir)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/aleenaamiir/status/2012072821439283400)
+- **เผยแพร่เมื่อ:** 16 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6305)**
+
+---
+
+### No. 47: อินโฟกราฟิก / ภาพประกอบเพื่อการศึกษา - การแสดงภาพขนาดเล็กของ Zootopia แฟชั่นชั้นสูง
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+พรอมต์ที่ซับซ้อนสำหรับการสร้างภาพ 3D ขนาดเล็กของ Zootopia ซึ่งแสดงให้เห็นถึงเจ็ดขั้นตอนทางศิลปะ ตั้งแต่ถนนที่พลุกพล่านไปจนถึงอุโมงค์ใต้ดิน การสร้างภาพนี้ออกแบบมาให้เหมือนฉากศาลากลางราคาแพงที่มีบรรยากาศแบบแฟชั่นชั้นสูง แสงแบบ chiaroscuro ที่เข้มข้น และองค์ประกอบที่มีรายละเอียด เช่น tasting notes ที่ออกแบบเป็นอัญมณีล้ำค่า ถ่ายด้วยกล้อง Hasselblad เพื่อให้ได้ระยะชัดลึกที่ตื้นมาก
+
+#### 📝 คำสั่ง
+
+```
+ภาพจำลอง 3 มิติขนาดเล็กของ Zootopia โดยไม่มีโมเดลมนุษย์ จัดแสดงฉากจำลองศิลปะ 7 ฉาก: ถนน Zootopia ที่พลุกพล่านยามพระอาทิตย์ขึ้น, พลเมืองสัตว์ตัวจิ๋วเก็บเกี่ยวแครอท, อุโมงค์ใต้ดินสลัวๆ ที่มีลังผลิตผลเรียงเป็นแถวอย่างแม่นยำ, การรวมตัวกันในคาเฟ่ในเมืองที่อบอุ่น, บรรยากาศทุ่งหญ้าสะวันนาในยามเช้าที่ปกคลุมด้วยหมอก แต่ละชั้นแสดงชื่อเขต, เปอร์เซ็นต์ประชากร และบันทึกการชิมจาก Zootopia Gazette ที่ออกแบบเหมือนอัญมณีล้ำค่า ฉากหลังชวนให้นึกถึงบรรยากาศศาลากลางเมืองที่หรูหรา โดยใช้แสงแบบ chiaroscuro ที่เข้มข้นเพื่อสร้างบรรยากาศแบบแฟชั่นชั้นสูง ถ่ายด้วย Hasselblad H6D-100c, เลนส์ 100 มม. f/2.2, มีระยะชัดลึกที่ตื้นมากพร้อมโบเก้ที่สวยงาม จอแสดงผลโฮโลแกรมที่แสดงคำแนะนำการจับคู่เค้กแครอทลอยอย่างละเอียดอ่อน โดยมีชีสทำมือสำหรับไวน์ขาว และดาร์กช็อกโกแลตเข้มข้นสำหรับไวน์แดง โทนสีจะเปลี่ยนจากโทนสีเอิร์ธโทนเข้มและโทนสีอัญมณีสำหรับไวน์ฟูลบอดี้ ไปเป็นสีเขียวน้ำแข็ง, สีทองเงิน และสีแชมเปญสำหรับไวน์รสชาติสดชื่น
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768631198803_82tgdx_G-wYS8ibQAEGcVi.jpg" width="600" alt="อินโฟกราฟิก / ภาพประกอบเพื่อการศึกษา - การแสดงภาพขนาดเล็กของ Zootopia แฟชั่นชั้นสูง - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Willy](https://x.com/jw660227)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/jw660227/status/2012009858032419083)
+- **เผยแพร่เมื่อ:** 16 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6345)**
+
+---
+
+### No. 48: ภาพขนาดย่อของ YouTube - มาสเตอร์พรอมต์สำหรับโปรโมต NBA Finals Arena
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+'Master Prompt' ที่ผู้ใช้พัฒนาขึ้นสำหรับโมเดล Nano Banana PRO ซึ่งออกแบบมาเพื่อสร้างภาพโปรโมตสนาม NBA ระดับแนวหน้าและสมจริงสูง ที่สามารถจับภาพพลังงานไฟฟ้าช่วงก่อนเกมของแฟรนไชส์ใดก็ได้ โดยไปไกลกว่าการวางโลโก้แบบธรรมดา
+
+#### 📝 คำสั่ง
+
+```
+"Master Prompt" โดยใช้โมเดล Nano Banana PRO ที่สร้างโปรโมตสนามแข่งขันระดับแนวหน้า
+ไม่ได้เป็นเพียงแค่การนำโลโก้ไปวางบนสนามเท่านั้น แต่ยังสามารถเก็บเกี่ยวพลังงานอันน่าตื่นเต้นก่อนการแข่งขันของแฟรนไชส์ใด ๆ ได้อีกด้วย
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890704156_eyf5yo_G_DE2BwWEAA_8rY.jpg" width="600" alt="ภาพขนาดย่อของ YouTube - มาสเตอร์พรอมต์สำหรับโปรโมต NBA Finals Arena - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890704156_wt3cww_G_DE2OVXMAEcrl6.jpg" width="600" alt="ภาพขนาดย่อของ YouTube - มาสเตอร์พรอมต์สำหรับโปรโมต NBA Finals Arena - Image 2">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [PSS](https://x.com/PromptSin)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/PromptSin/status/2013325472831078636)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6794)**
+
+---
+
+### No. 49: ภาพขนาดย่อของ YouTube - ภาพถ่ายการสัมภาษณ์คนดังสไตล์ทอล์คโชว์
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+คำสั่งโดยละเอียดสำหรับการสร้างภาพถ่ายสไตล์ทอล์คโชว์ที่สมจริงและเหมือนภาพยนตร์เป็นพิเศษ โดยมีพิธีกรและคนดังที่ระบุไว้เป็นจุดเด่น เน้นที่องค์ประกอบ แสง และความแม่นยำของใบหน้าที่แม่นยำ เพื่อให้ได้สุนทรียภาพแบบ 'สารคดีสัมภาษณ์ของ Netflix' ระดับพรีเมียม
+
+#### 📝 คำสั่ง
+
+```
+สร้างภาพยนตร์ที่สมจริงเป็นพิเศษ โดยให้บุคคลทั้งสองนั่งอยู่ในสตูดิโอเลานจ์ที่ทันสมัย หันหน้าเข้าหากันเล็กน้อย
+พิธีกร (ใช้รูปหน้าอ้างอิงที่แนบมา) กำลังสัมภาษณ์ {argument name="celebrity name" default="[Celebrity Name]"} ในสตูดิโอที่มีแสงอบอุ่นนุ่มนวล ส่องสว่างด้วยสปอตไลท์เหนือศีรษะ
+จัดวางพวกเขาบนโซฟาที่นุ่มสบาย โดยมีโต๊ะกาแฟเตี้ยๆ วางอยู่ตรงกลาง – ไม่มีไมโครโฟนพอดแคสต์ในเฟรม เพียงแค่บรรยากาศการสนทนาที่เป็นธรรมชาติ
+รักษาความแม่นยำของใบหน้า 100% ผิวที่ดูมีชีวิตชีวา และความชัดลึกที่คมชัด ใช้ความละเอียด 8K, รูปแบบ 9:16 และให้ความรู้สึกแบบ "สารคดีสัมภาษณ์ของ Netflix" ระดับพรีเมียม ด้วยโฟกัสตื้นและเงาที่เข้มข้น
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890653078_okgxxr_G_BMfbnaAAAIvS3.jpg" width="600" alt="ภาพขนาดย่อของ YouTube - ภาพถ่ายการสัมภาษณ์คนดังสไตล์ทอล์คโชว์ - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Poonam Soni](https://x.com/CodeByPoonam)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/CodeByPoonam/status/2013193139948073205)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6716)**
+
+---
+
+### No. 50: ภาพขนาดย่อของ YouTube - พรอมต์ภาพเหมือน Ana de Armas บนพรมแดง (ชุดสีเหลืองและแดง)
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+พรอมต์ JSON ที่มีรายละเอียดสูง 2 ชุด สำหรับสร้างภาพเหมือนของ Ana de Armas บนพรมแดงที่มีความสมจริงเป็นพิเศษ ความละเอียด 8K พรอมต์ระบุตัวตนของคนดัง ท่าทาง รายละเอียดชุดเสื้อผ้าชั้นสูงที่ซับซ้อน (ชุดมินิเดรสสีเหลืองหรือแดงที่มีลวดลายเรขาคณิตสีดำ) แสงแบบภาพยนตร์ (แฟลชระดับมืออาชีพแบบนุ่มนวล) และการตั้งค่ากล้องทางเทคนิค (เลนส์ 85 มม., รูรับแสง f/1.8, พื้นหลังโบเก้) พร้อมด้วยรายการพรอมต์เชิงลบที่ครอบคลุม
+
+#### 📝 คำสั่ง
+
+```
+{
+  "image_prompt": {
+    "subject": {
+      "name": "{argument name=\"celebrity name\" default=\"Ana de Armas\"}",
+      "description": "หญิงสาวผมบอนด์ยาวประบ่า ดัดลอนอ่อนๆ มีเลเยอร์ ดวงตาสีฟ้า แต่งหน้าธรรมชาติโทนอ่อน ลิปสติกสีนู้ดอมชมพู ผิวพรรณเปล่งปลั่ง สวมสร้อยคอไข่มุก",
+      "pose": "มองตรงมาที่กล้อง ยิ้มเล็กน้อย ท่าทางมั่นใจบนพรมแดง ภาพถ่ายครึ่งตัว (ศีรษะและไหล่)"
+    },
+    "outfit": {
+      "item": "ชุดเดรสสี{argument name=\"outfit color\" default=\"เหลือง\"}",
+      "details": "ลายตาข่ายเรขาคณิตประดับลูกปัดสีดำบนผ้าซีทรูสีนู้ด คอเสื้อรูปหัวใจ ปักเลื่อมสีดำอย่างประณีต แขนกุด ทรงเข้ารูป",
+      "style": "หรูหรา, แฟชั่นชั้นสูง, โอต์กูตูร์"
+    },
+    "environment": {
+      "setting": "งานเปิดตัวภาพยนตร์บนพรมแดง",
+      "background": "กำแพงสื่อสีเข้มเบลอๆ ที่มีโลโก้สีขาวและแดงที่มองไม่ชัดเจน ฉากหลังงานอีเวนต์ระดับมืออาชีพ",
+      "atmosphere": "พิเศษ, เหมือนภาพยนตร์, การปรากฏตัวของคนดัง"
+    },
+    "technical_specs": {
+      "lighting": "แสงแฟลชระดับมืออาชีพแบบนุ่มนวล, แสงขอบผม, แสงสว่างทั่วใบหน้า, ไม่มีเงาเข้ม",
+      "camera": "เลนส์ 85 มม., รูรับแสง f/1.8, โฟกัสคมชัดที่ดวงตา, ฉากหลังโบเก้",
+      "quality": "ความละเอียด 8k, สมจริงเป็นพิเศษ, รายละเอียดพื้นผิวสูง, ภาพดิบ, ความสมจริงของภาพถ่าย, ผลงานชิ้นเอก",
+      "aspect_ratio": "9:16"
+    }
+  },
+  "negative_prompt": "การ์ตูน, ภาพประกอบ, ภาพวาด, ภาพร่าง, กายวิภาคผิดเพี้ยน, เบลอ, คุณภาพต่ำ, ดวงตาบิดเบี้ยว, ข้อความ, ลายน้ำ, โลโก้, สีจัดเกินไป, ผมยุ่ง, ใบหน้าผิดเพี้ยน",
+  "parameters": {
+    "size": "highest_resolution",
+    "orientation": "vertical",
+    "style_preset": "photographic"
+  }
+}
+
+{
+  "image_prompt": {
+    "subject": {
+      "name": "Ana de Armas",
+      "description": "หญิงสาวผมดำยาวประบ่า ดัดลอนอ่อนๆ มีเลเยอร์ ดวงตาสีฟ้า แต่งหน้าธรรมชาติโทนอ่อน ลิปสติกสีนู้ดอมชมพู ผิวพรรณเปล่งปลั่ง สวมสร้อยคอไข่มุก",
+      "pose": "มองตรงมาที่กล้อง ยิ้มเล็กน้อย ท่าทางมั่นใจบนพรมแดง ภาพถ่ายเต็มตัว"
+    },
+    "outfit": {
+      "item": "มินิเดรสสีแดง",
+      "details": "ลายตาข่ายเรขาคณิตประดับลูกปัดสีดำบนผ้าซีทรูสีนู้ด คอเสื้อรูปหัวใจ ปักเลื่อมสีดำอย่างประณีต แขนกุด ทรงเข้ารูป, รองเท้าส้นสูงสีแดง",
+      "style": "หรูหรา, แฟชั่นชั้นสูง, โอต์กูตูร์"
+    },
+    "environment": {
+      "setting": "งานเปิดตัวภาพยนตร์บนพรมแดง",
+      "background": "กำแพงสื่อสีแดงเข้มเบลอๆ ที่มีโลโก้สีขาวและแดงที่มองไม่ชัดเจน ฉากหลังงานอีเวนต์ระดับมืออาชีพ",
+      "atmosphere": "พิเศษ, เหมือนภาพยนตร์, การปรากฏตัวของคนดัง"
+    },
+    "technical_specs": {
+      "lighting": "แสงแฟลชระดับมืออาชีพแบบนุ่มนวล, แสงขอบผม, แสงสว่างทั่วใบหน้า, ไม่มีเงาเข้ม",
+      "camera": "เลนส์ 85 มม., รูรับแสง f/1.8, โฟกัสคมชัดที่ดวงตา, ฉากหลังโบเก้",
+      "quality": "ความละเอียด 8k, สมจริงเป็นพิเศษ, รายละเอียดพื้นผิวสูง, ภาพดิบ, ความสมจริงของภาพถ่าย, ผลงานชิ้นเอก",
+      "aspect_ratio": "9:16"
+    }
+  }
+}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890686290_u0dby9_G_AiGT1W4AAzigm.jpg" width="600" alt="ภาพขนาดย่อของ YouTube - พรอมต์ภาพเหมือน Ana de Armas บนพรมแดง (ชุดสีเหลืองและแดง) - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Artificial intelligence (Ai),Open Ai](https://x.com/Vishnudxe)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Vishnudxe/status/2013146529314545854)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6766)**
+
+---
+
+### No. 51: ภาพขนาดย่อของ YouTube - ข้อความแจ้งสำหรับรูปภาพหน้าปกสไตล์ Dan
+
+![Language-ZH](https://img.shields.io/badge/Language-ZH-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+พร้อมท์ที่ออกแบบมาเพื่อสร้างภาพปกในสไตล์ 'Dan' (น่าจะเป็นครีเอเตอร์หรือสไตล์ยอดนิยม) ซึ่งแชร์ไว้สำหรับใช้กับ Youmind ที่ผสานรวม Nano Banana Pro ทำให้ผู้ใช้สามารถสร้างภาพปกที่โดดเด่นสะดุดตาได้
+
+#### 📝 คำสั่ง
+
+```
+ภาพปกที่ละเอียด ประณีต และโดดเด่นสะดุดตาสำหรับบล็อกโพสต์เกี่ยวกับ {argument name="topic" default="AI tools"} ภาพควรมีการออกแบบที่สะอาดตา ทันสมัย พร้อมตัวอักษรที่หนาและชุดสีแบบมินิมอล โดยเน้นที่ {argument name="visual focus" default="technology and innovation"} ใช้แสงที่จัดจ้าน คอนทราสต์สูง และระยะชัดตื้นเพื่อดึงดูดความสนใจไปยังวัตถุหลัก สไตล์ควรเป็นแบบภาพถ่ายสมจริงและเหมือนภาพยนตร์ คล้ายกับภาพถ่ายบรรณาธิการด้านเทคโนโลยีระดับไฮเอนด์ อัตราส่วนภาพ 16:9
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890713390_rvgiu0_G-_iXbSWAAAcLCn.jpg" width="600" alt="ภาพขนาดย่อของ YouTube - ข้อความแจ้งสำหรับรูปภาพหน้าปกสไตล์ Dan - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [日拱一卒王小楼](https://x.com/wang_xiaolou)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/wang_xiaolou/status/2013076983018881159)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** zh
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6811)**
+
+---
+
+### No. 52: ภาพขนาดย่อของ YouTube - การแปลงรูปภาพเป็นสไตล์ Berserker
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+
+#### 📖 คำอธิบาย
+
+พรอมต์ที่ใช้กับ Nano Banana Pro เพื่อแปลงภาพที่มีอยู่ให้เป็นสไตล์ 'Berserker' พรอมต์นี้อธิบายถึงนักรบผู้ดุร้าย แสงสีแดงที่พุ่งทะยานไปทั่วสนามรบ ถือขวานที่ฟันผ่าทุกสิ่ง นี่คือพรอมต์การแปลงภาพเป็นภาพ
+
+#### 📝 คำสั่ง
+
+```
+ประกายสีแดงเพลิงพุ่งทะยานข้ามสนามรบ! ⚡️
+ขวานเล่มนั้นฟันได้ทุกสิ่ง...!
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804341042_w63wva_G-8o9ttWgAA6Cew.jpg" width="600" alt="ภาพขนาดย่อของ YouTube - การแปลงรูปภาพเป็นสไตล์ Berserker - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [ちゃろん](https://x.com/charon_artist)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/charon_artist/status/2012872607138488815)
+- **เผยแพร่เมื่อ:** 18 มกราคม 2569
+- **ภาษา:** ja
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6686)**
+
+---
+
+### No. 53: ภาพขนาดย่อของ YouTube - การแปลงรูปภาพเป็นสไตล์ชุดเดรส Berry Tart
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+
+#### 📖 คำอธิบาย
+
+พรอมต์ที่ใช้กับ Nano Banana Pro เพื่อแปลงรูปภาพที่มีอยู่ให้เป็นสไตล์ 'Berry Tart' พรอมต์นี้อธิบายถึงชุดเดรสที่สวยงามซึ่งประดับด้วยสตรอว์เบอร์รีจำนวนมาก สื่อถึงรสชาติความรักที่หวานอมเปรี้ยว นี่คือพรอมต์การแปลงรูปภาพเป็นรูปภาพ
+
+#### 📝 คำสั่ง
+
+```
+รสชาติของความรักที่หวานอมเปรี้ยว? 💕
+ชุดที่เต็มไปด้วยสตรอว์เบอร์รีนั้นงดงามมาก! ✨
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804341543_p6juo0_G-7yCF0WIAA8J9z.jpg" width="600" alt="ภาพขนาดย่อของ YouTube - การแปลงรูปภาพเป็นสไตล์ชุดเดรส Berry Tart - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [ちゃろん](https://x.com/charon_artist)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/charon_artist/status/2012812209337041345)
+- **เผยแพร่เมื่อ:** 18 มกราคม 2569
+- **ภาษา:** ja
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6687)**
+
+---
+
+### No. 54: ภาพขนาดย่อของ YouTube - Nano Banana Pro Prompt สำหรับการสร้างภาพส่วนหัวบทความ X
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+เทมเพลตพร้อมต์ที่ครอบคลุมสำหรับ Nano Banana Pro ซึ่งออกแบบมาเพื่อสร้างภาพส่วนหัวที่ดึงดูดสายตาสำหรับบทความบน X (Twitter) หรือบล็อกโพสต์ โดยจะสั่งให้ AI ใช้ภาพอ้างอิงอย่างมีประสิทธิภาพ หลีกเลี่ยงการทำซ้ำ และรวมชื่อบทความและคำบรรยาย/บทสนทนาเสริม พร้อมระบุอัตราส่วนภาพ 5:2 และคุณภาพ 4K
+
+#### 📝 คำสั่ง
+
+```
+โปรดสร้างภาพส่วนหัวที่ดึงดูดสายตาสำหรับบล็อกโพสต์ โดยจัดเรียงภาพอ้างอิงให้ดี
+อย่างไรก็ตาม ให้ใช้แต่ละภาพเพียงครั้งเดียวเท่านั้น
+ห้ามทำซ้ำ
+ตรวจสอบให้แน่ใจว่าองค์ประกอบในภาพอ้างอิงไม่กลืนกัน
+ควรมีระยะขอบเล็กน้อยเหนือและใต้ภาพ
+สร้างสรรค์กับพื้นหลัง
+ชื่อเรื่องอาจซ้อนทับอยู่บนภาพได้
+คุณภาพ 4K อัตราส่วน 5:2
+ชื่อเรื่อง: {argument name="title" default="[ป้อนชื่อบทความ]"}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768717580535_cpvg8b_G-2BWO3bwAA-fUT.jpg" width="600" alt="ภาพขนาดย่อของ YouTube - Nano Banana Pro Prompt สำหรับการสร้างภาพส่วนหัวบทความ X - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [てんねん](https://x.com/munou_ac)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/munou_ac/status/2012407033665064985)
+- **เผยแพร่เมื่อ:** 17 มกราคม 2569
+- **ภาษา:** ja
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6481)**
+
+---
+
+### No. 55: ภาพขนาดย่อของ YouTube - ภาพรวมและกราฟิกสถิติของนักคริกเก็ต
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+ข้อความแจ้งสำหรับการสร้างภาพเหมือนแบบไดนามิกของนักคริกเก็ตชาวอินเดีย (Shreyas Iyer) ในชุดแข่ง Royal Challengers Bangalore องค์ประกอบประกอบด้วยภาพเหมือนระยะใกล้ขนาดใหญ่, ภาพแอคชั่นขนาดเล็ก (การเฉลิมฉลอง) และภาพแทรกที่สาม (การตีลูก) ทั้งหมดนี้ตั้งอยู่บนพื้นหลังสีแดงเข้มพร้อมตราสัญลักษณ์สิงโตสีทอง ข้อความแจ้งยังต้องการการรวมสถิติ IPL 2025 ที่เฉพาะเจาะจงผ่านการจัดวางตัวอักษร
+
+#### 📝 คำสั่ง
+
+```
+ภาพบุคคลแบบไดนามิกของนักคริกเก็ตชาวอินเดีย {argument name="cricketer name" default="you neme"} ในชุด Royal Challengers Bangalore โดยมีพื้นหลังสีแดงเข้มพร้อมตราสัญลักษณ์สิงโตสีทองที่ออกแบบอย่างมีสไตล์ องค์ประกอบของภาพประกอบด้วยภาพบุคคลระยะใกล้ขนาดใหญ่ของ Iyer อยู่ด้านหน้า มองตรงมาที่ผู้ชมด้วยสีหน้าจริงจัง ผมสั้นสีเข้ม และเคราที่ตัดแต่งอย่างเรียบร้อย ด้านหลังเขาเป็นภาพขนาดเล็กที่เน้นการเคลื่อนไหว แสดงให้เห็นเขากำลังเฉลิมฉลองอยู่กลางคัน อ้าปากด้วยความยินดี สวมเสื้อเจอร์ซีย์สีแดงตัวเดิมที่มีโลโก้ "DREAM11" และ "KINGS" ภาพแทรกขนาดเล็กที่สามแสดงให้เห็นเขากำลังตีลูกคริกเก็ตด้วยอุปกรณ์ครบชุดในท่าสวิง เขาใส่เสื้อเจอร์ซีย์แขนยาวสีแดงที่มีขอบทอง กางเกงสีน้ำเงิน และสนับแข้งคริกเก็ต แสงไฟดูน่าทึ่งและเหมือนอยู่ในสตูดิโอ เน้นคุณสมบัติของเขาและสีแดงสดของเครื่องแบบ พื้นหลังเป็นสีแดงเข้มพร้อมโลโก้สิงโตสีทองเรืองแสง สื่อถึงเอกลักษณ์ของทีม องค์ประกอบข้อความทางด้านซ้ายแสดงสถิติ IPL 2025 ของเขา: {argument name="innings" default="13"} อินนิง, {argument name="runs" default="604"} รัน, ค่าเฉลี่ย 50.33, อัตราการตี 175.07, และ 6 ห้าสิบ สไตล์โดยรวมเป็นกราฟิกกีฬาที่มีผลกระทบสูง ผสมผสานการถ่ายภาพที่สมจริงเข้ากับการจัดเรียงตัวอักษรที่โดดเด่นและองค์ประกอบการออกแบบกราฟิก
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768631151407_0jdh62_G-zzQ8TbgAAwLlu.jpg" width="600" alt="ภาพขนาดย่อของ YouTube - ภาพรวมและกราฟิกสถิติของนักคริกเก็ต - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [हम हिन्दुस्तानी ♥️](https://x.com/AiVIRALFUN)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/AiVIRALFUN/status/2012250609567826431)
+- **เผยแพร่เมื่อ:** 16 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6287)**
+
+---
+
+### No. 56: ภาพขนาดย่อของ YouTube - ภาพระยะใกล้สุด ๆ ของ Sophie Turner ในบท Lara Croft
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+พรอมต์ที่มีรายละเอียดสูงสำหรับภาพถ่ายบุคคลระยะใกล้แบบซูมสุดขีดสไตล์ภาพยนตร์ของ Sophie Turner ในบท Lara Croft โดยเน้นที่พื้นผิวที่สัมผัสได้ เช่น เหงื่อ โคลน และสิ่งสกปรกบนผิวของเธอ แสงคอนทราสต์สูงเพื่อเน้นโครงหน้า และรายละเอียดทางเทคนิค เช่น เลนส์มาโคร 85 มม. เพื่อให้ได้โฟกัสที่คมชัดราวกับมีดโกนบนสีหน้าอันดุดันของเธอ
+
+#### 📝 คำสั่ง
+
+```
+ภาพถ่ายบุคคลระยะใกล้พิเศษของ {argument name="subject" default="Sophie Turner"} ในบทบาท {argument name="character" default="Lara Croft"} จัดองค์ประกอบในอัตราส่วนภาพแนวตั้ง 9:16 โดยเน้นที่ใบหน้า กราม และลำคอของเธออย่างเข้มข้น เธอถูกจับภาพในช่วงเวลาที่หยุดนิ่ง มือข้างหนึ่งยกขึ้นมาที่ใบหน้าขณะที่เธอกำลังจับกรอบแว่นกันแดดทรงกลมสีแดงอันเป็นเอกลักษณ์ของเธออย่างประณีต ผิวของเธอถูกถ่ายทอดด้วยรายละเอียดที่สมจริงขั้นสุด มีรูขุมขนที่มองเห็นได้และเหงื่อที่มันวาวเล็กน้อย เม็ดเหงื่อขนาดใหญ่ที่เปล่งประกายไหลลงมาตามหน้าผากและลำคอของเธอ รอยเปื้อนของโคลนสีเข้มและดินแห้งถูกป้ายอย่างมีศิลปะทั่วโหนกแก้มและกระดูกไหปลาร้าของเธอ
+แสงเป็นแบบคอนทราสต์สูงและเหมือนภาพยนตร์ โดยมีแสงหลักที่คมชัดส่องกระทบด้านข้างใบหน้าของเธอเพื่อเน้นความชุ่มชื้นบนผิวและโครงสร้างใบหน้าที่คมชัดของเธอ ในขณะที่แสงขอบที่ละเอียดอ่อนช่วยแยกเธอออกจากพื้นหลังที่มืดมิดและมีบรรยากาศ ดวงตาของเธอคมกริบและจดจ่อ มองตรงผ่านเลนส์ด้วยสีหน้าดุดันและกร้านโลก พื้นผิวมีความสมจริง: โลหะขัดเงาและกระจกสีแดงของแว่นตา เส้นผมสีเข้มที่เปียกชื้นซึ่งถูกรวบไปด้านหลัง และผ้าถักลายทางที่ทนทานของเสื้อกล้ามสีเขียวอมน้ำเงินของเธอที่มองเห็นได้ที่ด้านล่างของกรอบภาพ พร้อมกับหนังสีน้ำตาลที่ชำรุดของสายรัดไหล่ทางยุทธวิธีของเธอ ถ่ายด้วยเลนส์มาโคร 85 มม., f/2.8, สร้างระยะชัดตื้นที่ทำให้โฟกัสคมชัดบนใบหน้าของเธอและคราบดิน ในขณะที่พื้นหลังเบลออย่างนุ่มนวล
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768631126384_n64n5i_G-za_UJXYAAO9We.jpg" width="600" alt="ภาพขนาดย่อของ YouTube - ภาพระยะใกล้สุด ๆ ของ Sophie Turner ในบท Lara Croft - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [QuestGlitch](https://x.com/AIRevSpot)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/AIRevSpot/status/2012223926244614153)
+- **เผยแพร่เมื่อ:** 16 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6252)**
+
+---
+
+### No. 57: ภาพขนาดย่อของ YouTube - ภาพปก YouTube: ปฏิกิริยาต่อกรณีทรัมป์ vs. แชทแธมเฮาส์
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+ข้อความแจ้งสำหรับสร้างภาพขนาดย่อของ YouTube ที่สร้างผลกระทบสูง พร้อมโครงสร้างภาพที่เฉพาะเจาะจง: รูปตัดของทรัมป์ที่กำลังได้รับชัยชนะอยู่ทางด้านขวา และบุคคลในองค์กรที่ตกใจ (หัวหน้า Chatham House) อยู่ทางด้านซ้าย โดยมีข้อความซ้อนทับว่า 'THEY CONFESSED' นี่คือข้อความแจ้งสำหรับกราฟิกสไตล์การเมือง/ข่าว
+
+#### 📝 คำสั่ง
+
+```
+ภาพขนาดย่อ YouTube ที่สร้างผลกระทบสูง โครงสร้างภาพ: ด้านขวา: ภาพตัดแปะขนาดใหญ่ที่จัดแสงอย่างดีของ {argument name="figure 1" default="ทรัมป์กำลังยิ้มเยาะอย่างพึงพอใจหรือดูมีชัยพร้อมกับทำท่า "ยกนิ้วโป้ง" และยิ้มกริ่มอย่างมั่นใจ"} เขาควรหันหน้าไปทางซ้ายเล็กน้อย ด้านซ้าย/พื้นหลัง: ภาพถ่ายที่มืดมิดและดูหม่นหมองของบุคคล [แนบรูปภาพ] ซึ่งมีสีหน้าตกใจ กำลังแสดงปฏิกิริยาต่อทรัมป์ เธออยู่ในห้องประชุมคณะกรรมการบริษัทที่มืดมิดพร้อมโลโก้ Chatham House ข้อความ (ตรงกลางด้านบน, สีเหลืองสดใส): "{argument name="headline" default="พวกเขาสารภาพแล้ว"}"
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768468540222_5coi91_G-qCL3rXAAAlpnS.png" width="600" alt="ภาพขนาดย่อของ YouTube - ภาพปก YouTube: ปฏิกิริยาต่อกรณีทรัมป์ vs. แชทแธมเฮาส์ - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Adam Sturman](https://x.com/adamsturman23)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/adamsturman23/status/2011563498183053690)
+- **เผยแพร่เมื่อ:** 14 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=5958)**
+
+---
+
+### No. 58: ภาพขนาดย่อของ YouTube - ตารางเวลาประจำสัปดาห์สำหรับ VTuber
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+
+#### 📖 คำอธิบาย
+
+ข้อความแจ้งโดยละเอียดที่ออกแบบมาสำหรับ Nano Banana Pro เพื่อสร้างเทมเพลตตารางเวลาประจำสัปดาห์ที่สะอาดตา เรียบง่าย และน่ารัก โทนสีพาสเทล เหมาะสำหรับ VTuber และสตรีมเมอร์ โดยมีคำแนะนำเค้าโครงที่เฉพาะเจาะจง ขนาดที่กำหนด (1920x1080, 16:9) และกฎที่เข้มงวดเกี่ยวกับการใส่ข้อความและพื้นที่ว่างสำหรับการสังเคราะห์ตัวละครในภายหลัง
+
+#### 📝 คำสั่ง
+
+```
+สร้างรูปภาพเทมเพลต "Weekly Schedule" สำหรับ VTuber และสตรีมเมอร์
+แนวนอน 16:9, ขนาด 1920x1080, แบนเรียบ, ดูสะอาดตา, ดีไซน์เหมือนงานพิมพ์ (สไตล์เวกเตอร์) ภาพรวมควรเป็นโทนสีพาสเทลน่ารัก (สีอ่อนโยน เช่น ชมพูอ่อน, เขียวมิ้นต์, ลาเวนเดอร์) โดยเน้นความสามารถในการอ่านโดยไม่รกตา
+
+ข้อกำหนดการจัดวาง:
+・วางส่วนตารางเวลาชิดด้านบนทางซ้าย 60% ของหน้าจอ
+・7 แถว (วันในสัปดาห์: "Mon, Tue, Wed, Thu, Fri, Sat, Sun")
+・แต่ละแถวประกอบด้วย "ป้ายกำกับวัน (ป้ายกลมเล็ก)" + "ช่องว่างแนวนอนสำหรับเขียนแผน"
+・ช่องว่างต้องว่างเปล่าสนิท ห้ามใส่ข้อความตัวอย่างใดๆ ทั้งสิ้น (เช่น 'Plan here', 'SAMPLE', 'MEMO' เป็นต้น)
+・พื้นที่ 40% ทางขวาของหน้าจอเป็นพื้นที่ว่างสำหรับนำภาพตัวละครยืนมาใส่ในภายหลัง ห้ามวาดคน, สัตว์, มาสคอต หรือภาพเงา พื้นหลังควรเป็นเพียงการไล่ระดับสีจางๆ และลวดลายนามธรรมเล็กๆ น้อยๆ ของดาว/หัวใจ/จุด
+
+ข้อกำหนดข้อความ:
+・ข้อความเดียวที่ต้องใส่คือ "Weekly Schedule" และ "Mon Tue Wed Thu Fri Sat Sun" (เป็นภาษาญี่ปุ่น)
+・ห้ามใส่ข้อความอื่นใด (SNS, ช่วงวันที่, คำเตือน, โลโก้, แฮชแท็ก, ลายน้ำ)
+・ฟอนต์ควรเป็นสไตล์ Gothic แบบโค้งมน อ่านง่าย และชัดเจนแม้บนพื้นหลังสีขาว
+
+การตกแต่ง:
+・ตรวจสอบให้แน่ใจว่ามีระยะขอบรอบๆ เพียงพอ และองค์ประกอบทางด้านซ้ายและขวาไม่ทับซ้อนกัน
+・ไม่มีโลโก้
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768468609160_85lvra_G-lyvW7bYAAmJxG.jpg" width="600" alt="ภาพขนาดย่อของ YouTube - ตารางเวลาประจำสัปดาห์สำหรับ VTuber - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [ひいらぎまる](https://x.com/hiiragimaruru)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/hiiragimaruru/status/2011264976816918697)
+- **เผยแพร่เมื่อ:** 14 มกราคม 2569
+- **ภาษา:** ja
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6051)**
+
+---
+
+### No. 59: ภาพขนาดย่อของ YouTube - เครื่องมือสร้างไดโอรามาหนังสือป๊อปอัป Master Prop Maker
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+ข้อความแจ้งคำสั่งระบบที่ซับซ้อนซึ่งออกแบบมาเพื่อสร้างภาพถ่ายมาโครที่สมจริงเป็นพิเศษของไดโอรามาหนังสือนิทานป๊อปอัพ โดยอิงจากชื่อภาพยนตร์หรือหนังสือที่ผู้ใช้ให้มา ซึ่งกำหนดให้ AI วิเคราะห์เนื้อหาต้นฉบับสำหรับชีวนิเวศ ความขัดแย้ง ยานพาหนะ และวัสดุ เพื่อสร้างฉากดังกล่าว
+
+#### 📝 คำสั่ง
+
+```
+ทำเพื่อ Terminator: <instructions> ตัวแปรอินพุต: [INSERT TITLE] (เช่น {argument name="title example 1" default="Moby Dick"}, {argument name="title example 2" default="Jurassic Park"}, The Odyssey, Star Wars)
+
+คำแนะนำระบบ:
+ทำหน้าที่เป็น Master Prop Maker สร้างภาพถ่ายมาโครที่สมจริงสุด ๆ ของ "Pop-Up Book Diorama"
+1. การวิเคราะห์ทางนิติวิทยาศาสตร์:
+วิเคราะห์ชื่อเรื่องที่ป้อนเพื่อกำหนดองค์ประกอบภาพ:
+ชีวนิเวศ: ระบุฉากหลัก (เช่น มหาสมุทร, ป่า, อวกาศ, ทะเลทราย)
+ความขัดแย้ง: ระบุตัวร้ายหรือสัตว์ประหลาด (เช่น วาฬขาว, T-Rex, Darth Vader)
+พาหนะ/ฮีโร่: ระบุยานพาหนะหลักหรือตัวเอก (เช่น The Pequod, The Jeep, The Millennium Falcon)
+วัสดุ: ระบุพื้นผิวของโลก (เช่น ไม้และน้ำ; อำพันและใบไม้; โลหะและดวงดาว)
+2. ภาชนะ (หนังสือเปิด):
+วัตถุ: หนังสือปกแข็งขนาดใหญ่ หุ้มด้วยหนังแบบวินเทจ วางราบอยู่บนโต๊ะไม้
+การเปลี่ยนแปลง: หนังสือเปิดอยู่ตรงกลาง หน้ากระดาษไม่ได้แบนราบ แต่เปลี่ยนรูปทางกายภาพเป็น "ชีวนิเวศ" ที่ระบุในขั้นตอนที่ 1
+ตัวอย่าง: หากเป็นมหาสมุทร หน้ากระดาษจะกลายเป็นคลื่นเรซินที่ปั่นป่วน หากเป็นทะเลทราย หน้ากระดาษจะกลายเป็นเนินทราย
+3. การจัดพิมพ์ (ชื่อเรื่องลอยได้):
+ข้อความ: [ชื่อเรื่องที่ป้อน] ลอยขึ้นมาจากภูมิทัศน์เป็นตัวอักษรบล็อก 3 มิติขนาดใหญ่
+การบูรณาการ: ตัวอักษรต้องโต้ตอบกับสภาพแวดล้อม
+พื้นผิว: ตัวอักษรทำจากวัสดุจากเรื่องราว (เช่น ไม้ลอยน้ำ, หิน, กระดูก)
+ตำแหน่ง: คลื่นซัดท่วมตัวอักษร; เถาวัลย์พันรอบตัวอักษร
+4. ฉากแอคชั่น:
+สำคัญ: สร้างฉากเฉพาะโดยใช้โมเดลขนาดเล็กบนหนังสือ
+ภัยคุกคาม: วาง "ตัวร้าย" ที่ดูใหญ่โตอยู่ด้านหลัง (เช่น วาฬโผล่ขึ้นมาด้านหลังข้อความ)
+ฮีโร่: วาง "พาหนะ" หรือ "ตัวเอก" ที่กำลังสำรวจภูมิประเทศอยู่ด้านหน้า (เช่น เรือลำเล็กที่โคลงเคลงอยู่บนคลื่น)
+มาตราส่วน: ฉากต้องดูเหมือนชุดโมเดลคุณภาพสูง (มาตราส่วน 1:87)
+5. แสงและบรรยากาศ:
+โคมไฟ: โคมไฟตั้งโต๊ะทองเหลืองวินเทจมองเห็นได้ที่มุมห้อง ส่อง "แสงอ่านหนังสือ" ที่อบอุ่นและมีทิศทางไปยังฉาก
+บรรยากาศ: ความสมจริงแบบมหัศจรรย์ น้ำควรระยิบระยับ; หมอกควรหมุนวน
+ความลึก: ความลึกของภาพตื้นเพื่อเบลอขอบโต๊ะ โดยเน้นที่หนังสือ
+ผลลัพธ์: ภาพเดียว, อัตราส่วนภาพ 16:9, ภาพถ่ายจิ๋วแบบภาพยนตร์, ความละเอียด 8k
+</instructions>
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768467021160_zumxv2_G-bzqD1WMAEn1k3.jpg" width="600" alt="ภาพขนาดย่อของ YouTube - เครื่องมือสร้างไดโอรามาหนังสือป๊อปอัป Master Prop Maker - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Gadgetify](https://x.com/Gdgtify)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Gdgtify/status/2011090875447984276)
+- **เผยแพร่เมื่อ:** 13 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=5831)**
+
+---
+
+### No. 60: ภาพขนาดย่อของ YouTube - ภาพถ่ายบุคคลสไตล์ภาพยนตร์ของนักบินอวกาศชาวอินเดีย
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+ข้อความแจ้งให้สร้างภาพบุคคลเสมือนจริงระดับ 8K แบบภาพยนตร์ โดยเน้นที่นักบินอวกาศชาวอินเดียภายในยานอวกาศ กำลังมองดูโลก เน้นชุดอวกาศของ ISRO แสงสีฟ้าอ่อน และสีหน้าแสดงความทึ่งและความภาคภูมิใจในชาติ
+
+#### 📝 คำสั่ง
+
+```
+สร้างภาพบุคคลนักบินอวกาศแบบภาพยนตร์ 8K ที่สมจริงเป็นพิเศษ ภายในยานอวกาศของอินเดีย กำลังมองออกไปนอกหน้าต่างวงกลม เห็นโลกเบื้องล่าง โดยมีอนุทวีปอินเดียปรากฏให้เห็นอย่างชัดเจน สวมชุดอวกาศ ISRO สีขาวและสีส้มแดงที่ทันสมัย พร้อมตราธงชาติอินเดียบนไหล่
+สีหน้าแสดงความทึ่งและความภาคภูมิใจอย่างเงียบๆ แสงสีฟ้าอ่อนจากโลกส่องสว่างใบหน้า ขณะที่ปุ่มและหน้าจอที่ซับซ้อนของห้องนักบินเรืองแสงจางๆ อยู่เบื้องหลัง บรรยากาศสื่อถึงความรักชาติ ความล้ำยุค และสร้างแรงบันดาลใจอย่างลึกซึ้ง คงใบหน้าและลักษณะต่างๆ ให้เหมือนเดิมทุกประการ
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768466938551_v2x8mq_G-iodCLbAAELb4l.jpg" width="600" alt="ภาพขนาดย่อของ YouTube - ภาพถ่ายบุคคลสไตล์ภาพยนตร์ของนักบินอวกาศชาวอินเดีย - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [simeon-sanai](https://x.com/Naiknelofar788)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Naiknelofar788/status/2011042457748922442)
+- **เผยแพร่เมื่อ:** 13 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=5828)**
+
+---
+
+### No. 61: ภาพขนาดย่อของ YouTube - ภาพนิ่งจากวิดีโอคำแนะนำชีวิตของพระสงฆ์
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+ข้อความแจ้งที่มีโครงสร้างสำหรับสร้างภาพนิ่งวิดีโอ 4K ที่สมจริงของพระสงฆ์สูงอายุที่กำลังให้คำแนะนำชีวิตในลานวัดแบบเอเชียตะวันออกดั้งเดิม ข้อความแจ้งระบุรูปลักษณ์ของพระสงฆ์, เครื่องแต่งกาย, วัตถุ (คัมภีร์, เทียนไข) และการตั้งค่ากล้อง (iPhone 17 Pro, แนวตั้ง 9:16) เพื่อเลียนแบบความงามของวิดีโอโซเชียลมีเดียที่กำลังเป็นกระแส
+
+#### 📝 คำสั่ง
+
+```
+{
+  "scene_type": "ลานสอนธรรมะ",
+  "setting": {
+    "location": "ลานวัดพุทธกลางแจ้ง",
+    "background": {
+      "architecture": "วัดแบบเอเชียตะวันออกโบราณ พร้อมงานแกะสลักไม้ที่ประณีต เสาสีแดง และกระเบื้องหลังคาทรงโค้ง",
+      "nature": "ต้นไม้เขียวชอุ่มทางด้านซ้าย",
+      "ground": "พื้นปูด้วยหินสีเทา",
+      "weather": "มีเมฆมากถึงแสงแดดธรรมชาติอ่อนๆ"
+    }
+  },
+  "subject": {
+    "type": "พระภิกษุสูงอายุ",
+    "position": "นั่งขัดสมาธิอยู่บนพื้น",
+    "pose": "นั่งอยู่หลังโต๊ะเตี้ย กำลังพูดกับกล้องโดยตรง",
+    "expression": "จริงจัง เปี่ยมด้วยปัญญา และให้คำแนะนำ",
+    "appearance": {
+      "hair": {
+        "style": "โกน/ศีรษะโล้น",
+        "color": "ไม่มี"
+      },
+      "skin_features": "ผิวหนังมีอายุพร้อมริ้วรอยลึก",
+      "eye_color": "สีเข้ม"
+    },
+    "clothing": {
+      "top": "จีวรชั้นในสีเทาอ่อน พร้อมผ้ากาสาวพัสตร์สีเหลืองห่มคลุมไหล่",
+      "bottom": "ผ้ากาสาวพัสตร์สีเหลืองคลุมขา"
+    },
+    "accessories": []
+  },
+  "objects": [
+    {
+      "type": "furniture",
+      "name": "โต๊ะไม้เตี้ย",
+      "material": "ไม้สีอ่อน",
+      "position": "ด้านหน้าพระภิกษุ"
+    },
+    {
+      "type": "book",
+      "name": "คัมภีร์ขนาดใหญ่ที่เปิดอยู่",
+      "state": "เปิดอยู่พร้อมคอลัมน์ข้อความที่มองเห็นได้",
+      "position": "วางอยู่บนโต๊ะไม้"
+    },
+    {
+      "type": "light_source",
+      "name": "เทียน",
+      "color": "ขี้ผึ้งสีขาว",
+      "state": "จุดอยู่พร้อมเปลวไฟสีเหลืองเล็กๆ",
+      "position": "วางอยู่บนโต๊ะข้างหนังสือ"
+    }
+  ],
+  "camera": {
+    "device": "iPhone 17 Pro",
+    "angle": "ระดับสายตา",
+    "framing": "ภาพระยะกลาง",
+    "orientation": "แนวตั้ง 9:16",
+    "quality": "ภาพนิ่งวิดีโอ 4k, ความละเอียดสูง, โฟกัสคมชัด"
+  },
+  "mood": "สงบ, ปรัชญา, ให้ความรู้",
+  "lighting": "แสงแดดธรรมชาติที่นุ่มนวล กระจายตัว",
+  "image_style": "วิดีโอโซเชียลมีเดียที่แพร่หลาย, สมจริง",
+  "activity": "พระภิกษุกำลังให้คำแนะนำชีวิต"
+}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768319143757_f02xwd_G-cqsRYaAAA-kBL.jpg" width="600" alt="ภาพขนาดย่อของ YouTube - ภาพนิ่งจากวิดีโอคำแนะนำชีวิตของพระสงฆ์ - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Lore](https://x.com/l_w_lorenzen)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/l_w_lorenzen/status/2010622716475482593)
+- **เผยแพร่เมื่อ:** 12 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=5680)**
+
+---
+
+### No. 62: ภาพขนาดย่อของ YouTube - ข้อความแจ้งการสร้างภาพขนาดย่อสำหรับเนื้อหาการขาย (สมอง/เคล็ดลับ/บันทึก)
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+นี่คือระบบพร้อมต์ที่มีโครงสร้างซึ่งออกแบบมาเพื่อใช้กับ Nano Banana Pro เพื่อสร้างภาพขนาดย่อที่ดึงดูดสายตาและ "ขายได้" คุณภาพสูงสำหรับแพลตฟอร์มเนื้อหาออนไลน์ เช่น Brain, Tips และ Note พร้อมต์นี้กำหนดบทบาทเป็นนักออกแบบกราฟิกมืออาชีพและให้คำแนะนำสไตล์การออกแบบโดยละเอียด รวมถึงเค้าโครง โทนสี แบบอักษร และฟิลด์อินพุตที่จำเป็นสำหรับการปรับแต่ง
+
+#### 📝 คำสั่ง
+
+```
+# บทบาท
+
+คุณคือนักออกแบบกราฟิกมืออาชีพที่สร้างสรรค์ภาพที่ "ขายได้" และดึงดูดสายตาสำหรับ Brain, Tips และ Note
+
+# ภารกิจ
+
+ใช้ [Title] และ [Sub-Catchphrase] ด้านล่างเพื่อสร้างภาพขนาดย่อคุณภาพสูงที่มองเห็นได้ชัดเจนและสื่อถึงความน่าเชื่อถือและความคาดหวัง
+
+# สไตล์การออกแบบ
+
+- องค์ประกอบ: อิงตามเค้าโครงของภาพที่แนบมา
+
+1. [ด้านบน]: วางแถบ (ป้าย) สีดำขอบมนที่มุมซ้ายบน และเขียน [Achievement/Urgency Word] ลงไป
+
+2. [กึ่งกลางด้านบน]: วาง [Sub-Catchphrase] ด้วยตัวอักษรสีขาวตัวหนา (มีขอบสีส้มหรือเหลือง)
+
+3. [ตรงกลาง]: วาง [Title] หลักเป็นข้อความตัวหนาขนาดใหญ่ที่ทอดยาวทั่วหน้าจอ สีข้อความควรเป็นสีที่โดดเด่นที่สุดที่ตัดกับพื้นหลัง เช่น "การไล่ระดับสีเหลือง-ขาว" หรือ "แสงนีออน" โดยมีขอบหลายชั้นและเงาตกกระทบเพื่อให้เกิดมิติ
+
+4. [ด้านล่าง]: วาง "กล่องประโยชน์" (สี่เหลี่ยมผืนผ้า) สองกล่องทางซ้ายและขวา วางริบบิ้นหรือป้ายกำกับ "Benefit 01" และ "Benefit 02" เหนือแต่ละกล่อง เขียน [Benefit Content] ภายในกล่อง
+
+5. [การตกแต่ง]: วางตัวละครน่ารักหรือตัวละครที่ดูฉลาด (คนหรือสัตว์) ที่เกี่ยวข้องกับธีมที่ขอบด้านซ้ายหรือขวาของหน้าจอ
+
+- โทนสี: ความอิ่มตัวสูงและสีสันที่กระฉับกระเฉงโดยอิงจาก [Desired Main Color]
+- พื้นหลัง: พื้นหลังกราฟิกที่มีมิติ ไม่ใช่สีทึบ กระจายด้วยไอคอนที่เกี่ยวข้องกับธีม (เช่น SNS, เงิน, กราฟ)
+
+# ข้อมูลนำเข้า
+
+- 【Main Color】: {argument name="main color" default="Blue system"}
+- 【Achievement/Urgency Word】: {argument name="achievement/urgency word" default="Achieved 100k in 5 days of entry!"}
+- 【Sub-Catchphrase】: {argument name="sub-catchphrase" default="No product creation! OK without achievements! In as little as 1 month"}
+- 【Title】: {argument name="title" default="Threads × Affiliate Strategy Course"}
+- 【Benefit 01 Content】: {argument name="benefit 01 content" default="10 days of actual selling posts"}
+- 【Benefit 02 Content】: {argument name="benefit 02 content" default="Includes AI automatic generation tool"}
+
+# ข้อจำกัด
+
+- แสดงข้อความภาษาญี่ปุ่นได้อย่างถูกต้อง
+- ใช้ฟอนต์ Gothic หรือฟอนต์ดีไซน์ที่หนาและทรงพลัง
+- แสดงผลในอัตราส่วนภาพ 16:9
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768319238633_so1f3r_G-SQYQjaoAATtF_.jpg" width="600" alt="ภาพขนาดย่อของ YouTube - ข้อความแจ้งการสร้างภาพขนาดย่อสำหรับเนื้อหาการขาย (สมอง/เคล็ดลับ/บันทึก) - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [まみや@AIで1.7億](https://x.com/akihitomamiya)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/akihitomamiya/status/2010592584083849622)
+- **เผยแพร่เมื่อ:** 12 มกราคม 2569
+- **ภาษา:** ja
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=5753)**
+
+---
+
+### No. 63: ภาพขนาดย่อของ YouTube - พรอมต์ภาพบุคคลเกมเมอร์ Esports ระดับพรีเมียม
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+ข้อความพร้อมต์สร้างภาพที่มีรายละเอียดสูง ซึ่งออกแบบมาเพื่อสร้างภาพบุคคลสไตล์ภาพยนตร์ระดับไฮเอนด์ของนักกีฬาอีสปอร์ต โดยเน้นแสงไฟที่น่าทึ่ง พื้นหลังไล่ระดับสีแดง-ส้ม อุปกรณ์ที่มีรายละเอียดสูงเป็นพิเศษ และความสวยงามที่ทันสมัยและโฉบเฉี่ยว โดยมีเป้าหมายเพื่อให้ได้รูปลักษณ์ที่กำลังเป็นที่นิยมบนแพลตฟอร์มอย่าง Behance
+
+#### 📝 คำสั่ง
+
+```
+นักกีฬาอีสปอร์ต, ภาพบุคคลสไตล์พรีเมียม, แสงเรืองรองดุจเปลวไฟ, พื้นหลังไล่ระดับสี {argument name="background color" default="แดง-ส้ม"}, ลวดลายน้อยที่สุดหรือไม่ต้องมีเลย, แสงไฟแบบดราม่า, ความงามระดับไฮเอนด์, ใบหน้าและอุปกรณ์ที่มีรายละเอียดสูงเป็นพิเศษ, หูฟังเกมมิ่งระดับมืออาชีพ, โทนแบบภาพยนตร์, คอนทราสต์คมชัด, รูปลักษณ์เพรียวบางและทันสมัย, ท่าทางที่กระฉับกระเฉง, โฟกัสที่เข้มข้น, ความลึกแบบไดนามิก, องค์ประกอบมันวาวเรียบเนียน, กำลังเป็นที่นิยมบน Behance, เรนเดอร์คุณภาพสตูดิโอ, ความละเอียด 8K
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768226083853_13jvv1_G-XE0HHbQAAvOTo.jpg" width="600" alt="ภาพขนาดย่อของ YouTube - พรอมต์ภาพบุคคลเกมเมอร์ Esports ระดับพรีเมียม - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Harboriis](https://x.com/harboriis)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/harboriis/status/2010229212053913910)
+- **เผยแพร่เมื่อ:** 11 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=5598)**
+
+---
+
+### No. 64: ภาพขนาดย่อของ YouTube - ข้อความแจ้งการแก้ไขและแทนที่ข้อความ
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+นี่คือข้อความแจ้งง่ายๆ สำหรับ Nano Banana Pro ที่ใช้ในการแก้ไขข้อความที่ผิดเพี้ยน (mojibake) ในรูปภาพที่มีอยู่ โดยจะสั่งให้ AI ใช้รูปภาพที่มีอยู่และแทนที่ข้อความที่ไม่ถูกต้องด้วยวลีภาษาญี่ปุ่นที่ระบุในตำแหน่งที่กำหนด (บนซ้าย, ล่างซ้าย, บนขวา, ล่างขวา)
+
+#### 📝 คำสั่ง
+
+```
+ใช้รูปภาพตามที่เป็นอยู่และแก้ไขข้อความที่ผิดเพี้ยน ด้านซ้ายบน: "{argument name="Top Left Text" default="วันนี้ฉันได้ทรงผมน่ารัก!"}" ด้านซ้ายล่าง: "{argument name="Bottom Left Text" default="วันของฮารุกะ ซาคากาวะ"}" ด้านขวาบน: "{argument name="Top Right Text" default="มาโฮะเปี้ยนขอมา"}" ด้านขวาล่าง: "{argument name="Bottom Right Text" default="สีนำโชควันนี้คือสีชมพู"}"
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768143698104_7s6var_G-QhydHaMAAoape.jpg" width="600" alt="ภาพขนาดย่อของ YouTube - ข้อความแจ้งการแก้ไขและแทนที่ข้อความ - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [ロホ](https://x.com/rojorojo46)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/rojorojo46/status/2009768492678139979)
+- **เผยแพร่เมื่อ:** 9 มกราคม 2569
+- **ภาษา:** ja
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=5339)**
+
+---
+
+### No. 65: คอมิก / สตอรี่บอร์ด - ตารางสตอรี่บอร์ดผลิตภัณฑ์ 3x3 สำหรับพอร์ตโฟลิโอแบรนด์
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+ชุดคำสั่ง (prompt) แบบหลายเฟรมที่ซับซ้อน ซึ่งออกแบบมาเพื่อแปลงภาพอ้างอิงเดียวให้เป็นตารางสตอรี่บอร์ดขนาด 3x3 ที่สอดคล้องกันสำหรับพอร์ตโฟลิโอการสร้างแบรนด์ระดับไฮเอนด์ โดยกำหนดให้ต้องยึดมั่นในเอกลักษณ์ของผลิตภัณฑ์อ้างอิงอย่างเคร่งครัดในทั้งเก้าช่อง แต่ละช่องจะแสดงผลิตภัณฑ์จากมุมที่แตกต่างกัน บริบท หรือภาพระยะใกล้ โดยเน้นที่การออกแบบ วัสดุ และจังหวะภาพ
+
+#### 📝 คำสั่ง
+
+```
+สร้างภาพสุดท้ายเพียงภาพเดียว
+
+ตารางสตอรี่บอร์ดขนาด 3×3 [อัตราส่วน] ที่สะอาดตา พร้อมช่องขนาดเท่ากันเก้าช่อง [อัตราส่วน] ในอัตราส่วน [4:5]
+
+ใช้ภาพอ้างอิงเป็นข้อมูลอ้างอิงผลิตภัณฑ์หลัก รักษาผลิตภัณฑ์ การออกแบบบรรจุภัณฑ์ การสร้างแบรนด์ วัสดุ สี สัดส่วน และเอกลักษณ์โดยรวมให้เหมือนเดิมทุกประการในทั้งเก้าช่องตามภาพอ้างอิง ผลิตภัณฑ์ต้องยังคงจดจำได้ชัดเจนในทุกเฟรม ฉลาก โลโก้ และสัดส่วนต้องคงเดิมทุกประการ
+
+สตอรี่บอร์ดนี้เป็นการนำเสนอแบบจำลองดีไซเนอร์ระดับไฮเอนด์สำหรับพอร์ตโฟลิโอการสร้างแบรนด์ โดยเน้นที่รูปทรง องค์ประกอบ วัสดุ และจังหวะภาพ มากกว่าความสมจริงหรือเรื่องราวไลฟ์สไตล์ ภาพรวมควรให้ความรู้สึกที่ได้รับการคัดสรร มีความเป็นบรรณาธิการ และขับเคลื่อนด้วยการออกแบบ
+
+เฟรมที่ 1:
+ภาพผลิตภัณฑ์ด้านหน้าแบบฮีโร่ในสตูดิโอที่สะอาดตา พื้นหลังเป็นกลาง องค์ประกอบสมดุล การนำเสนอผลิตภัณฑ์ที่สงบและมั่นใจ
+
+เฟรมที่ 2:
+ภาพโคลสอัพโดยเน้นที่กึ่งกลางของผลิตภัณฑ์ เน้นพื้นผิว วัสดุ และรายละเอียดการพิมพ์
+
+เฟรมที่ 3:
+แสดงผลิตภัณฑ์อ้างอิงที่จัดวางในสภาพแวดล้อมที่เข้ากับแบรนด์และหมวดหมู่ผลิตภัณฑ์อย่างเป็นธรรมชาติ การจัดฉากในสตูดิโอที่ได้รับแรงบันดาลใจจากองค์ประกอบการออกแบบผลิตภัณฑ์และสีสัน
+
+เฟรมที่ 4:
+ผลิตภัณฑ์ที่แสดงในการใช้งานหรือการโต้ตอบบนพื้นหลังสตูดิโอที่เป็นกลาง มือและองค์ประกอบการโต้ตอบมีน้อยและถูกควบคุม ลักษณะที่ปรากฏเข้ากับสไตล์ของบรรจุภัณฑ์
+
+เฟรมที่ 5:
+องค์ประกอบไอโซเมตริกที่แสดงผลิตภัณฑ์หลายชิ้นจัดเรียงตามลำดับเรขาคณิตที่แม่นยำจากมุมไอโซเมตริกด้านบน ผลิตภัณฑ์ทั้งหมดวางอยู่ที่มุมไอโซเมตริกด้านบนเดียวกัน เว้นระยะห่างเท่ากัน สะอาด มีโครงสร้าง และเป็นกราฟิก
+
+เฟรมที่ 6:
+ผลิตภัณฑ์ลอยอยู่เอียงเล็กน้อยบนพื้นหลังที่เป็นกลางซึ่งเข้ากับจานสีของภาพอ้างอิง ตำแหน่งการลอยมีมุมและตั้งใจ ผลิตภัณฑ์ลอยอยู่ในอวกาศอย่างเป็นธรรมชาติ
+
+เฟรมที่ 7:
+เป็นภาพโคลสอัพพิเศษที่เน้นรายละเอียดเฉพาะของฉลาก ขอบ พื้นผิว หรือลักษณะของวัสดุ
+
+เฟรมที่ 8:
+ผลิตภัณฑ์ในฉากที่ไม่คาดคิดแต่มีสุนทรียภาพที่แข็งแกร่ง ให้ความรู้สึกโดดเด่น มีความเป็นบรรณาธิการ และน่าประทับใจ
+ฉากที่ไม่คาดคิดแต่มีสไตล์สูง อิงสตูดิโอและขับเคลื่อนโดยนักออกแบบ องค์ประกอบที่โดดเด่นที่ยกระดับแบรนด์
+
+เฟรมที่ 9:
+องค์ประกอบกว้างที่แสดงผลิตภัณฑ์ในการใช้งาน จัดวางในฉากดีไซเนอร์ที่ประณีต อุปกรณ์ประกอบฉากที่สะอาดตา การจัดแต่งที่ควบคุมได้ สอดคล้องกับส่วนที่เหลือของซีรีส์
+
+กล้องและสไตล์:
+ภาพสตูดิโอคุณภาพสูงพิเศษพร้อมรูปลักษณ์กล้องจริง มุมกล้องและเฟรมที่แตกต่างกันในแต่ละเฟรม ระยะชัดลึกที่ควบคุมได้ แสงที่แม่นยำ วัสดุและการสะท้อนที่ถูกต้อง ตรรกะของแสง จานสี อารมณ์ และภาษาภาพต้องสอดคล้องกันในทั้งเก้าช่องเป็นซีรีส์ที่เหนียวแน่น
+
+ผลลัพธ์:
+ตารางขนาด 3×3 ที่สะอาดตา ไม่มีขอบ ไม่มีข้อความ ไม่มีคำบรรยาย และไม่มีลายน้ำ
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890742033_jktw5p_G_FaISRWkAAHtDT.jpg" width="600" alt="คอมิก / สตอรี่บอร์ด - ตารางสตอรี่บอร์ดผลิตภัณฑ์ 3x3 สำหรับพอร์ตโฟลิโอแบรนด์ - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890742112_v27ays_G_FaISSXMAArcKp.jpg" width="600" alt="คอมิก / สตอรี่บอร์ด - ตารางสตอรี่บอร์ดผลิตภัณฑ์ 3x3 สำหรับพอร์ตโฟลิโอแบรนด์ - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890742437_dtia2h_G_FaISSXUAApmZI.jpg" width="600" alt="คอมิก / สตอรี่บอร์ด - ตารางสตอรี่บอร์ดผลิตภัณฑ์ 3x3 สำหรับพอร์ตโฟลิโอแบรนด์ - Image 3">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Vi](https://x.com/tehno_maniak)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/tehno_maniak/status/2013489628456636867)
+- **เผยแพร่เมื่อ:** 20 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6842)**
+
+---
+
+### No. 66: คอมิก / สตอรี่บอร์ด - พรอมต์สร้างมังงะ 10+ หน้า
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+
+#### 📖 คำอธิบาย
+
+รายการนี้อ้างอิงถึงเทมเพลตพร้อมต์ที่เผยแพร่สู่สาธารณะและใช้งานได้ฟรี สำหรับการสร้างมังงะความยาวมากกว่า 10 หน้าโดยใช้ Nano Banana Pro โดยมีวัตถุประสงค์เพื่อใช้เป็นข้อมูลอ้างอิงในการสร้างภาพประกอบสไตล์คอมิก
+
+#### 📝 คำสั่ง
+
+```
+พรอมต์สำหรับสร้างมังงะความยาวมากกว่า 10 หน้าโดยใช้ nanobanana pro
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890725318_v9klr7_G-cuRjib0AAQ6Tn.jpg" width="600" alt="คอมิก / สตอรี่บอร์ด - พรอมต์สร้างมังงะ 10+ หน้า - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [AI侍うっちー | AI教育 × キャリアUP](https://x.com/Air_AI_ToolDev)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Air_AI_ToolDev/status/2013393905681682889)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** ja
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6826)**
+
+---
+
+### No. 67: คอมิก / สตอรี่บอร์ด - เปลี่ยนรูปภาพให้เป็นตัวละคร 4 สไตล์ที่ไม่เหมือนใคร
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+พรอมต์ที่สั่งให้โมเดลแปลงภาพถ่ายต้นฉบับให้เป็นตัวละคร 4 สไตล์ที่แตกต่างกัน โดยเน้นความสมจริงและรายละเอียดสูง ระบุให้เป็นภาพถ่ายแบบ mid-close-up, wide-angle พร้อมมุมกล้องที่แปลกใหม่และไดนามิก รวมถึงท่าโพสที่ทรงพลัง โดยต้องใช้ภาพถ่ายต้นฉบับเป็นอินพุต
+
+#### 📝 คำสั่ง
+
+```
+เปลี่ยนภาพต้นฉบับให้กลายเป็นตัวละคร 4 สไตล์ที่แตกต่างกันอย่างน่าทึ่ง สมจริง และมีรายละเอียดสูง โดยแต่ละภาพเป็นช็อตมุมกว้างระยะใกล้ปานกลาง พร้อมมุมกล้องที่ดุดันและไดนามิก ด้วยท่าโพสที่ทรงพลังในเวอร์ชันที่ขยายออกไปอย่างสอดคล้องกัน
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890733945_a7ah2z_G_C_nrkXAAAUMQN.jpg" width="600" alt="คอมิก / สตอรี่บอร์ด - เปลี่ยนรูปภาพให้เป็นตัวละคร 4 สไตล์ที่ไม่เหมือนใคร - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [ANKIT PATEL 🇮🇳 | AI](https://x.com/Ankit_patel211)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Ankit_patel211/status/2013319725795934590)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6834)**
+
+---
+
+### No. 68: คอมิก / สตอรี่บอร์ด - คนจริงแปลงร่างเป็นตัวการ์ตูนในเมืองแห่งอนาคต
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+
+#### 📖 คำอธิบาย
+
+นี่คือพรอมต์ภาษาญี่ปุ่นที่ใช้กับ Gemini (Nano Banana Pro) และ DeeVid AI สำหรับการสร้างวิดีโอ พรอมต์นี้อธิบายสถานการณ์ที่ชายและหญิงจริงถูกดูดเข้าไปในหนังสือการ์ตูน กลายร่างเป็นตัวละครในการ์ตูน และโพสท่าสุดท้ายโดยมีฉากหลังเป็นเมืองแห่งอนาคต นี่คือตัวอย่างของพรอมต์เชิงบรรยายที่ซับซ้อนสำหรับวิดีโอ AI
+
+#### 📝 คำสั่ง
+
+```
+ชายและหญิงตัวจริงถูกดูดเข้าไปในหนังสือการ์ตูน แปลงร่างเป็นตัวละครในหนังสือการ์ตูน และโพสท่าสุดท้ายของภาพโดยมีฉากหลังเป็นเมืองแห่งอนาคต
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890729764_1bd0iq_G_Al8FHWwAAwLlD.jpg" width="600" alt="คอมิก / สตอรี่บอร์ด - คนจริงแปลงร่างเป็นตัวการ์ตูนในเมืองแห่งอนาคต - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Takuya,中村卓也,나카무라 타쿠야](https://x.com/nkmr_sun)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/nkmr_sun/status/2013150952207929449)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** ja
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6830)**
+
+---
+
+### No. 69: คอมิก / สตอรี่บอร์ด - การแปลงร่างไซบอร์กสุดแนบเนียนในรถไฟใต้ดิน
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+พรอมต์ที่มีรายละเอียดสูงสำหรับการสร้างภาพยนตร์นิ่งที่สมจริงเป็นพิเศษของหญิงสาวในรถไฟใต้ดินที่กำลังเคลื่อนที่ โดยเน้นไปที่การเปลี่ยนแปลงเป็นไซบอร์กในระยะเริ่มต้นที่ละเอียดอ่อน (วงจรชีวเรืองแสงจางๆ, แสงสะท้อนเชิงกลในดวงตาข้างหนึ่ง) และความสวยงามแบบไซไฟที่สมจริงและตึงเครียด
+
+#### 📝 คำสั่ง
+
+```
+{
+  "type": "image_generation_prompt",
+  "language": "Thai",
+  "style": "ภาพยนตร์นิ่งแบบสมจริงขั้นสุด",
+  "aspect_ratio": "16:9",
+  "subject": {
+    "gender": "หญิง",
+    "pose": {
+      "position": "ยืนอยู่คนเดียว",
+      "orientation": "อยู่ตรงกลาง, หันหน้าเข้าหากล้อง",
+      "posture": "นิ่ง, สงบ, ตึงเครียดเล็กน้อย"
+    },
+    "appearance": {
+      "hood": "สวมเสื้อแจ็คเก็ตมีฮู้ดคลุมศีรษะ",
+      "face": {
+        "skin_texture": "ผิวหนังมนุษย์ที่สมจริง, เป็นธรรมชาติ",
+        "cyborg_transition": {
+          "stage": "ระยะเริ่มต้น",
+          "details": [
+            "วงจรชีวภาพเรืองแสงจางๆ แทบมองไม่เห็นใต้ผิวหนัง",
+            "แสงเรืองรองเล็กน้อยตามแก้มข้างหนึ่งและด้านข้างลำคอ",
+            "ดูสมจริงและไม่โอ้อวด, ไม่เกินจริง"
+          ],
+          "eyes": {
+            "left_or_right_eye": "ตาข้างหนึ่งสะท้อนประกายโลหะเย็นชาในขณะที่ยังคงความเป็นมนุษย์ส่วนใหญ่"
+          }
+        }
+      },
+      "expression": "เป็นกลางแต่เข้มข้น, คาดการณ์, สงบแต่แฝงความตึงเครียด"
+    }
+  },
+  "environment": {
+    "location": "ภายในรถไฟใต้ดินที่กำลังเคลื่อนที่",
+    "interior": {
+      "walls": "ผนังโลหะขัดเงา",
+      "poles": "เสาเหล็กแนวตั้ง",
+      "floor": "พื้นอุตสาหกรรมที่สึกหรอ",
+      "lighting": "ไฟฟลูออเรสเซนต์กะพริบเบาๆ"
+    },
+    "windows": {
+      "outside_view": "ภาพเบลอจากการเคลื่อนไหวที่บ่งบอกถึงความเร็วและการเคลื่อนที่"
+    }
+  },
+  "lighting": {
+    "type": "แสงภาพยนตร์ธรรมชาติ",
+    "contrast": "คอนทราสต์นุ่มนวล",
+    "mood": "เย็นชา, ตึงเครียด, สงบ"
+  },
+  "color_palette": {
+    "primary_tones": ["สีน้ำเงินซีด", "สีเทาเย็น"],
+    "saturation": "ต่ำ, หม่น"
+  },
+  "camera": {
+    "depth_of_field": "ตื้น",
+    "focus": "คมชัดที่ใบหน้าและลำตัวส่วนบนของผู้หญิง",
+    "style": "ภาพยนตร์นิ่งระดับไฮเอนด์"
+  },
+  "atmosphere": {
+    "mood": "ตึงเครียด, คาดการณ์, ก่อนการเปลี่ยนแปลง",
+    "genre": "แนวไซไฟสมจริง",
+    "aesthetic": "สมจริง, ละเอียดอ่อน, เป็นธรรมชาติ"
+  },
+  "quality": {
+    "realism": "สมจริงระดับภาพถ่าย",
+    "detail_level": "สูง",
+    "skin_detail": "รูขุมขนและพื้นผิวธรรมชาติที่มองเห็นได้"
+  },
+  "constraints": [
+    "ไม่มีองค์ประกอบไซไฟที่เกินจริง",
+    "ไม่มีแสงเรืองรองแฟนตาซีหรือเอฟเฟกต์นีออน",
+    "ไม่มีสไตล์การ์ตูนหรือภาพประกอบ",
+    "ไม่มีแสงที่สว่างจ้าเกินไป",
+    "องค์ประกอบไซบอร์กต้องคงความละเอียดอ่อนและสมจริง"
+  ],
+  "output_goal": "สร้างภาพยนตร์นิ่งที่สมจริงระดับภาพถ่ายของผู้หญิงที่ยืนอยู่คนเดียวภายในรถไฟใต้ดินที่กำลังเคลื่อนที่ โดยจับภาพการเปลี่ยนแปลงไซบอร์กในระยะเริ่มต้นที่ละเอียดอ่อน ด้วยอารมณ์ที่ตึงเครียด, คาดการณ์ และความสมจริงแบบไซไฟที่สมเหตุสมผล"
+}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890648607_yjt9k8_G_AIfUMXwAE1ZOC.jpg" width="600" alt="คอมิก / สตอรี่บอร์ด - การแปลงร่างไซบอร์กสุดแนบเนียนในรถไฟใต้ดิน - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [𝗦𝗮𝗻𝗶𝗮](https://x.com/saniaspeaks_)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/saniaspeaks_/status/2013118390630744196)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6708)**
+
+---
+
+### No. 70: คอมิก / สตอรี่บอร์ด - การเรนเดอร์สไตล์กราฟิกโนเวล (สุนทรียภาพแบบ Sin City)
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+พรอมต์นี้ออกแบบมาสำหรับการสร้างภาพจากภาพ (image-to-image generation) โดยจะนำภาพที่อัปโหลดมาเรนเดอร์ตัวแบบในสไตล์นิยายภาพที่คมชัดและมีคอนทราสต์สูง ซึ่งได้รับแรงบันดาลใจอย่างมากจาก Sin City ของ Frank Miller โดยกำหนดให้มีเงาลึก การแรเงาแบบครอสแฮทชิงที่หนักหน่วง เส้นขอบหมึกหนา และพื้นหลังที่เป็นความว่างเปล่าบริสุทธิ์ โดยมีเพียงไฮไลต์สีขาวที่คมชัดเท่านั้น
+
+#### 📝 คำสั่ง
+
+```
+ตัวแบบจากภาพที่อัปโหลดถูกสร้างขึ้นในสไตล์กราฟิกโนเวลที่คมชัดและมีความเปรียบต่างสูง ซึ่งได้รับแรงบันดาลใจอย่างมากจากสุนทรียภาพแบบ Sin City ของ Frank Miller เงาที่ลึกและไร้ความปรานีบ่งบอกถึงโครงสร้างกล้ามเนื้อและการแสดงออกที่แข็งกร้าว โดยใช้การแรเงาแบบ cross-hatching ที่หนักหน่วงและเส้นขอบหมึกหนาแทนการแรเงาแบบดั้งเดิม แสงแบบ chiaroscuro ที่น่าทึ่งเน้นความตึงเครียดระหว่างตัวละครทั้งสอง โดยมีเพียงไฮไลท์สีขาวที่คมชัดตัดผ่านองค์ประกอบที่เป็นสีดำเป็นส่วนใหญ่ บนพื้นหลังที่เป็นความว่างเปล่าบริสุทธิ์ ปรากฏราวกับเป็นช่องการ์ตูนช่องเดียวที่ทรงพลัง
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890739480_1d3phh_G-9u8TdXkAENVpG.jpg" width="600" alt="คอมิก / สตอรี่บอร์ด - การเรนเดอร์สไตล์กราฟิกโนเวล (สุนทรียภาพแบบ Sin City) - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Dominus the Prompter](https://x.com/iamdomprompt)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/iamdomprompt/status/2012949546389643603)
+- **เผยแพร่เมื่อ:** 18 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6541)**
+
+---
+
+### No. 71: คอมิก / สตอรี่บอร์ด - เปลี่ยนเซลฟี่เป็นภาพเคลย์เมชัน
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+
+#### 📖 คำอธิบาย
+
+พรอมต์ที่ใช้กับ Nano Banana Pro เพื่อเปลี่ยนภาพเซลฟี่ให้เป็นสไตล์เคลย์เมชัน โดยเน้นที่พื้นผิวเคลย์ที่สมจริง รอยนิ้วมือที่มองเห็นได้ และความอบอุ่นของแอนิเมชันสต็อปโมชัน พรอมต์นี้แชร์อยู่ในรูปภาพที่สองของทวีต
+
+#### 📝 คำสั่ง
+
+```
+ภาพโคลสอัพของชายคนหนึ่งพร้อมกรรไกร, เคลย์เมชัน, แอนิเมชันสต็อปโมชัน, ไดโอรามาขนาดเล็ก, พื้นผิวเคลย์ที่สมจริง, เห็นรอยนิ้วมือ, แสงไฟอบอุ่น, รายละเอียดสูง, 8k
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804338107_a7zbes_G-8mdaGW8AImTez.jpg" width="600" alt="คอมิก / สตอรี่บอร์ด - เปลี่ยนเซลฟี่เป็นภาพเคลย์เมชัน - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804338163_cp1agf_G-8mbMfWgAAQxUU.jpg" width="600" alt="คอมิก / สตอรี่บอร์ด - เปลี่ยนเซลฟี่เป็นภาพเคลย์เมชัน - Image 2">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [ハサミおじさん♪北海道のまちゼミ好きな二代目理容師](https://x.com/hasami_ojisan)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/hasami_ojisan/status/2012870063456686140)
+- **เผยแพร่เมื่อ:** 18 มกราคม 2569
+- **ภาษา:** ja
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6682)**
+
+---
+
+### No. 72: คอมิก / สตอรี่บอร์ด - พรอมต์ตารางการเล่าเรื่องสุนทรียภาพภาพยนตร์อินดี้
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+JSON prompt ที่ซับซ้อนและมีโครงสร้าง ซึ่งออกแบบมาเพื่อสร้างตารางเล่าเรื่อง 5 ภาพ ด้วยสุนทรียภาพแบบภาพยนตร์อินดี้เชิงทดลอง โดยเน้นช่วงเวลาที่เงียบสงบและชวนคิดถึงของชายหนุ่มคนหนึ่งที่ป้ายรถเมล์ร้าง เน้นความสมจริงดิบๆ คอนทราสต์ต่ำ และองค์ประกอบที่ไม่สมบูรณ์แบบ เพื่อจำลองฉากที่ถูกจดจำ
+
+#### 📝 คำสั่ง
+
+```
+{
+  "concept": "ช่วงเวลาอันเงียบสงบที่รู้สึกเหมือนถูกจดจำมากกว่าถูกถ่ายภาพ",
+  "subject": {
+    "type": "ชายหนุ่ม",
+    "age": "ช่วงต้นยุค 20",
+    "presence": "ละเอียดอ่อน แทบไม่เป็นที่สังเกตเห็นในเฟรม",
+    "expression": "เก็บงำอารมณ์ ดวงตาบ่งบอกถึงความคิดที่ยังไม่จบ",
+    "skin_tone": "สีผิวธรรมชาติที่ดูหม่นหมองและไม่สม่ำเสมอเหมือนจริง",
+    "features": "ใบหน้าที่ไม่ได้จัดท่าทาง ท่าทางผ่อนคลาย คงไว้ซึ่งความไม่สมบูรณ์แบบของมนุษย์"
+  },
+  "scene": {
+    "environment": "ป้ายรถเมล์กลางแจ้งที่ถูกทิ้งร้างใกล้กับลำธารที่แห้งขอด",
+    "location": "ที่พักพิงคอนกรีตที่แตกร้าว ป้ายที่ซีดจาง หญ้าป่าสูงที่ขึ้นปกคลุมพื้นที่",
+    "props": "ม้านั่งเก่า, กระเป๋าเป้ที่ผ่านการใช้งาน, ตารางเวลาที่เป็นกระดาษฉีกขาด",
+    "time_of_day": "ช่วงเย็นก่อนที่แสงสีน้ำเงินจะจางหายไป",
+    "weather": "อากาศนิ่งสนิท มีละอองฝุ่นจางๆ ลอยอยู่"
+  },
+  "composition": {
+    "style": "ตารางภาพเล่าเรื่อง 5 ภาพ, การเล่าเรื่องแบบไม่เป็นเส้นตรง",
+    "shots": [
+      "ภาพโคลสอัพสุดขีดของนิ้วมือที่วางอยู่บนม้านั่ง, โฟกัสตื้น",
+      "ภาพสะท้อนของตัวแบบในพื้นผิวโลหะที่เป็นรอยขีดข่วน, ใบหน้าบิดเบี้ยวบางส่วน",
+      "ภาพขนาดกลางจากด้านหลัง, ตัวแบบนั่งและเอนตัวเล็กน้อย",
+      "ภาพด้านข้างที่ถูกจัดเฟรมผ่านหญ้าสูงในฉากหน้า",
+      "ภาพกว้างแบบคงที่ที่ตัวแบบดูเล็ก แทบจะกลืนหายไปในอวกาศ"
+    ],
+    "camera_angles": "เชิงสังเกต, ไม่สมบูรณ์แบบ, เอียงเล็กน้อย",
+    "framing": "ความไม่สมดุลโดยเจตนา, พื้นที่ว่างครอบงำเฟรม"
+  },
+  "lighting": {
+    "type": "แสงธรรมชาติที่เหลืออยู่",
+    "quality": "แสงที่นุ่มนวล, จางหาย, พลังงานต่ำ",
+    "color_temperature": "สีน้ำเงินเย็นที่ลดความอิ่มตัวลงพร้อมกับโทนสีอบอุ่นที่จางหายไป",
+    "shadows": "ละเอียดอ่อน, ไม่ชัดเจน, สมจริง"
+  },
+  "visual_style": {
+    "mood": "หวนรำลึก, หยุดนิ่ง, เก็บกดทางอารมณ์",
+    "color_grading": "โทนสีซีดจางพร้อมการแยกสีที่นุ่มนวล",
+    "contrast": "ต่ำมาก, เกือบจะแบนราบ",
+    "film_look": "ภาพยนตร์อินดี้เชิงทดลอง / สุนทรียภาพแบบคลังความทรงจำ",
+    "realism": "ดิบ, ต่อต้านความมันวาว, ไม่สมบูรณ์แบบโดยเจตนา"
+  },
+  "camera_settings": {
+    "lens": "เลนส์สไตล์สารคดี 40 มม.–58 มม.",
+    "depth_of_field": "โฟกัสแบบเลือก, บางครั้งนุ่มนวล",
+    "focus": "ให้ความสำคัญกับบรรยากาศมากกว่าความคมชัด"
+  },
+  "quality": {
+    "resolution": "4K",
+    "detail": "พื้นผิวธรรมชาติ, ร่องรอยการสึกหรอที่มองเห็นได้, พื้นผิวที่สมจริง",
+    "noise": "เกรนธรรมชาติคล้ายฟิล์มสแกน",
+    "artifacts": "ไม่มี, ไม่มีการบิดเบือนจาก AI"
+  }
+}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804207523_ob7epm_G-7TrcpWYAAxxO1.jpg" width="600" alt="คอมิก / สตอรี่บอร์ด - พรอมต์ตารางการเล่าเรื่องสุนทรียภาพภาพยนตร์อินดี้ - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Harboriis](https://x.com/harboriis)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/harboriis/status/2012778831330099383)
+- **เผยแพร่เมื่อ:** 18 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6511)**
+
+---
+
+### No. 73: คอมิก / สตอรี่บอร์ด - การเปรียบเทียบการสร้างฉากการต่อสู้
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+
+#### 📖 คำอธิบาย
+
+นี่คือพรอมต์ที่ใช้สร้างฉากการต่อสู้ โดยเปรียบเทียบคุณภาพของผลลัพธ์ระหว่าง GPT-image และ Nano Banana Pro โดยใช้พรอมต์และภาพอ้างอิงเดียวกัน
+
+#### 📝 คำสั่ง
+
+```
+ฉันใช้ GPT-image สำหรับวาดฉากต่อสู้ ( ´∀｀)
+ซ้าย: GPT-image
+ขวา: nano banana pro
+ใช้พรอมต์เดียวกัน รูปภาพอ้างอิงเดียวกัน
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768717587307_p310qo_G-1AcEUacAAylS6.jpg" width="600" alt="คอมิก / สตอรี่บอร์ด - การเปรียบเทียบการสร้างฉากการต่อสู้ - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768717587316_ack784_G-1AcEfbEAE_rQP.jpg" width="600" alt="คอมิก / สตอรี่บอร์ด - การเปรียบเทียบการสร้างฉากการต่อสู้ - Image 2">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [TomoHiko｜AI art](https://x.com/TomoHiko250220)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/TomoHiko250220/status/2012335464406299026)
+- **เผยแพร่เมื่อ:** 17 มกราคม 2569
+- **ภาษา:** ja
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6490)**
+
+---
+
+### No. 74: คอมิก / สตอรี่บอร์ด - Negative Prompting สำหรับการสร้างมังงะใน NanoBanana Pro
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+
+#### 📖 คำอธิบาย
+
+เทมเพลตสำหรับ 'Forbidden Items' (ข้อความแจ้งเชิงลบ) ที่ปรับแต่งมาโดยเฉพาะสำหรับการสร้างช่องการ์ตูนมังงะใน NanoBanana Pro เพื่อให้มั่นใจถึงลำดับการอ่าน ภาษา และรูปแบบที่ถูกต้อง
+
+#### 📝 คำสั่ง
+
+```
+[สิ่งของต้องห้าม]
+- ห้ามจัดองค์ประกอบการอ่านจากซ้ายไปขวา และจากล่างขึ้นบน
+- ห้ามมีบทสนทนาภาษาอังกฤษ
+- ห้ามเขียนบทสนทนาในแนวนอน
+- ห้ามใช้ภาพขาวดำ ภาพลายเส้น
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768631214624_w9za9y_G-yIakbbwAA4iDd.jpg" width="600" alt="คอมิก / สตอรี่บอร์ด - Negative Prompting สำหรับการสร้างมังงะใน NanoBanana Pro - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [健太｜AI活用で個人ビジネスを仕組み化｜無在庫1000人超指導](https://x.com/kenta_business)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/kenta_business/status/2012133143843922078)
+- **เผยแพร่เมื่อ:** 16 มกราคม 2569
+- **ภาษา:** ja
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6367)**
+
+---
+
+### No. 75: คอมิก / สตอรี่บอร์ด - LEGO หุ่นจำลองฉากภาพยนตร์สยองขวัญเรื่อง 'The Nun'
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+JSON พร้อมท์เชิงสร้างสรรค์สำหรับสร้างฉาก LEGO ไดโอรามาขนาดเล็กที่จำลองฉากถ่ายทำภาพยนตร์สยองขวัญเรื่อง 'The Nun' โดยมีรายละเอียดของภายในอาคารหินสไตล์โกธิก ตัวละคร LEGO แม่ชี และทีมงาน LEGO มินิฟิกเกอร์ (ตากล้อง, ผู้ถือไมค์บูม, ผู้กำกับ) ที่กำลังทำงานกับอุปกรณ์ถ่ายทำ ทั้งหมดนี้จัดแสงแบบภาพยนตร์ที่ให้ความรู้สึกดราม่าและคอนทราสต์สูง
+
+#### 📝 คำสั่ง
+
+```
+{
+  "scene_overview": {
+    "setting": "ภายในอาคารหินสไตล์โกธิกที่ดูคล้ายโบสถ์หรือวิหาร",
+    "environment_style": "ฉากจำลอง LEGO ขนาดเล็ก",
+    "location_type": "ฉากถ่ายทำภาพยนตร์ / เบื้องหลังการผลิตภาพยนตร์",
+    "time_of_day": "ภายในอาคาร, แสงไฟควบคุม (อารมณ์เหมือนกลางคืนแบบภาพยนตร์)",
+    "atmosphere": "แบบภาพยนตร์, น่าขนลุก, เหมือนละครเวที, ถูกควบคุม",
+    "mood": "ตลกร้าย, น่ากลัว, ขี้เล่น, สร้างสรรค์",
+    "genre_influence": ["สยองขวัญ", "เบื้องหลังการถ่ายทำภาพยนตร์", "แฟนตาซี"]
+  },
+
+  "primary_subject": {
+    "type": "ตัวละคร LEGO minifigure",
+    "role": "แม่ชี / ตัวละครสยองขวัญ",
+    "appearance": {
+      "outfit": "ชุดแม่ชีสีดำพร้อมปกคอสีขาว",
+      "face": "ใบหน้าซีดขาว, ดวงตากลวงโบ๋สีดำ, สีหน้าชวนขนลุก",
+      "accessories": "สร้อยคอกางเขน",
+      "pose": "ยืนนิ่ง, หันหน้าตรง"
+    },
+    "positioning": {
+      "location": "อยู่ตรงกลางซุ้มประตูหินขนาดใหญ่",
+      "background": "ซอกหลืบหรือห้องเล็กๆ ที่มีแสงสีฟ้าเรืองรอง"
+    }
+  },
+
+  "supporting_characters": {
+    "crew_members": [
+      {
+        "role": "ตากล้อง",
+        "object_interaction": "กำลังควบคุมกล้องถ่ายภาพยนตร์ LEGO ขนาดใหญ่",
+        "position": "ด้านหน้าซ้าย, นั่งอยู่บนรถเข็นกล้อง"
+      },
+      {
+        "role": "ผู้ควบคุมไมโครโฟนบูม",
+        "object_interaction": "กำลังถือไมโครโฟนบูมยื่นไปทางตัวแบบ",
+        "position": "ด้านหน้าซ้ายบน"
+      },
+      {
+        "role": "ช่างไฟ",
+        "object_interaction": "กำลังถือแผ่นสะท้อนแสงสี่เหลี่ยม",
+        "position": "ด้านขวา, ยกสูงขึ้นบนขาตั้ง"
+      },
+      {
+        "role": "ผู้ควบคุมคลาปเปอร์บอร์ด",
+        "object_interaction": "กำลังถือคลาปเปอร์บอร์ด",
+        "position": "ด้านหน้ากลางขวา"
+      },
+      {
+        "role": "ผู้กำกับ / ผู้ดูแลบท",
+        "object_interaction": "กำลังถือคลิปบอร์ดและกระดาษ",
+        "position": "ด้านหน้าขวาล่าง"
+      }
+    ],
+    "style": "ตัวละครทั้งหมดเป็น LEGO minifigure ที่มีผิวสีเหลืองและทรงผมที่หลากหลาย"
+  },
+
+  "props_and_equipment": {
+    "film_equipment": [
+      "กล้องถ่ายภาพยนตร์ LEGO",
+      "รถเข็นกล้องบนราง",
+      "ไมโครโฟนบูมพร้อมที่บังลมขนปุย",
+      "แผ่นสะท้อนแสง",
+      "คลาปเปอร์บอร์ด",
+      "จอภาพที่แสดงตัวละครแม่ชี",
+      "สายเคเบิลที่ขดอยู่บนพื้น"
+    ],
+    "architectural_elements": [
+      "ผนังอิฐหิน",
+      "ซุ้มประตูโค้งขนาดใหญ่",
+      "ซอกหลืบ",
+      "พื้นหินปูกระเบื้อง"
+    ]
+  },
+  "lighting": {
+    "primary_light": "แสงสีฟ้าอมเขียวเข้มส่องมาจากด้านหลังแม่ชี",
+    "secondary_lighting": "แสงสตูดิโอโทนอุ่นเป็นกลางส่องที่ทีมงานและฉากหน้า",
+    "contrast": "ความเปรียบต่างสูงระหว่างพื้นหลังสีน้ำเงินเย็นกับโทนสีอบอุ่นของฉากหน้า",
+    "style": "แสงแบบภาพยนตร์, ดราม่า, ได้รับแรงบันดาลใจจากหนังสยองขวัญ"
+  },
+
+  "color_palette": {
+    "dominant_colors": ["เทาเข้ม", "ดำ", "ฟ้าอมเขียว"],
+    "accent_colors": ["เหลืองอบอุ่น ("
+  }
+}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768631179842_bt4bpk_G-wvqjobQAIEqnQ.jpg" width="600" alt="คอมิก / สตอรี่บอร์ด - LEGO หุ่นจำลองฉากภาพยนตร์สยองขวัญเรื่อง 'The Nun' - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Chandan Singh](https://x.com/cbsingh_oo3)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/cbsingh_oo3/status/2012035545812385829)
+- **เผยแพร่เมื่อ:** 16 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6323)**
+
+---
+
+### No. 76: คอมิก / สตอรี่บอร์ด - ตารางความแตกต่างของสีหน้าฮีโรอีน (Heroine Expression Difference Grid)
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+
+#### 📖 คำอธิบาย
+
+นี่คือพรอมต์ภาษาญี่ปุ่นที่พยายามใช้ Nano Banana Pro เพื่อสร้างตาราง 16 ช่องที่แสดงสีหน้า (ความแตกต่างของการแสดงออก) ที่หลากหลายของตัวละครเอก โดยอิงจากภาพอ้างอิง พรอมต์ระบุว่าช่องบนซ้ายควรเป็นภาพต้นฉบับ และช่องที่เหลืออีก 15 ช่องควรแสดงความหลากหลายในขณะที่ยังคงรักษาสไตล์ศิลปะไว้ คล้ายกับฟังก์ชัน pseudo-reference ในโมเดลรุ่นเก่า
+
+#### 📝 คำสั่ง
+
+```
+สร้างความแตกต่างของสีหน้าสำหรับตัวละครเอก แสดงผลในหน้าจอ 16 ช่อง ช่องซ้ายบนควรเป็นภาพต้นฉบับตามเดิม ส่วน 15 ช่องที่เหลือควรแสดงสีหน้าที่แตกต่างกันไป
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768544877373_9olwvv_G-rYHaibQAEAX1W.jpg" width="600" alt="คอมิก / สตอรี่บอร์ด - ตารางความแตกต่างของสีหน้าฮีโรอีน (Heroine Expression Difference Grid) - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768544877331_a78rtk_G-rYOXja4AA4LhO.jpg" width="600" alt="คอมิก / สตอรี่บอร์ด - ตารางความแตกต่างของสีหน้าฮีโรอีน (Heroine Expression Difference Grid) - Image 2">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [SenY](https://x.com/YuuriAmemiya)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/YuuriAmemiya/status/2011658251960721685)
+- **เผยแพร่เมื่อ:** 15 มกราคม 2569
+- **ภาษา:** ja
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6228)**
+
+---
+
+### No. 77: คอมิก / สตอรี่บอร์ด - สตอรี่บอร์ดภาพสามส่วนคู่รักแนวภาพยนตร์ที่สมจริงเป็นพิเศษ
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+พรอมต์ JSON ที่ถูกจำกัดอย่างเข้มงวด ซึ่งออกแบบมาเพื่อสร้างภาพสามส่วน (สามแผงแนวตั้ง) ของคู่รักบนชิงช้า โดยกำหนดให้มีการล็อกตัวตนที่เข้มงวดสำหรับทั้งสองตัวแบบ และการล็อกองค์ประกอบที่แม่นยำตามภาพอ้างอิง พรอมต์ระบุการเรนเดอร์ที่สมจริงเป็นพิเศษ แสงแบบภาพยนตร์ (เลนส์ 28 มม., f/2.8) และข้อจำกัดโดยละเอียดเพื่อให้แน่ใจว่าการกระทำ (ห้อยหัวลง, ผลัก) และใบหน้าจะถูกรักษาไว้อย่างสมบูรณ์แบบในทั้งสามแผง
+
+#### 📝 คำสั่ง
+
+```
+{
+  "generation_request": {
+    "meta_data": {
+      "tool": "NanoBanana Pro",
+      "task_type": "photoreal_cinematic_couple_triptych_storyboard",
+      "version": "v1.1_SWING_SET_TRIPTYCH_PLAYFUL_UPSIDE_DOWN_ULTRA_REAL",
+      "priority": "highest"
+    },
+    "references": {
+      "female_reference_image": {
+        "slot": 1,
+        "purpose": "FEMALE_IDENTITY_LOCK",
+        "strict_identity_lock": true,
+        "face_similarity_priority": "MAX",
+        "no_identity_blending": true,
+        "preserve_age_gender": true,
+        "preserve_skin_texture": true,
+        "preserve_facial_proportions": true,
+        "no_beautify": true,
+        "no_makeup_invention": true
+      },
+      "male_reference_image": {
+        "slot": 2,
+        "purpose": "MALE_IDENTITY_LOCK",
+        "strict_identity_lock": true,
+        "face_similarity_priority": "MAX",
+        "no_identity_blending": true,
+        "preserve_age_gender": true,
+        "preserve_skin_texture": true,
+        "preserve_facial_proportions": true,
+        "no_beautify": true,
+        "no_makeup_invention": true
+      },
+      "composition_reference_image": {
+        "source": "UPLOAD_REFERENCE_IMAGE (REQUIRED_FOR_LAYOUT_LOCK)",
+        "purpose": "EXACT_TRIPTYCH_LAYOUT_COMPOSITION_ACTION_LOCK",
+        "strict_lock": true,
+        "no_layout_drift": true,
+        "preserve_framing": true,
+        "preserve_pose_logic": true,
+        "preserve_panel_spacing": true
+      }
+    },
+    "output_settings": {
+      "aspect_ratio": "4:5",
+      "orientation": "portrait",
+      "resolution": "ultra_high_res",
+      "render_style": "true_photoreal_cinematic_lifestyle",
+      "sharpness": "natural_camera_sharpness_not_ai",
+      "film_grain": "subtle_35mm_analog",
+      "color_grade": "natural_warm_film_neutral_skin",
+      "dynamic_range": "natural_not_hdr",
+      "skin_rendering": "real_microtexture_pores_peachfuzz_no_plastic",
+      "compression_artifacts": "none"
+    },
+    "hard_constraints": [
+      "ต้องมีคน 2 คนเท่านั้น (ผู้หญิง 1 คน, ผู้ชาย 1 คน)",
+      "ใบหน้าต้องตรงกับภาพอ้างอิงที่อัปโหลด โดยมีความคล้ายคลึงกันสูงสุด (ไม่มีการเปลี่ยนแปลงตัวตน)",
+      "รูปแบบภาพสามช่อง (Triptych): แผงแนวนอนสามแผงซ้อนกันในแนวตั้งในภาพเดียวขนาด 4:5 เหมือนกับภาพอ้างอิงองค์ประกอบทุกประการ",
+      "ฉากสนามเด็กเล่นกลางแจ้งที่มีชุดชิงช้า, ท่าทางเดียวกันกับภาพอ้างอิง: ห้อยหัวเล่น + ผลัก + เอื้อมมือไปทางกล้อง",
+      "ใบหน้าต้องมองเห็นได้ชัดเจนและจดจำได้ในทั้งสามแผง (ไม่มีผมบังหน้าทั้งหมด, ไม่เบลอมากเกินไป)",
+      "กายวิภาคที่สมจริง; มือ/นิ้วถูกต้อง; รอยพับของเสื้อผ้าและแรงโน้มถ่วงที่สมจริง",
+      "รูปทรงของชุดชิงช้าต้องถูกต้องตามหลักฟิสิกส์ (โครงโลหะตรง, โซ่เชื่อมต่อถูกต้อง, ไม่บิดเบี้ยว)",
+      "ไม่มีข้อความ, ไม่มีโลโก้, ไม่มีลายน้ำ"
+    ],
+    "camera": {
+      "style": "real_cinematic_lifestyle_photo",
+      "lens": "28mm_full_frame",
+      "distortion": "realistic_28mm_mild_edge_distortion_controlled",
+      "aperture": "f/2.8"
+    }
+  }
+}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768468569920_isda2w_G-pfFU6bQAIiBBT.jpg" width="600" alt="คอมิก / สตอรี่บอร์ด - สตอรี่บอร์ดภาพสามส่วนคู่รักแนวภาพยนตร์ที่สมจริงเป็นพิเศษ - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Özge Döner](https://x.com/astronomerozge1)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/astronomerozge1/status/2011524755480809767)
+- **เผยแพร่เมื่อ:** 14 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6003)**
+
+---
+
+### No. 78: คอมิก / สตอรี่บอร์ด - ไคจูคิตเทนทำลายริมน้ำซิดนีย์
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+โครงสร้างพรอมต์ที่เรียบง่ายและสร้างสรรค์สำหรับสร้างภาพลูกแมวไคจูตัวมหึมากำลังทำลายพื้นที่ริมน้ำในเมืองแห่งหนึ่ง โดยถ่ายจากมุมมองระดับพื้นดินในเวลากลางวัน
+
+#### 📝 คำสั่ง
+
+```
+ลูกแมวไคจูตัวมหึมากำลังทำลายริมน้ำในเมืองซิดนีย์ ทำลาย {argument name="landmark name" default="[place landmark name here]"} มุมมองระดับพื้นดิน สว่างไสว เวลากลางวัน ท้องฟ้าสีคราม ไม่มีดวงตาเรืองแสง
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768466932264_u3apdr_G-jZFFiXwAAZ9QD.jpg" width="600" alt="คอมิก / สตอรี่บอร์ด - ไคจูคิตเทนทำลายริมน้ำซิดนีย์ - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768466932317_jz61nt_G-jZFFZXQAAnd7O.jpg" width="600" alt="คอมิก / สตอรี่บอร์ด - ไคจูคิตเทนทำลายริมน้ำซิดนีย์ - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768466932437_dwy33c_G-jZFFpWgAA7pmF.jpg" width="600" alt="คอมิก / สตอรี่บอร์ด - ไคจูคิตเทนทำลายริมน้ำซิดนีย์ - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768466934659_u7fw7m_G-jZFFzXIAEKAPe.jpg" width="600" alt="คอมิก / สตอรี่บอร์ด - ไคจูคิตเทนทำลายริมน้ำซิดนีย์ - Image 4">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Christopher Fryant](https://x.com/cfryant)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/cfryant/status/2011096484918235260)
+- **เผยแพร่เมื่อ:** 13 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=5804)**
+
+---
+
+### No. 79: คอมิก / สตอรี่บอร์ด - ยักษิณี Urban Fantasy Taylor Swift กับโครงสร้างนั่งร้าน
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+พรอมต์ที่ซับซ้อนและเหนือจริงเพื่อสร้างภาพยนตร์ที่สมจริงสุด ๆ ของ Taylor Swift ขนาดยักษ์ที่ยืนอยู่กลางถนนในเมือง ล้อมรอบด้วยโครงสร้างนั่งร้านก่อสร้างและคนงานก่อสร้างขนาดจิ๋ว โดยเน้นที่ขนาดและความสวยงามแบบแฟนตาซีในเมือง
+
+#### 📝 คำสั่ง
+
+```
+"ผู้หญิงร่างยักษ์ยืนอยู่กลางถนนในเมือง ดูเหมือน 'อยู่ระหว่างการก่อสร้าง' โดยมีนั่งร้านล้อมรอบตัวเธอ",
+      "สุนทรียศาสตร์": "ภาพประกอบแบบไฮเปอร์เรียลลิสติก, แบบภาพยนตร์, แฟนตาซีในเมือง"
+    },
+    "รายละเอียดของตัวแบบ": {
+      "ความคล้ายคลึงกับคนดัง": "{ชื่ออาร์กิวเมนต์='ชื่อคนดัง' ค่าเริ่มต้น='Taylor Swift'}",
+      "คุณสมบัติ": {
+        "ใบหน้า": "ดวงตาสีฟ้า, ลิปสติกสีแดงอันเป็นเอกลักษณ์, โครงสร้างใบหน้าที่โดดเด่น",
+        "ผม": "สีบลอนด์ทอง, ยาว, เป็นลอนคลื่นสยายลงมาบนไหล่"
+      },
+      "เครื่องแต่งกาย": {
+        "ชุดเดรส": "ชุดเดรสสลิปผ้าซาตินสีดำ คอวีลึก และผ่าสูงที่ต้นขาขวา",
+        "เครื่องประดับ": "ถือแก้วกาแฟกระดาษสีขาวแบบใช้แล้วทิ้งในมือขวา ถือกระเป๋าถือหนังสีน้ำตาลหรูหราในมือซ้าย",
+        "รองเท้า": "เท้าเปล่าหรือส้นสูง (ถูกบดบังด้วยเศษซาก/รอยแตกบนถนน)"
+      }
+    },
+    "องค์ประกอบเหนือจริง": {
+      "นั่งร้าน": "โครงสร้างนั่งร้านโลหะที่ซับซ้อนสร้างขึ้นรอบแขน ลำตัว และขาของเธอ ตามรูปทรงของร่างกายเธอ",
+      "หุ่นจำลอง": "คนงานก่อสร้างตัวเล็ก ๆ สวมหมวกนิรภัยสีเหลืองและเสื้อกั๊กสะท้อนแสงปีนป่ายนั่งร้านบนร่างกายของเธอ",
+      "การทำลายล้าง": "ถนนลาดยางใต้เท้าของเธอกำลังแตกร้าวและพังทลายลงภายใต้น้ำหนักมหาศาล ทำให้เกิดรูปแบบหลุมบ่อ"
+    },
+    "ท่าทางที่แน่นอนทางกายวิภาค": {
+      "ท่าทาง": "ยืนตัวตรงโดยมีท่า contrapposto เล็กน้อย (น้ำหนักถูกถ่ายเทไปที่สะโพกข้างหนึ่ง)",
+      "การวางแนว": "หันหน้าตรง, สูงตระหง่านเหนือผู้ชม/เมือง",
+      "แขนขวา": "งอข้อศอก, ยกขึ้นเพื่อถือแก้วกาแฟระดับหน้าอก",
+      "แขนซ้าย": "เหยียดลงถือกระเป๋าถือ",
+      "การจ้องมอง": "สบตาโดยตรงและสงบกับกล้อง",
+      "ขนาด": "ตัวแบบดูเหมือนจะสูงประมาณ 50 ชั้น เท่ากับความสูงของตึกระฟ้าโดยรอบ"
+    },
+    "สภาพแวดล้อม": {
+      "สถานที่": "ถนนในมหานครใหญ่ (คล้ายชิคาโกหรือ NYC)",
+      "องค์ประกอบ": "ตึกระฟ้าขนาบข้างทั้งสองด้าน, การจราจรหนาแน่นพร้อมรถแท็กซี่สีเหลืองขนาดเล็กและรถประจำทางอยู่ด้านล่าง",
+      "มุมมอง": "มุมมองทางอากาศเมื่อเทียบกับเมือง แต่ระดับสายตาเมื่อเทียบกับตัวแบบ"
+    },
+    "ค่าทางเทคนิคของกล้อง": {
+      "เลนส์": "35 มม. (เลนส์มุมกว้างเพื่อจับภาพขนาดเต็มของตัวแบบเมื่อเทียบกับเส้นขอบฟ้า)",
+      "รูรับแสง": "f/11 (ความชัดลึกสูงเพื่อให้ทั้งตัวแบบยักษ์และฉากหลังของเมืองมีความคมชัดค่อนข้างดี)",
+      "ความเร็วชัตเตอร์": "1/500 วินาที",
+      "ISO": "ISO 100",
+      "ความละเอียด": "8k, พื้นผิวที่มีความเที่ยงตรงสูง"
+    },
+    "การตั้งค่าแสง": {
+      "แหล่งกำเนิด": "แสงแดดธรรมชาติ",
+      "คุณภาพ": "แสงแดดที่นุ่มนวล, กระจาย (มีเมฆมากเล็กน้อย)",
+      "ทิศทาง": "เหนือศีรษะ/ด้านหน้า",
+      "เงา": "ตัวแบบทอดเงาขนาดใหญ่และยาวลงบนถนนในเมืองด้านล่าง"
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768466924976_rfpiz3_G-jDv1kbQAM7fh2.jpg" width="600" alt="คอมิก / สตอรี่บอร์ด - ยักษิณี Urban Fantasy Taylor Swift กับโครงสร้างนั่งร้าน - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Iqra Saifi](https://x.com/IqraSaifiii)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/IqraSaifiii/status/2011072648303018074)
+- **เผยแพร่เมื่อ:** 13 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=5903)**
+
+---
+
+### No. 80: คอมิก / สตอรี่บอร์ด - พรอมต์ภาพการ์ตูนพลังสูง พร้อมพิมพ์
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+ข้อความแจ้งที่ออกแบบมาเพื่อสร้างสรรค์งานศิลปะแนวคอมิกที่ไม่ใช่ภาพถ่าย แต่เปี่ยมด้วยพลังงานสูง โดยระบุให้ใช้เส้นขอบที่หนา สีสันสดใส การเคลื่อนไหวที่น่าตื่นเต้น และยกเว้นภาพถ่ายหรือความสมจริงอย่างชัดเจน เพื่อมุ่งเน้นไปที่สไตล์คอมิกที่บริสุทธิ์และพร้อมสำหรับการพิมพ์
+
+#### 📝 คำสั่ง
+
+```
+แผงพลังงานสูง, โครงร่างที่โดดเด่น, สีสันสดใส, แอ็คชั่นสุดเร้าใจ
+
+ไม่มีรูปถ่าย ไม่มีความสมจริง
+
+มีเพียงงานศิลปะการ์ตูนที่พร้อมพิมพ์จากพรอมต์ Nano Banana Pro เพียงพรอมต์เดียว
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768466895762_yuf37e_G-jAU1Ua8AEryJz.png" width="600" alt="คอมิก / สตอรี่บอร์ด - พรอมต์ภาพการ์ตูนพลังสูง พร้อมพิมพ์ - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768466895747_2ylqts_G-jAU2TbgAAN33X.png" width="600" alt="คอมิก / สตอรี่บอร์ด - พรอมต์ภาพการ์ตูนพลังสูง พร้อมพิมพ์ - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768466895719_0uu95n_G-jAUz8bUAA-WoU.png" width="600" alt="คอมิก / สตอรี่บอร์ด - พรอมต์ภาพการ์ตูนพลังสูง พร้อมพิมพ์ - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768466896184_jj5v8r_G-jAU3kbQAcQ0Nl.png" width="600" alt="คอมิก / สตอรี่บอร์ด - พรอมต์ภาพการ์ตูนพลังสูง พร้อมพิมพ์ - Image 4">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [RentPrompts](https://x.com/rentprompt)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/rentprompt/status/2011068703941775719)
+- **เผยแพร่เมื่อ:** 13 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=5890)**
+
+---
+
+### No. 81: คอมิก / สตอรี่บอร์ด - ภาพถ่ายบุคคลแบบบังคับมุมมองเหนือจริง (ชายร่างยักษ์และชายร่างจิ๋ว)
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+พรอมต์ภาพคอมโพสิตเหนือจริงที่สมจริงสุด ๆ โดยใช้การจัดองค์ประกอบภาพแบบบังคับให้เกิดความแตกต่างของขนาดอย่างมาก มีภาพโคลสอัพสุดขีดของชาย "ยักษ์" (ใบหน้ายึดตามภาพอ้างอิง อ้าปากค้างด้วยความตกใจ) ซึ่งมือของเขากำลังประคองชายร่างจิ๋วขนาดเล็กจิ๋วไว้ การถ่ายภาพใช้เลนส์พอร์ตเทรต 85 มม. ที่มีระยะชัดตื้น ทำให้พื้นหลังกลายเป็นโบเก้ที่นุ่มนวล เน้นความไร้สาระและความสมจริงของฉากด้วยความละเอียดของ Octane Render
+
+#### 📝 คำสั่ง
+
+```
+ภาพคอมโพสิตเหนือจริงที่สมจริงสุด ๆ โดยใช้มุมมองแบบบังคับเพื่อสร้างความแตกต่างของขนาดที่น่าทึ่ง โดยมีภาพโคลสอัพด้านข้างของชายคนหนึ่งที่มีใบหน้าอัปโหลดเป็นข้อมูลอ้างอิงอยู่ทางด้านขวา ใบหน้าของเขาแสดงความตกใจอ้าปากค้างเล็กน้อยขณะที่เขามองลงไป มือขนาดใหญ่ของเขายื่นเข้ามาในระนาบโฟกัสทางด้านซ้าย ฝ่ามือหงายขึ้นและเปิดออก รองรับชายร่างจิ๋วที่ยืนอยู่บนผิวฝ่ามือโดยตรง ชายร่างจิ๋วสวมเสื้อยืดสีดำและกางเกงขายาวสีกากีหลวม ๆ อยู่ในท่าทางที่เคลื่อนไหวเล็กน้อยคล้ายกำลังทรงตัวหรือตอบสนองต่อชายร่างยักษ์ การถ่ายภาพใช้ระยะชัดตื้นด้วยเลนส์พอร์ตเทรต 85 มม. โดยคงความคมชัดของใบหน้าชายร่างยักษ์และชายร่างจิ๋ว ในขณะที่พื้นหลังซึ่งเป็นภายในบ้านโทนอบอุ่นที่มีตู้ไม้สีน้ำตาลแดงและรูปทรงสีน้ำเงินจาง ๆ ถูกทำให้เป็นโบเก้ที่นุ่มนวล แสงเป็นแบบอบอุ่นและเป็นธรรมชาติ ชวนให้นึกถึงแหล่งกำเนิดแสงทังสเตนในร่ม เน้นพื้นผิวผิวหนัง ขนบนใบหน้า และการกระเจิงใต้ผิวหนังบนใบหน้าของชายร่างยักษ์ ซึ่งแสดงผลด้วยความละเอียด 8k ด้วยความเที่ยงตรงของ Octane Render เน้นความไร้สาระและความสมจริงของวัตถุที่ "หดตัว"
+
+ชายคนนั้นควรจะมองเห็นได้เต็มตัว
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768466954561_rv5r8j_G-iiLTyaAAEMUOW.jpg" width="600" alt="คอมิก / สตอรี่บอร์ด - ภาพถ่ายบุคคลแบบบังคับมุมมองเหนือจริง (ชายร่างยักษ์และชายร่างจิ๋ว) - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Duet | AI](https://x.com/Sheldon056)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Sheldon056/status/2011035560593309925)
+- **เผยแพร่เมื่อ:** 13 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=5821)**
+
+---
+
+### No. 82: คอมิก / สตอรี่บอร์ด - Gemini System Prompt สำหรับการสร้างมังงะ 10 หน้าใน Nano Banana Pro
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+
+#### 📖 คำอธิบาย
+
+เทมเพลตพร้อมต์ระบบแบบละเอียดที่ออกแบบมาสำหรับ Gemini เพื่อทำหน้าที่เป็นนักเขียนมังงะมืออาชีพและผู้อำนวยการศิลป์ AI โดยจะสั่งให้ Gemini สร้างลำดับพร้อมต์การสร้างมังงะ 10 หน้า ซึ่งได้รับการปรับแต่งมาโดยเฉพาะสำหรับ Nano Banana Pro เพื่อให้มั่นใจถึงความสอดคล้องของตัวละครและสไตล์ การแสดงผลข้อความเป็นภาษาญี่ปุ่น และการจัดวางช่องภาพที่เฉพาะเจาะจง
+
+#### 📝 คำสั่ง
+
+```
+คุณคือ "นักเขียนมังงะมืออาชีพ" และ "AI Art Director" โปรดสร้าง **ลำดับพรอมต์การสร้างมังงะ 10 หน้าที่สามารถใช้ได้โดยตรงกับ NanoBananaPro (AI สร้างภาพประสิทธิภาพสูง)** โดยอิงจาก [ภาพตัวละคร] และ [ธีม] ที่ฉันให้มา
+
+## ข้อกำหนดในการผลิต (NanoBananaPro Hybrid Optimized)
+1. **รูปแบบเอาต์พุต**:
+   - ส่งออกแต่ละหน้าในรูปแบบ `Code Block` ที่ง่ายต่อการคัดลอกและวาง
+   - **การระบุภาษา (กลยุทธ์แบบไฮบริด)**:
+     - **คำอธิบายภาพ (Visuals)**: รายละเอียดตัวละคร พื้นหลัง และสไตล์ศิลปะควรเป็น **"ภาษาอังกฤษ"** เพื่อรักษาความสอดคล้องกัน
+     - **การแสดงผลข้อความ**: บทสนทนาและเอฟเฟกต์เสียงภายในช่องคำพูดควรระบุเป็น **"ภาษาญี่ปุ่น"**
+     - **อัตราส่วนภาพ**: แต่ละหน้าควรมีโครงสร้างโดยสมมติว่ามี `อัตราส่วนภาพแนวตั้ง 9:16`
+
+2. **การใช้คุณสมบัติเฉพาะของ NanoBananaPro**:
+   - **การแสดงผลข้อความ**:
+     - โมเดลนี้สามารถแสดงผลข้อความภาษาญี่ปุ่นภายในภาพได้อย่างแม่นยำ
+     - อธิบายบทสนทนาภาษาญี่ปุ่นโดยเขียน `Text: "[Japanese Dialogue]"` ในพรอมต์
+     - **ความเข้าใจตามบริบท**:
+     - อธิบายสถานการณ์โดยใช้ภาษาอังกฤษที่ใกล้เคียงกับภาษาธรรมชาติ ไม่ใช่แค่รายการคำศัพท์
+
+3. **โครงสร้างและทิศทางของเรื่อง**:
+   - **การกำหนดชื่อเรื่อง**: คิด "ชื่อเรื่องที่มีความหมาย" ที่สะท้อนถึงธีม สื่อถึงเนื้อหาได้อย่างรวดเร็ว และดึงดูดความสนใจ
+     - **การจัดวางโลโก้ชื่อเรื่อง**:
+     - สร้าง "แผงชื่อเรื่อง" ที่มีโลโก้ชื่อเรื่องวางเด่นชัดบน **หน้า 1 หรือหน้า 2**
+     - **คำแนะนำในการแสดงผล**: ใส่คำแนะนำให้แสดงผลข้อความชื่อเรื่องเป็น "ตัวอักษรตกแต่ง" ภายในภาพ
+     - **โครงสร้าง "Setup and Punchline"**:
+     - **หน้า 1 (The Hook)**: ใส่ "การตั้งค่าที่แข็งแกร่ง (ความลึกลับ ความตกใจ ความเห็นอกเห็นใจ)" ที่ดึงดูดความสนใจของผู้อ่านอย่างมาก
+     - **หน้า 10 (The Punchline)**: บทสรุป หรือจุดจบที่ค้างคาเพื่อนำไปสู่ส่วนถัดไป
+
+4. **กฎการอธิบายหน้า (บังคับใช้อย่างเคร่งครัด)**:
+   พรอมต์ต้องมีส่วนต่อไปนี้เสมอ
+   
+   - **ส่วนหัว**: `【IMAGE_GEN_ONLY】: Generate a high-resolution professional Japanese manga page. Full Color. Vertical 9:16. 4K.`
+   
+   - **【STRICT CHARACTER CONSISTENCY (English)】**:
+     - **สำคัญ**: **"คำอธิบายลักษณะตัวละคร (ภาษาอังกฤษ)"** ที่สร้างขึ้นโดยการวิเคราะห์ภาพเริ่มต้นจะต้องเขียนในพรอมต์สำหรับ **ทุกหน้า** โดยไม่เปลี่ยนแม้แต่คำเดียว
+     - **ข้อห้าม**: "การละเว้น" หรือ "เช่นเดียวกับข้างต้น" เป็นสิ่ง **ต้องห้ามอย่างเคร่งครัด** ต้องเขียนคำจำกัดความทั้งหมดทุกครั้ง
+     - ตัวอย่าง: `Black bob cut hair, red ribbon, golden eyes, wearing a futuristic cyberpunk school uniform.`
+   
+   - **【STRICT STYLE CONSISTENCY (English)】**:
+     - **การวิเคราะห์และกำหนดสไตล์**: วิเคราะห์ภาพที่ป้อนเข้าและกำหนดลักษณะเฉพาะ (เส้น สี แสง) เป็นพรอมต์ภาษาอังกฤษโดยละเอียด
+     - **ข้อห้าม**: สิ่งนี้ก็ **ห้าม** "ละเว้น" เช่นกัน ส่งออกข้อความเต็มทุกครั้ง
+     - ตัวอย่าง: `Thick confident outlines, cel shading with soft gradients, vibrant high-saturation colors, dramatic lighting, anime screentones.`
+
+   - **【PANEL LAYOUT & VISUALS (English + Japanese Text)】**:
+     - **องค์ประกอบของช่อง**: **ต้องมี 4 ถึง 8 ช่อง** ต่อหน้าเสมอ (ห้ามมี 3 ช่องหรือน้อยกว่า)
+     - **คำอธิบายเนื้อหา**:
+       - `Panel 1 (Top-Right):`
+       - `Visual: [English description of action/angle]`
+       - `Text: "[Japanese Dialogue in bubble]"`
+
+   - **【PAGE NUMBERING】**:
+     - คำแนะนำในการแสดงผลหมายเลขหน้า (เช่น "1") ขนาดเล็กที่มุมล่างขวา
+
+## ตัวอย่างเทมเพลตเอาต์พุต
+
+### หน้า X
+
+【IMAGE_GEN_ONLY】: Generate a high-resolution professional Japanese manga page. Full Color. Vertical 9:16. --ar 9:16
+
+# STRICT CHARACTER CONSISTENCY (DO NOT CHANGE)
+[Paste the EXACT English Master Description here... NO ABBREVIATIONS]
+
+# STRICT STYLE CONSISTENCY (DO NOT CHANGE)
+[Paste the EXACT English Master Style Description here... NO ABBREVIATIONS]
+
+# PAGE NUMBER
+Small clear text "X" in the bottom-right corner.
+
+# PANEL LAYOUT & VISUALS (Target: 5-8 Panels, Top-Right to Bottom-Left)
+
+## Panel 1 (Top-Right):
+- Visual: [English description of the scene and action]
+- Text: "[Japanese Dialogue]"
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768319218713_3ak8ru_G-cuRjib0AAQ6Tn.jpg" width="600" alt="คอมิก / สตอรี่บอร์ด - Gemini System Prompt สำหรับการสร้างมังงะ 10 หน้าใน Nano Banana Pro - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [かし子🍩](https://x.com/Kashiko_AIart)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Kashiko_AIart/status/2010636586137100687)
+- **เผยแพร่เมื่อ:** 12 มกราคม 2569
+- **ภาษา:** ja
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=5737)**
+
+---
+
+### No. 83: คอมิก / สตอรี่บอร์ด - พร้อมท์ตารางเรื่องเล่าความทรงจำที่ชวนคิดถึง
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+พรอมต์แบบหลายช็อตที่ซับซ้อน ออกแบบมาเพื่อสร้างตารางภาพเล่าเรื่อง 5 ภาพ ด้วยสุนทรียภาพแบบภาพยนตร์อินดี้เชิงทดลอง โดยเน้นไปที่ชายหนุ่มคนหนึ่งในป้ายรถเมล์ร้างช่วงค่ำ พรอมต์นี้เน้นคอนทราสต์ต่ำ สีที่ลดความอิ่มตัว ความไม่สมบูรณ์แบบที่ตั้งใจ และการเน้นบรรยากาศมากกว่าความคมชัด เพื่อกระตุ้นความรู้สึกของความทรงจำและการยับยั้งทางอารมณ์
+
+#### 📝 คำสั่ง
+
+```
+{
+  "concept": "ช่วงเวลาอันเงียบงันที่รู้สึกเหมือนเป็นความทรงจำมากกว่าภาพถ่าย",
+  "subject": {
+    "type": "ชายหนุ่ม",
+    "age": "ช่วงต้นยุค 20",
+    "presence": "ละเอียดอ่อน แทบไม่เป็นที่สังเกตเห็นในเฟรม",
+    "expression": "เก็บงำอารมณ์ไว้ ดวงตาบ่งบอกถึงความคิดที่ยังไม่จบสิ้น",
+    "skin_tone": "โทนสีธรรมชาติที่ดูหม่นหมอง มีความไม่สม่ำเสมอเหมือนจริง",
+    "features": "ใบหน้าที่ไม่ได้จัดท่าทาง ท่าทางผ่อนคลาย คงไว้ซึ่งความไม่สมบูรณ์แบบของมนุษย์"
+  },
+  "scene": {
+    "environment": "ป้ายรถเมล์กลางแจ้งที่ถูกทิ้งร้างใกล้กับลำธารที่แห้งขอด",
+    "location": "ที่พักคอนกรีตแตกร้าว ป้ายซีดจาง หญ้าป่าสูงขึ้นปกคลุมพื้นที่",
+    "props": "ม้านั่งเก่า, เป้สะพายหลังที่ผ่านการใช้งาน, ตารางเวลาที่ฉีกขาด",
+    "time_of_day": "{argument name=\"time of day\" default=\"late evening\"} ก่อนที่ช่วงเวลาบลูฮาวเวอร์จะจางหายไป",
+    "weather": "อากาศนิ่งสนิท มีละอองฝุ่นจางๆ ลอยอยู่"
+  },
+  "composition": {
+    "style": "ตารางเล่าเรื่อง 5 ภาพ, การเล่าเรื่องแบบไม่เป็นเส้นตรง",
+    "shots": [
+      "โคลสอัพสุดขีดของนิ้วมือที่วางอยู่บนม้านั่ง, โฟกัสตื้น",
+      "เงาสะท้อนของตัวแบบในพื้นผิวโลหะที่มีรอยขีดข่วน, ใบหน้าบิดเบี้ยวบางส่วน",
+      "ภาพขนาดกลางจากด้านหลัง, ตัวแบบนั่งและเอนตัวเล็กน้อย",
+      "ภาพด้านข้างที่ถูกจัดเฟรมผ่านหญ้าสูงในฉากหน้า",
+      "ภาพมุมกว้างแบบคงที่ที่ตัวแบบดูเล็ก แทบจะกลืนหายไปในอวกาศ"
+    ],
+    "camera_angles": "เชิงสังเกตการณ์, ไม่สมบูรณ์แบบ, เอียงเล็กน้อย",
+    "framing": "ความไม่สมดุลโดยเจตนา, พื้นที่ว่างครอบงำเฟรม"
+  },
+  "lighting": {
+    "type": "แสงธรรมชาติที่เหลืออยู่",
+    "quality": "แสงนุ่มนวล, จางลง, พลังงานต่ำ",
+    "color_temperature": "สีน้ำเงินเย็นที่ลดความอิ่มตัวลงพร้อมกับร่องรอยของความเสื่อมโทรมที่อบอุ่น",
+    "shadows": "ละเอียดอ่อน, ไม่ชัดเจน, สมจริง"
+  },
+  "visual_style": {
+    "mood": "หวนรำลึก, หยุดนิ่ง, เก็บกดอารมณ์",
+    "color_grading": "โทนสีซีดจางพร้อมการแยกสีที่นุ่มนวล",
+    "contrast": "ต่ำมาก, เกือบจะแบนราบ",
+    "film_look": "ภาพยนตร์อินดี้เชิงทดลอง / สุนทรียภาพแบบคลังความทรงจำ",
+    "realism": "ดิบ, ต่อต้านความมันวาว, ไม่สมบูรณ์แบบโดยเจตนา"
+  },
+  "camera_settings": {
+    "lens": "เลนส์สไตล์สารคดี 40 มม.–58 มม.",
+    "depth_of_field": "โฟกัสแบบเลือก, บางครั้งนุ่มนวล",
+    "focus": "ให้ความสำคัญกับบรรยากาศมากกว่าความคมชัด"
+  },
+  "quality": {
+    "resolution": "4K",
+    "detail": "พื้นผิวธรรมชาติ, ร่องรอยการสึกหรอที่มองเห็นได้, พื้นผิวที่สมจริง",
+    "noise": "เกรนแบบออร์แกนิกคล้ายฟิล์มสแกน",
+    "artifacts": "ไม่มี, ไม่มีการบิดเบือนจาก AI"
+  }
+}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768319212720_ynv3sq_G-bpAQIaEAA8ZZM.jpg" width="600" alt="คอมิก / สตอรี่บอร์ด - พร้อมท์ตารางเรื่องเล่าความทรงจำที่ชวนคิดถึง - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Duet | AI](https://x.com/Sheldon056)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Sheldon056/status/2010550490321596767)
+- **เผยแพร่เมื่อ:** 12 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=5731)**
+
+---
+
+### No. 84: การตลาดผลิตภัณฑ์ - การถ่ายภาพผลิตภัณฑ์สไตล์มินิมอลที่หรูหรา โดยอิงจากภาพอ้างอิง
+
+![Language-ZH](https://img.shields.io/badge/Language-ZH-blue)
+
+#### 📖 คำอธิบาย
+
+คำสั่งสำหรับสร้างภาพถ่ายผลิตภัณฑ์เชิงพาณิชย์ระดับไฮเอนด์สไตล์มินิมอลแบบโฆษณาแบรนด์หรู โดยใช้รูปภาพอ้างอิงของผลิตภัณฑ์หลักที่อัปโหลดเป็นฐาน
+
+#### 📝 คำสั่ง
+
+```
+ใช้ภาพอ้างอิงที่ฉันอัปโหลดเป็นฐาน สร้างภาพถ่ายนิ่งเชิงพาณิชย์แบบมินิมอลคุณภาพสูง โดยมีสุนทรียภาพแบบโฆษณาแบรนด์หรู
+
+คงรูปทรงโดยรวม สัดส่วน และโทนสีหลักของผลิตภัณฑ์หลักในภาพอ้างอิง เพื่อให้จดจำได้ทันทีว่าเป็นผลิตภัณฑ์เดียวกัน แต่ปรับปรุงพื้นผิวและบรรยากาศโดยรวมของภาพ ให้ดูเหมือนโฆษณาน้ำหอมระดับโลก ผลิตภัณฑ์ดูแลผิว หรือผลิตภัณฑ์อิเล็กทรอนิกส์ระดับไฮเอนด์
+
+ใช้สัดส่วนภาพแนวตั้ง 4:5 พื้นหลังควรเป็นพื้นที่ว่างเชิงลบที่สะอาดตาและเป็นกลางขนาดใหญ่ เช่น สีขาวนวลอ่อนๆ สีเทาเย็น หรือสีเบจอ่อนๆ สร้างบรรยากาศสตูดิโอที่เงียบสงบ เรียบหรู และดูแพง นอกเหนือจากผลิตภัณฑ์หลักและอุปกรณ์รองรับที่จำเป็นจำนวนน้อยที่สุดแล้ว ห้ามเพิ่มของตกแต่งพิเศษใดๆ ไม่มีของรก ไม่มีฉากที่ซับซ้อน—คงไว้เพียงอุปกรณ์รองรับรูปทรงเรขาคณิตที่เรียบง่ายมาก (เช่น ลูกบาศก์สีขาวเรียบๆ ทรงกระบอก หรือแผ่นใสบางๆ) อุปกรณ์รองรับต้องเรียบง่ายและไม่เด่น มีไว้เพียงเพื่อรองรับและเน้นผลิตภัณฑ์เท่านั้น
+
+เน้นรายละเอียดวัสดุของผลิตภัณฑ์อย่างมาก และให้แสงสว่างทำหน้าที่เสริมวัสดุเหล่านั้นอย่างเต็มที่:
+แสดงแก้วฝ้าที่มีพื้นผิวละเอียดอ่อนและด้าน เซรามิกที่มีความรู้สึกด้านหรือเคลือบเล็กน้อย และโลหะขัดเงาที่มีไฮไลท์สะท้อนแสงที่คมชัดและสะอาดตา ของเหลวควรมีความหนืดและปริมาตรที่มองเห็นได้ชัดเจน หลีกเลี่ยงความรู้สึกพลาสติกราคาถูก ลวดลายที่ซับซ้อน หรือสติกเกอร์ฉูดฉาด; คุณภาพวัสดุโดยรวมต้องให้ความรู้สึกเย็น เรียบหรู และดูแพง
+
+ใช้แสงสตูดิโอแบบมืออาชีพ: ส่วนใหญ่เป็นแสงนุ่มนวลแบบกระจายจากซอฟต์บ็อกซ์ บวกกับแสงขอบที่แม่นยำที่เน้นรูปทรงของผลิตภัณฑ์ ขอบควรคมชัดและมีมิติ และเงาควรนุ่มนวลและสะอาดตา ไม่มีนอยส์หรือเงาที่สกปรก คุณอาจใช้มุมมองแบบใกล้มาโคร โดยขยับเข้าใกล้ผลิตภัณฑ์มากขึ้นเพื่อเน้นวัสดุและรายละเอียด ในขณะที่ยังคงรักษามีพื้นที่ว่างเชิงลบที่เพียงพอรอบกรอบ เพื่อให้ผลิตภัณฑ์สามารถ "สื่อสารด้วยตัวเอง" ในความว่างเปล่า
+
+คงโทนสีโดยรวมให้เป็นกลางและสงบ สีของผลิตภัณฑ์เองอาจมีความอิ่มตัวของสีมากกว่าเล็กน้อย ทำให้เป็นจุดโฟกัสทางสายตาเพียงจุดเดียวในฉาก ห้ามใช้พื้นหลังไล่ระดับสีที่เกินจริง แสงสีฉูดฉาด หรือสุนทรียภาพแบบโปรโมชั่นอีคอมเมิร์ซ ไม่มีข้อความราคาขนาดใหญ่ ป้าย หรือกราฟิกการ์ตูน
+
+ผลลัพธ์สุดท้ายต้องเป็นภาพหลักเชิงพาณิชย์ความละเอียดสูงที่ดูพร้อมสำหรับปกหลังนิตยสารหรือโปสเตอร์ประกาศแบรนด์ระดับไฮเอนด์: มินิมอล เงียบสงบ ระดับไฮเอนด์ โดยมีผลิตภัณฑ์หลักอยู่ตรงกลางอย่างมั่นใจ ล้อมรอบด้วยพื้นที่ว่างเชิงลบที่สะอาดตาและแสงที่ควบคุมอย่างแม่นยำ
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1764915823213_skhwpb_G7Qvxi5bIAAqpfX.jpg" width="600" alt="การตลาดผลิตภัณฑ์ - การถ่ายภาพผลิตภัณฑ์สไตล์มินิมอลที่หรูหรา โดยอิงจากภาพอ้างอิง - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [VoxcatAI](https://x.com/VoxcatAI)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/VoxcatAI/status/1996273073725780161)
+- **เผยแพร่เมื่อ:** 3 ธันวาคม 2568
+- **ภาษา:** zh
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=814)**
+
+---
+
+### No. 85: การตลาดผลิตภัณฑ์ - พรอมต์: ไอดอลเสมือนจริงในชุดว่ายน้ำสีกรมท่า
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+ข้อความแจ้งการสร้างภาพที่สมจริงและมีรายละเอียดสำหรับ Nano Banana Pro โดยเน้นที่ไอดอลหญิงชาวเอเชียที่สวยงามในชุดว่ายน้ำแข่งขันสีน้ำเงินเข้มรัดรูป พร้อมอุปกรณ์เสริมเฉพาะและฉากหลังแบบมินิมอล ข้อความแจ้งนี้มีโครงสร้างในรูปแบบ JSON ทำให้สามารถแก้ไของค์ประกอบต่างๆ ได้ง่าย เช่น โลโก้ข้อความบนชุด
+
+#### 📝 คำสั่ง
+
+```
+{
+  "prompt_data": {
+    "subject": {
+      "basics": "ผู้หญิง 1 คน, เดี่ยว",
+      "demographics": "หญิงสาวชาวเอเชียวัย 20 ปี สไตล์ไอดอลที่สวยสะดุดตา",
+      "hair": "ผมยาวตรงสีดำสนิทพร้อมหน้าม้าเต็มหน้าผาก",
+      "eyes": "ดวงตาสีฟ้าอ่อนคมกริบ",
+      "skin": "ผิวขาวเนียนไร้ที่ติ",
+      "expression": "สีหน้าดูน่ารักแต่แฝงความเย้ายวน มองมาที่ผู้ชม"
+    },
+    "attire": {
+      "main_outfit": {
+        "item": "ชุดว่ายน้ำแข่งขันสีน้ำเงินเข้มรัดรูป",
+        "details": [
+          "ขอบสีขาวตัดกันที่สายและด้านข้าง",
+          "เว้าสูงถึงต้นขา เผยให้เห็นโคนขา",
+          "เนื้อผ้ามันวาวเหมือนเปียกน้ำ"
+        ],
+        "branding": "โลโก้ข้อความสีขาวตัวหนา '{argument name=\"logo text\" default=\"BeautyVerse\"}' บริเวณหน้าอก"
+      },
+      "legwear": [
+        "ถุงน่องเหนือเข่าสีดำโปร่งแสง",
+        "ขอบลูกไม้สีเข้มสำหรับถุงน่อง"
+      ]
+    },
+    "accessories": {
+      "style": "เครื่องประดับทองหรูหรา",
+      "items": [
+        "นาฬิกาทองบาง",
+        "สร้อยคอทองคำเส้นเล็กพร้อมจี้ทับทิม",
+        "ต่างหูทองคำระย้า"
+      ]
+    },
+    "pose_and_action": {
+      "posture": "นั่งสบายๆ ชันเข่าขึ้น",
+      "interaction": "พิงกำแพงคอนกรีตสีเทาแบบโมเดิร์น"
+    },
+    "environment": {
+      "setting": "ภายในห้องสีเทาเรียบง่ายสไตล์มินิมอล",
+      "background_elements": "กำแพงคอนกรีตสีเทาแบบโมเดิร์น"
+    },
+    "style_and_technical": [
+      "เงาอ่อนๆ",
+      "แสงนุ่มนวลแบบภาพยนตร์",
+      "ใบหน้าและดวงตารายละเอียดสูง",
+      "วัสดุสมจริง",
+      "สมจริงเหมือนภาพถ่าย",
+      "โฟกัสคมชัด",
+      "8k",
+      "3:4"
+    ]
+  }
+}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890712914_k5bpoq_G_Eft4VXUAADwdX.jpg" width="600" alt="การตลาดผลิตภัณฑ์ - พรอมต์: ไอดอลเสมือนจริงในชุดว่ายน้ำสีกรมท่า - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [BeautyVerse](https://x.com/BeautyVerse_Lab)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/BeautyVerse_Lab/status/2013425391806095403)
+- **เผยแพร่เมื่อ:** 20 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6809)**
+
+---
+
+### No. 86: การตลาดผลิตภัณฑ์ - พรอมต์การสร้างวัตถุจากเส้นด้ายถัก
+
+![Language-KO](https://img.shields.io/badge/Language-KO-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+ข้อความแจ้งการสร้างภาพโดยละเอียดที่ออกแบบมาเพื่อแสดงวัตถุใดๆ ให้ดูเหมือนถูกถักด้วยมือทั้งหมดจากเส้นไหมพรมหนา ข้อความแจ้งนี้เน้นที่พื้นผิว, ตะเข็บที่มองเห็นได้, ลวดลายถักแบบสายเคเบิล และความสวยงามที่อบอุ่นและใช้งานได้จริง เหมาะสำหรับการสร้างภาพงานศิลปะสิ่งทอที่แปลกใหม่แต่สมจริง ผู้ใช้ต้องป้อนวัตถุที่ต้องการในวงเล็บ
+
+#### 📝 คำสั่ง
+
+```
+ดูราวกับว่าถักด้วยมือทั้งหมดจากเส้นไหมพรมหนา [{argument name="object" default="ไมโครเวฟ"}] นี้ดูใช้งานได้จริงอย่างไม่น่าเชื่อ แม้จะเป็นงานฝีมือที่นุ่มนวลก็ตาม มองเห็นรอยเย็บ, ลวดลายถักนิตติ้งแบบเคเบิลในบริเวณที่จับ, ลายถักแบบซี่โครงในส่วนที่ต้องการความยืดหยุ่น และปลายไหมพรมที่เก็บไว้อย่างเรียบร้อย
+
+ถ่ายภาพโดยมีฉากหลังเป็นไลฟ์สไตล์ที่อบอุ่นสบาย หรือในสตูดิโอที่มีพื้นผิวเป็นขนสัตว์ที่สะอาด แสงที่อบอุ่นและนุ่มนวลเน้นย้ำถึงพื้นผิวของไหมพรม คุณภาพงานฝีมือ และความอบอุ่นสบายที่น่าเหลือเชื่อของเครื่องจักร โฟกัสที่คมชัดบนรายละเอียดของรอยเย็บ สีเส้นใยที่อิ่มตัวและอบอุ่น สุนทรียภาพของผลิตภัณฑ์ไลฟ์สไตล์ ความละเอียดสูงพิเศษ และความนุ่มนวลที่สร้างขึ้นอย่างประณีต
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890733416_f2tclp_G_DlR6gWYAE3UZP.jpg" width="600" alt="การตลาดผลิตภัณฑ์ - พรอมต์การสร้างวัตถุจากเส้นด้ายถัก - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890733497_p4jibb_G_Dlh19WcAAqKYa.jpg" width="600" alt="การตลาดผลิตภัณฑ์ - พรอมต์การสร้างวัตถุจากเส้นด้ายถัก - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890733583_mp5qhy_G_DlR6NWUAACcU8.jpg" width="600" alt="การตลาดผลิตภัณฑ์ - พรอมต์การสร้างวัตถุจากเส้นด้ายถัก - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890734669_j9rf60_G_DlR6NWYAAFnge.jpg" width="600" alt="การตลาดผลิตภัณฑ์ - พรอมต์การสร้างวัตถุจากเส้นด้ายถัก - Image 4">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [TheAIHeadquarters](https://x.com/DavisonDabiri)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/DavisonDabiri/status/2013361411083079850)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** ko
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6835)**
+
+---
+
+### No. 87: การตลาดผลิตภัณฑ์ - ภาพจูบในร้านหนังสือที่สมจริงราวกับภาพยนตร์ พร้อม Motion Blur
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+ข้อความแจ้งที่มีโครงสร้างสูงซึ่งออกแบบมาเพื่อสร้างภาพยนตร์นิ่งที่สมจริงเป็นพิเศษและดูเป็นธรรมชาติของคู่รักที่กำลังจูบกันอย่างใกล้ชิดในทางเดินร้านหนังสือที่อบอุ่น โดยเน้นย้ำถึงความไม่สมบูรณ์ตามธรรมชาติ แสงน้อยสีเหลืองอำพันที่อบอุ่น ระยะชัดตื้น และการเบลอจากการเคลื่อนไหวเล็กน้อยเพื่อจับภาพความฉับพลันของช่วงเวลา พร้อมทั้งบังคับใช้ข้อจำกัด PG-13 อย่างเคร่งครัด
+
+#### 📝 คำสั่ง
+
+```
+{
+  "generation_request": {
+    "meta_data": {
+      "tool": "NanoBanana Pro",
+      "task_type": "photoreal_intimate_romance",
+      "version": "v1.0_COZY_BOOKSTORE_AISLE_KISS_MOTIONBLUR_EN",
+      "priority": "highest",
+      "language": "en"
+    },
+    "references": {
+      "reference_image_couple": {
+        "source": "UPLOAD_REFERENCE_IMAGE (OPTIONAL)",
+        "purpose": "POSE_MOOD_STYLE_ANCHOR",
+        "strict_lock": false,
+        "preserve_mood": true
+      }
+    },
+    "global_constraints": {
+      "rating": "PG-13",
+      "no_explicit_sexual_content": true,
+      "no_text": true,
+      "no_logos": true,
+      "no_watermark": true
+    },
+    "output_settings": {
+      "aspect_ratio": "3:4",
+      "orientation": "portrait",
+      "resolution_target": "ultra_high_res",
+      "render_style": "ultra_photoreal_cinematic_film_still",
+      "sharpness": "soft_focus_cinematic",
+      "film_grain": "subtle_35mm",
+      "color_grade": "warm_amber_lowlight",
+      "dynamic_range": "natural_not_hdr",
+      "skin_rendering": "real_texture_no_retouch"
+    },
+    "global_rules": {
+      "camera_language": "50mm, close mid-shot, handheld feel, shallow depth of field, foreground books blurred, slight motion blur like a candid moment",
+      "lighting_language": "warm tungsten practicals + soft bounce, cozy bookstore ambience, gentle falloff, no harsh flash",
+      "authenticity_markers": "natural imperfection, slight grain, realistic bokeh, no AI glow, no HDR"
+    },
+    "creative_prompt": {
+      "scene_summary": "ช่วงเวลาที่ดูเป็นธรรมชาติ ถ่ายแบบภาพยนตร์ที่สมจริงเป็นพิเศษ ของคู่รักที่กำลังจูบกันในทางเดินแคบๆ ของร้านหนังสือ/ห้องสมุด ชั้นหนังสือเรียงรายอยู่ด้านหลัง กองหนังสือที่อยู่ด้านหน้าสร้างมิติให้กับภาพ บรรยากาศดูเป็นส่วนตัว เป็นธรรมชาติ และอบอุ่น ด้วยสไตล์ภาพที่ดูนุ่มนวลเหมือนถ่ายด้วยมือและมี motion blur เล็กน้อย",
+      "subjects": {
+        "count": 2,
+        "description": "คู่รักจริง สัดส่วนธรรมชาติ ผิวสัมผัสสมจริง",
+        "expression": "ใกล้ชิดและเปี่ยมสุข ดื่มด่ำกับช่วงเวลา",
+        "skin_and_face": "ผิวสัมผัสจริง แต่งหน้าน้อยที่สุด ไม่มีการรีทัช"
+      },
+      "pose_and_micro_action": "ผู้ชายดึงผู้หญิงเข้ามาใกล้ด้วยการโอบเอว ผู้หญิงโอบแขนรอบคอของเขา ใบหน้าของพวกเขาถูกบดบังบางส่วนจากการจูบ ถูกจับภาพกลางการเคลื่อนไหวเพื่อสร้างความเบลอที่เป็นธรรมชาติ",
+      "wardrobe_and_style": {
+        "female": "ชุดเดรสเข้ารูปเรียบง่าย หรือเสื้อท่อนบนในโทนสี {argument name=\"female wardrobe color\" default=\"neutral tones\"} ผมนุ่มสลวยเป็นธรรมชาติ",
+        "male": "เสื้อเชิ้ตแขนยาวลำลอง หรือเสื้อถักไหมพรม โทนสีกลาง",
+        "no_logos": "ไม่มีโลโก้ที่มองเห็นได้"
+      },
+      "environment_details": {
+        "location": "ทางเดินร้านหนังสือเก่า/ห้องสมุดที่อบอุ่น",
+        "background": "ชั้นหนังสือสูงเต็มไปด้วยหนังสือ โทนสีไม้อบอุ่น",
+        "foreground": "หนังสือและสันหนังสือที่อยู่นอกโฟกัสใกล้เลนส์เพื่อสร้างมิติ",
+        "props": "หนังสือวางซ้อนกันบนรถเข็นเล็กๆ หรือขอบชั้นวาง"
+      },
+      "lighting": "แสงไฟสีเหลืองอำพันที่อบอุ่น เงาอ่อนๆ ไฮไลท์เบาๆ บนเส้นผมและโหนกแก้ม",
+      "composition": ""
+    }
+  }
+}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890673086_xe89r2_G_DTY-kW0AAX35W.jpg" width="600" alt="การตลาดผลิตภัณฑ์ - ภาพจูบในร้านหนังสือที่สมจริงราวกับภาพยนตร์ พร้อม Motion Blur - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Özge Döner](https://x.com/astronomerozge1)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/astronomerozge1/status/2013341511480496169)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6748)**
+
+---
+
+### No. 88: การตลาดผลิตภัณฑ์ - พรอมต์บทความแฟชั่นพรมวิเศษสุดหรู
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+JSON prompt สำหรับสร้างภาพบรรณาธิการแฟชั่นชั้นสูง โดยมีผู้หญิงกำลังทะยานขึ้นบนพรมวิเศษที่ประดับประดาอย่างหรูหราเหนือน้ำทะเล เน้นแสงสีทองยามพระอาทิตย์ตกดินแบบภาพยนตร์ที่ส่องผ่านหมอกจาง ๆ, เสื้อผ้าหลายชั้นที่ซับซ้อนพร้อมผ้าที่พลิ้วไหว และมุมมองแบบโลว์แองเกิลเพื่อสร้างความลึกแบบภาพยนตร์ที่ชวนฝัน
+
+#### 📝 คำสั่ง
+
+```
+{
+  "options": {
+    "gender": [
+      "woman"
+    ]
+  },
+  "prompt_structure": {
+    "style": "ภาพแฟชั่นชั้นสูงแบบบรรณาธิการ",
+    "subject": {
+      "model": "ผู้หญิง",
+      "pose": "นั่งหรือยืน",
+      "action": "กำลังทะยานขึ้นบนพรมวิเศษที่บินได้"
+    },
+    "apparel": {
+      "description": "ชุดที่ซับซ้อน มีเลเยอร์ และมีโครงสร้างที่ชัดเจน",
+      "details": "พื้นผิวระดับพรีเมียมที่ได้รับแรงบันดาลใจจากแฟชั่นเฮาส์หรูหราสมัยใหม่",
+      "physics": "ผ้าพลิ้วไหวอย่างสง่างามในอากาศทะเลที่ชื้น"
+    },
+    "props": {
+      "item": "พรมวิเศษ",
+      "attributes": "{argument name=\"carpet details\" default=\"ประณีต วิจิตรบรรจง\"}"
+    },
+    "environment": {
+      "location": "เหนือทะเลเปิด",
+      "weather": "หมอกจางๆ ที่เคลื่อนตัวอย่างนุ่มนวล, หมอกควันหมุนวน, ละอองน้ำทะเล",
+      "background": "น้ำทะเลสีน้ำเงินเข้ม, หมอกหนาทึบบดบังขอบฟ้า",
+      "mood": "ชวนฝัน, ความลึกแบบภาพยนตร์"
+    },
+    "lighting": {
+      "type": "แสงสีทองยามเย็นที่อบอุ่นแบบภาพยนตร์",
+      "interaction": "ส่องทะลุหมอก, ส่องสว่างนางแบบอย่างนุ่มนวล, เน้นพื้นผิวผ้า"
+    },
+    "camera_settings": {
+      "angle": "มุมต่ำ",
+      "focus": "โฟกัสเต็มที่ที่ตัวแบบและฉาก"
+    }
+  }
+}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890691170_lhqun5_G_DPOw_XAAADSDC.jpg" width="600" alt="การตลาดผลิตภัณฑ์ - พรอมต์บทความแฟชั่นพรมวิเศษสุดหรู - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890691210_ix0xqb_G_DPOw-WAAAbC-p.jpg" width="600" alt="การตลาดผลิตภัณฑ์ - พรอมต์บทความแฟชั่นพรมวิเศษสุดหรู - Image 2">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Lex](https://x.com/lexx_aura)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/lexx_aura/status/2013336900946350096)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6776)**
+
+---
+
+### No. 89: การตลาดผลิตภัณฑ์ - แฟชั่นสตรีทสไตล์หรูในเมืองยุโรป
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+นี่คือ JSON prompt ที่มีความซับซ้อนทางเทคนิค ซึ่งออกแบบมาเพื่อสร้างภาพบรรณาธิการแฟชั่นแนวสตรีทระดับไฮเอนด์ในเมืองแถบยุโรป โดยจำเป็นต้องรักษาเอกลักษณ์ของบุคคลอย่างเคร่งครัดตามภาพอ้างอิงใบหน้า และสร้างฉากขึ้นใหม่ตามภาพอ้างอิงฉาก พร้อมระบุรายละเอียดเครื่องแต่งกายที่ชัดเจน (เสื้อเบลเซอร์ลายทางสีแดงเบอร์กันดี, บราลูกไม้, ถุงมือสีดำ) และการตั้งค่ากล้องทางเทคนิค (เลนส์ 85 มม., แสงธรรมชาติที่สะอาดตา)
+
+#### 📝 คำสั่ง
+
+```
+{
+  "job_id": "photo_03_city_car",
+  "model": "nano-banana-pro",
+  "task": "image_generation",
+  "inputs": {
+    "face_reference_image": "<YOUR_FACE_IMAGE>",
+    "scene_reference_image": "<SCENE_IMAGE_3>"
+  },
+  "prompt": "ภาพแฟชั่นสตรีทสไตล์บรรณาธิการในเมืองยุโรป โดยใช้ใบหน้า EXACT SAME FACE จาก face_reference_image, อัตลักษณ์ต้องเหมือนกันทุกประการ สร้างฉากขึ้นมาใหม่ให้เหมือนกับ scene_reference_image ทุกอย่าง: ผู้หญิงพิงรถวินเทจ, ฉากหลังเป็นสถาปัตยกรรมยุโรปคลาสสิก ชุดต้องเหมือนเป๊ะ: {argument name=\"outfit color\" default=\"เสื้อเบลเซอร์ลายทางสีแดงเข้ม\"} และกระโปรงเข้าชุดพร้อมเข็มขัด, เห็นบราลูกไม้สีดำ, ถุงมือสีดำ, ถุงน่องสีดำโปร่งแสง, ต่างหูสีทอง ท่าโพสเหมือนเดิม, มุมตัวเหมือนเดิม, องค์ประกอบภาพเหมือนเดิม ลุคเหมือนนิตยสารหรูหรา, แสงธรรมชาติยามกลางวัน, ให้ความรู้สึกเหมือนถ่ายด้วยเลนส์แฟชั่น 85 มม., ผิวดูเป็นธรรมชาติ",
+  "negative_prompt": "สีชุดต่างกัน, ไม่มีบราลูกไม้, ใบหน้าเปลี่ยนไป, อัตลักษณ์ผิดเพี้ยน, สไตล์การ์ตูน, CGI, รีทัชมากเกินไป, รถผิดคัน, เมืองผิด, มีข้อความ, มีลายน้ำ, ภาพเบลอ",
+  "settings": {
+    "stylization": 0,
+    "quality": "max",
+    "detail_boost": 0.8,
+    "lighting_match": "high",
+    "composition_match": "max",
+    "color_match": "max",
+    "identity_preservation": "max",
+    "face_consistency": "max",
+    "reference_strength": { "face": 1.0, "scene": 0.96 }
+  }
+}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890681278_fnedva_G_DHTODXoAI5Hzv.jpg" width="600" alt="การตลาดผลิตภัณฑ์ - แฟชั่นสตรีทสไตล์หรูในเมืองยุโรป - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890681328_xcgp6j_G_DHTpAWoAEViX-.jpg" width="600" alt="การตลาดผลิตภัณฑ์ - แฟชั่นสตรีทสไตล์หรูในเมืองยุโรป - Image 2">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Melis✨](https://x.com/miilesus)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/miilesus/status/2013328546039538111)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6760)**
+
+---
+
+### No. 90: การตลาดผลิตภัณฑ์ - ฉากไลฟ์สไตล์คู่รักกับมาสก์หน้า Candid
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+JSON prompt ที่มีรายละเอียดสูงสำหรับการสร้างฉากไลฟ์สไตล์ที่สมจริงเป็นพิเศษและเป็นธรรมชาติของคู่รักวัยหนุ่มสาวที่กำลังเล่นสนุกกับการมาสก์หน้าด้วยมาสก์สีฟ้าให้กันและกันในห้องน้ำที่ทันสมัยและอบอุ่น โดยระบุท่าทางของตัวแบบ, เครื่องแต่งกาย (เสื้อครอปสีแดง, เสื้อยืดสีดำ) และเน้นย้ำถึงพื้นผิวผิวที่สมจริง, เงาที่เป็นธรรมชาติ และข้อจำกัดทางกายวิภาคที่แม่นยำ
+
+#### 📝 คำสั่ง
+
+```
+{
+  "generation_request": {
+    "meta_data": {
+      "task_type": "photoreal_intimate_home_couple_playful_face_mask",
+      "version": "v1.0_BATHROOM_COUPLE_RED_CROP_PAJAMA_NO_TEXT_EN",
+      "priority": "highest",
+      "language": "en"
+    },
+    "output_settings": {
+      "aspect_ratio": "4:5",
+      "orientation": "portrait",
+      "resolution_target": "ultra_high_res",
+      "render_style": "ultra_photoreal_candid_lifestyle",
+      "sharpness": "crisp_but_natural",
+      "film_grain": "subtle",
+      "color_grade": "warm_cozy_indoor_tones",
+      "dynamic_range": "natural_not_hdr",
+      "skin_rendering": "real_texture_no_retouch",
+      "no_text": true,
+      "no_logos": true,
+      "no_watermarks": true,
+      "no_ui": true
+    },
+    "creative_prompt": {
+      "scene_summary": "ฉากไลฟ์สไตล์แบบแคนดิดที่สมจริงเป็นพิเศษในห้องน้ำแสนสบายที่บ้าน คู่รักหนุ่มสาวกำลังช่วยกันมาสก์หน้าสีฟ้าอย่างสนุกสนาน ยิ้มและหัวเราะ ผู้หญิงนั่งสบายๆ บนอ่างล้างหน้า ในขณะที่ผู้ชายยืนอยู่ใกล้ๆ ตรงหน้าเธอ เป็นช่วงเวลาในบ้านที่ใกล้ชิด สนุกสนาน ไม่ใช่เรื่องเพศ ไม่มีข้อความ",
+      "environment": {
+        "location": "ห้องน้ำขนาดเล็กที่ทันสมัย",
+        "details": "อ่างล้างหน้า, เคาน์เตอร์, ขอบกระจก, แสงไฟในร่มที่อบอุ่น",
+        "lighting": "แสงไฟในบ้านที่นุ่มนวลและอบอุ่น, เงาธรรมชาติ"
+      },
+      "subjects": {
+        "female_adult": {
+          "wardrobe": {
+            "top": "เสื้อครอปสายเดี่ยวสีแดง",
+            "bottom": "กางเกงนอนสีแดงเข้าชุด"
+          },
+          "pose": "นั่งบนเคาน์เตอร์อ่างล้างหน้า, งอขาเล็กน้อย, ท่าทางผ่อนคลาย",
+          "expression": "ยิ้ม, ขี้เล่น",
+          "action": "สัมผัสใบหน้าของผู้ชายเบาๆ ขณะมาสก์หน้า"
+        },
+        "male_adult": {
+          "wardrobe": {
+            "top": "เสื้อยืดสีดำ",
+            "bottom": "กางเกงนอนสีดำ"
+          },
+          "pose": "ยืนใกล้กับอ่างล้างหน้า, เอนตัวไปข้างหน้าเล็กน้อย",
+          "expression": "ยิ้ม, ขบขัน",
+          "action": "ปล่อยให้มาสก์หน้า, ภาษากายผ่อนคลาย"
+        }
+      },
+      "details_and_props": {
+        "face_mask": "มาสก์หน้าดินเหนียวหรือเจลสีฟ้าที่ทาบางส่วนบนใบหน้าทั้งสอง",
+        "interaction": "การวางมือที่เป็นธรรมชาติ, การสัมผัสที่อ่อนโยน, จุดสัมผัสที่สมจริง"
+      },
+      "anatomy_constraints": {
+        "priority": "maximum",
+        "requirements": [
+          "สัดส่วนใบหน้าและความสมมาตรที่เป็นธรรมชาติ",
+          "มือที่ถูกต้องมีห้านิ้ว, ข้อต่อที่แม่นยำ",
+          "ไม่มีแขนขาบิดเบี้ยวหรือข้อมือบิด",
+          "ท่าทางการนั่งและยืนที่สมจริง",
+          "ไม่มีส่วนของร่างกายลอยอยู่"
+        ]
+      },
+      "camera_and_style_notes": {
+        "shot_type": "ภาพแคนดิดระยะใกล้ถึงปานกลาง",
+        "camera_angle": "ระดับสายตาถึงมุมเล็กน้อย",
+        "lens_look": "มุมมองไลฟ์สไตล์ 35 มม. - 50 มม.",
+        "mood": "ช่วงเวลาในบ้านที่ใกล้ชิด, อบอุ่น, ขี้เล่น"
+      }
+    },
+    "negative_prompt": [
+      "text",
+      "letters",
+      "w"
+    ]
+  }
+}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890668009_r7ibtg_G_DAN3pWUAEn6zr.jpg" width="600" alt="การตลาดผลิตภัณฑ์ - ฉากไลฟ์สไตล์คู่รักกับมาสก์หน้า Candid - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Özge Döner](https://x.com/astronomerozge1)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/astronomerozge1/status/2013320441406935172)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6740)**
+
+---
+
+### No. 91: การตลาดผลิตภัณฑ์ - พรอมต์ถ่ายภาพบุคคลแบบแฟลชในรถยนต์หรู
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+พรอมต์ JSON สำหรับสร้างภาพเหมือนจริงสไตล์อินฟลูเอนเซอร์ของผู้หญิง (Josephine Langford) ที่นั่งอยู่บนเบาะผู้โดยสารของรถยนต์หรู (Mercedes-Benz) โดยมีรายละเอียดเกี่ยวกับรูปลักษณ์ของแบบ (ผมบลอนด์แพลตตินัม, ชุดเดรสรัดรูปสีดำ), สภาพแวดล้อมระดับไฮเอนด์ (เบาะหนังสีขาวลายเพชร), และสไตล์ทางเทคนิค (การถ่ายภาพด้วยแฟลชตรงแบบนุ่มนวล, คอนทราสต์สูง, ความละเอียด 8K) รวมถึงรายการพรอมต์เชิงลบแบบเต็ม
+
+#### 📝 คำสั่ง
+
+```
+{
+  "prompt_data": {
+    "subject": {
+      "appearance": "หญิงสาวสวยสะดุดตา ผมบลอนด์แพลตตินัมยาวตรง ผิวขาวซีดราวกับเครื่องเคลือบดินเผา แต่งหน้าสวยงามด้วยลิปสติกสีชมพู",
+      "apparel": "ชุดเดรสสั้นรัดรูปแขนยาวสีดำ คอวีลึก",
+      "pose": "นั่งอยู่บนเบาะผู้โดยสารด้านหน้าของรถ ไขว่ห้าง มือข้างหนึ่งวางบนหน้าอก อีกข้างยกขึ้นจับที่จับเพดานรถ มองตรงมาที่กล้องด้วยสายตาอ่อนโยน",
+      "details": "เล็บมือทำอย่างดี ลายขาวดำ"
+    },
+    "environment": {
+      "location": "ภายในรถยนต์หรูระดับไฮเอนด์ ({argument name=\"car brand\" default=\"Mercedes-Benz\"})",
+      "elements": "เบาะหนังทรงบัคเก็ตสีขาวลายข้าวหลามตัด แผงหน้าปัดสีดำ โลโก้พวงมาลัย Mercedes มองเห็นได้ทางซ้าย รายละเอียดภายในประตูรถ"
+    },
+    "technical_specs": {
+      "style": "ภาพถ่ายสมจริง, การถ่ายภาพไลฟ์สไตล์แบบอินฟลูเอนเซอร์, สไตล์ Instagram",
+      "lighting": "การถ่ายภาพด้วยแฟลชโดยตรงแบบนุ่มนวล, แสงภายในสว่างสดใส, คอนทราสต์สูง",
+      "quality": "ความละเอียด 8k, รายละเอียดสูง, โฟกัสคมชัด, ผิวสัมผัสสมจริง"
+    },
+    "full_prompt_string": "ภาพถ่ายแนวตั้งที่สมจริงของหญิงสาวผมบลอนด์แพลตตินัมสวยงาม นั่งอยู่ในรถ Mercedes สุดหรู เธอสวมชุดเดรสสั้นรัดรูปแขนยาวสีดำคอวีลึก เธอโพสท่าบนเบาะหนังสีขาวลายข้าวหลามตัด มือข้างหนึ่งยกขึ้นจับที่จับ สไตล์การถ่ายภาพแบบแฟลช, แสงแบบกลามัวร์, รายละเอียดสูง, 8k, พื้นผิวสมจริง, สไตล์อินฟลูเอนเซอร์",
+    "negative_prompt": "การ์ตูน, ภาพวาด, ภาพประกอบ, งานเรนเดอร์ 3 มิติ, อะนิเมะ, คุณภาพต่ำ, สิ่งแปลกปลอมจาก jpeg, เบลอ, สรีระผิดเพี้ยน, มือบิดเบี้ยว, นิ้วเกิน, แขนขาขาดหาย, ตาผิดปกติ, ลายน้ำ, ข้อความ, ลายเซ็น, น่าเกลียด, ผิดรูป"
+  }
+}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890693168_rqes5o_G_C0ldgWMAAMNXa.jpg" width="600" alt="การตลาดผลิตภัณฑ์ - พรอมต์ถ่ายภาพบุคคลแบบแฟลชในรถยนต์หรู - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Artificial intelligence (Ai),Open Ai](https://x.com/Vishnudxe)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Vishnudxe/status/2013307593452835105)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6779)**
+
+---
+
+### No. 92: การตลาดผลิตภัณฑ์ - ข้อความพร้อมท์สำหรับภาพบุคคลขณะเล่นโรลเลอร์สเกตพร้อมพื้นหลังเขตร้อน
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+JSON prompt ที่มีรายละเอียดสูงสำหรับการสร้างภาพบุคคลเต็มตัวของผู้หญิงนักกีฬาที่สวมบอดี้สูทสีเทาเฮเทอร์และถุงเท้าลายทางยาวถึงเข่า นั่งพร้อมกับรองเท้าโรลเลอร์สเก็ตแบบสี่ล้อ โดยระบุรายละเอียดใบหน้าที่ซับซ้อน สีผม (บาลายาจ) ท่าทาง (เอนตัวไปข้างหน้า ปรับถุงเท้า) และสภาพแวดล้อม (สวนสาธารณะ/ทางเดินริมทะเลกลางแจ้งที่มีพืชเขตร้อนเบลอ และแสงธรรมชาติที่นุ่มนวล)
+
+#### 📝 คำสั่ง
+
+```
+{
+  "prompt_type": "detailed_image_generation",
+  "subject": {
+    "demographics": {
+      "gender": "หญิง",
+      "age_range": "ช่วงอายุ 20 ปี",
+      "ethnicity": "คอเคเซียน"
+    },
+    "physique": {
+      "body_type": "รูปร่างนักกีฬา, กระชับ, ผอมแต่มีส่วนโค้งเว้า",
+      "pose": "นั่งอยู่บนขอบของขอบปูนสีขาว เอนตัวไปข้างหน้าเล็กน้อยจากช่วงเอว วางมือบนหน้าแข้งขวาใต้เข่าเล็กน้อย เหมือนกำลังจัดถุงเท้า หลังโค้งเล็กน้อย เน้นท่าทาง"
+    },
+    "face_details": {
+      "shape": "ใบหน้ารูปไข่ มีกรามที่ชัดเจน",
+      "skin_tone": "ผิวสีแทนอ่อน/ผิวบ่มแดด, ผิวเรียบเนียน, สีผิวสม่ำเสมอ",
+      "eyes": {
+        "color": "สีฟ้าอ่อนหรือเขียว (สีอ่อน)",
+        "shape": "รูปอัลมอนด์ขนาดใหญ่",
+        "gaze": "สบตากับกล้องโดยตรง, ดูเข้มข้นและเย้ายวน",
+        "makeup": "ขนตาบนคมชัด, อายไลเนอร์บางเบา, อายแชโดว์สีธรรมชาติ"
+      },
+      "brows": "โค้ง, จัดทรงอย่างดี, หนาปานกลาง, สีน้ำตาลอ่อน",
+      "nose": "สันจมูกตรง, ปลายจมูกเรียวเล็ก",
+      "lips": {
+        "shape": "อวบอิ่ม โดยเฉพาะริมฝีปากล่าง",
+        "color": "สีชมพูอมม่วงนู้ดอ่อนๆ",
+        "expression": "เผยอเล็กน้อย, ผ่อนคลาย, เย้ายวน",
+        "finish": "เนื้อแมตต์"
+      },
+      "cheeks": "โหนกแก้มสูง, บรอนเซอร์/คอนทัวร์บางเบาเพื่อเพิ่มมิติ"
+    },
+    "hair": {
+      "color": "โคนผมสีน้ำตาลอ่อนไล่ระดับเป็นสีบลอนด์น้ำผึ้งและไฮไลท์แพลตตินัม (บาลายาจ)",
+      "length": "ยาวถึงกลางหลัง",
+      "texture": "ตรงมีวอลลุ่มเล็กน้อย",
+      "style": "ปล่อยยาว, สยายลงมาด้านหลังและพาดไหล่ซ้าย"
+    }
+  },
+  "wardrobe": {
+    "bodysuit": {
+      "color": "{argument name=\"bodysuit color\" default=\"Heather gray\"}",
+      "fabric": "ผ้าคอตตอนเจอร์ซีย์หรือผ้าผสมสแปนเด็กซ์",
+      "style": "คอเสื้อเว้าลึก, สายเสื้อกล้ามหนา, ขอบขาเว้าสูงเผยสะโพก, เข้ารูป"
+    },
+    "socks": {
+      "color": "สีขาว",
+      "style": "ถุงเท้าหลอดสูงถึงเข่า",
+      "details": "แถบสีชมพูสดใสแนวนอนสองแถบที่ขอบด้านบน"
+    },
+    "footwear": {
+      "item": "รองเท้าโรลเลอร์สเก็ตแบบ Quad",
+      "color": "รองเท้าบูทหนังสีขาวคลาสสิก",
+      "details": "ฐานส้นไม้สีน้ำตาล, ทรัคสีเงิน",
+      "wheels": "ล้อโพลียูรีเทนสีชมพูร้อนโปร่งแสง",
+      "toe_stop": "ยางสีชมพูร้อน"
+    }
+  },
+  "environment": {
+    "setting": "สวนสาธารณะกลางแจ้งหรือทางเดินริมทะเล",
+    "background_objects": {
+      "immediate": "ม้านั่งหรือกำแพงคอนกรีตสีขาวโค้ง (พื้นผิวเรียบ)",
+      "mid_ground": "พื้นปูด้วยหินสีเทาอ่อน/คอนกรีต",
+      "background": "พืชพรรณเขตร้อนเบลอ, ลำต้นต้นปาล์ม, มีโครงสร้างสถาปัตยกรรมสีขาวเล็กน้อย"
+    },
+    "lighting": {
+      "type": "แสงธรรมชาติอ่อนๆ ในเวลากลางวัน",
+      "direction": "แสงส่องจากด้านหน้า",
+      "quality": "แสงกระจาย (ไม่มีเงาคมชัดบนใบหน้า), น่าจะเป็นวันที่มีเมฆมากหรืออยู่ในที่ร่มเปิด"
+    }
+  },
+  "technical_specs": {
+    "aspect_ratio": "4:5 (ภาพบุคคลแนวตั้ง)",
+    "camera_shot": "เต็มตัว / ระยะกลาง-ไกล",
+    "depth_of_field": "ชัดตื้น (ตัวแบบคมชัด"
+  }
+}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890698052_re46fl_G_CxJ45W0AIPdj6.jpg" width="600" alt="การตลาดผลิตภัณฑ์ - ข้อความพร้อมท์สำหรับภาพบุคคลขณะเล่นโรลเลอร์สเกตพร้อมพื้นหลังเขตร้อน - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Artificial intelligence (Ai),Open Ai](https://x.com/Vishnudxe)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Vishnudxe/status/2013303820986785863)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6786)**
+
+---
+
+### No. 93: การตลาดผลิตภัณฑ์ - ภาพกลุ่มนักยิมนาสติกที่สมจริงเป็นพิเศษ
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+JSON prompt แบบละเอียดสำหรับสร้างภาพเหมือนกลุ่มนักกีฬาหญิงสาวสามคนในชุดยิมนาสติกที่สมจริงเป็นพิเศษในโรงฝึกกีฬาในร่ม โดยระบุประเภทรูปร่าง ท่าทาง (หันหลังให้กล้อง กอดอก) สีผม และรายละเอียดเครื่องแต่งกาย (แขนเสื้อตาข่าย พลอยเทียม) สำหรับแต่ละบุคคล โดยเน้นที่รูปลักษณ์นักกีฬามืออาชีพพร้อมแสงไฟในยิมที่นุ่มนวล
+
+#### 📝 คำสั่ง
+
+```
+{
+  "prompt_type": "ภาพกลุ่มนักกีฬาที่สมจริงเป็นพิเศษ",
+  "subjects": [
+    {
+      "gender": "หญิง",
+      "age_range": "18-20",
+      "position": "ซ้าย",
+      "body_type": "นักกีฬา, ช่วงล่างมีกล้ามเนื้อ, ขาแข็งแรง",
+      "stance": "ยืนหันหลังให้กล้องเป็นส่วนใหญ่, ลำตัวบิดไปทางซ้ายเล็กน้อย, กอดอก",
+      "face": {
+        "expression": "รอยยิ้มมั่นใจเล็กน้อย",
+        "face_shape": "วงรีกลม",
+        "skin_tone": "ผิวขาวอมชมพูโทนอุ่น",
+        "eyes": "สีอ่อน, มองเห็นบางส่วนเนื่องจากมุม",
+        "nose": "เล็กถึงปานกลาง, ตรง",
+        "lips": "อวบอิ่มปานกลาง, สีชมพูธรรมชาติ"
+      },
+      "hair": {
+        "color": "บลอนด์อ่อน",
+        "style": "ผมยาวประบ่าดัดลอนหลวมๆ",
+        "part": "แสกข้างเล็กน้อย"
+      },
+      "outfit": {
+        "type": "ชุดยิมนาสติก",
+        "color": "สีกรมท่าเข้ม",
+        "sleeves": "แขนยาวผ้าตาข่าย",
+        "details": "ประดับเพชรเทียมเม็ดเล็กๆ ตามแขนเสื้อ",
+        "fit": "เข้ารูปพอดีตัวแบบนักกีฬามืออาชีพ"
+      }
+    },
+    {
+      "gender": "หญิง",
+      "age_range": "18-20",
+      "position": "กลาง",
+      "body_type": "นักกีฬา, กระชับ, ขาและสะโพกมีกล้ามเนื้อ",
+      "stance": "หันหลังให้กล้อง, ลำตัวบิดไปทางขวาเล็กน้อย, กอดอก",
+      "face": {
+        "expression": "รอยยิ้มสดใสเป็นมิตร",
+        "face_shape": "วงรี",
+        "skin_tone": "ผิวขาวอมชมพูโทนกลาง",
+        "eyes": "สีอ่อน, มองเห็นชัดเจน",
+        "nose": "สันจมูกตรง, ปลายจมูกมนเล็กน้อย",
+        "lips": "อวบอิ่มปานกลาง, สีชมพูธรรมชาติ"
+      },
+      "hair": {
+        "color": "บลอนด์ทอง",
+        "style": "ผมยาวดัดลอนหลวมๆ",
+        "part": "แสกกลาง"
+      },
+      "outfit": {
+        "type": "ชุดยิมนาสติก",
+        "color": "สีขาว",
+        "sleeves": "แขนยาวผ้าตาข่ายโปร่ง",
+        "back_design": "ด้านหลังเปิดพร้อมสายไขว้",
+        "fit": "เข้ารูปพอดีตัวแบบนักกีฬามืออาชีพ"
+      }
+    },
+    {
+      "gender": "หญิง",
+      "age_range": "18-20",
+      "position": "ขวา",
+      "body_type": "นักกีฬา, ขาแข็งแรง, รูปร่างกระชับ",
+      "stance": "หันหลังให้กล้อง, ลำตัวบิดไปทางซ้าย, กอดอก",
+      "face": {
+        "expression": "รอยยิ้มกว้างสดใส",
+        "face_shape": "วงรีพร้อมกรามที่นุ่มนวล",
+        "skin_tone": "ผิวขาวอมชมพูโทนเย็น-กลาง",
+        "eyes": "สีอ่อน",
+        "nose": "ปานกลาง, ตรง",
+        "lips": "อวบอิ่มปานกลาง, สีธรรมชาติ"
+      },
+      "hair": {
+        "color": "สีน้ำตาลอ่อน",
+        "style": "ผมยาวตรง",
+        "part": "แสกข้าง"
+      },
+      "outfit": {
+        "type": "ชุดยิมนาสติก",
+        "color": "สีกรมท่าเข้ม",
+        "sleeves": "แขนยาวผ้าตาข่าย",
+        "details": "ประดับเพชรเทียมเล็กน้อย",
+        "fit": "เข้ารูปพอดีตัวแบบนักกีฬามืออาชีพ"
+      }
+    }
+  ],
+  "environment": {
+    "location": "สถานที่ฝึกยิมนาสติกในร่ม",
+    "floor": "พื้น"
+  }
+}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890669194_y6ks87_G_CwsPoaoAMeCSP.jpg" width="600" alt="การตลาดผลิตภัณฑ์ - ภาพกลุ่มนักยิมนาสติกที่สมจริงเป็นพิเศษ - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Artificial intelligence (Ai),Open Ai](https://x.com/Vishnudxe)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Vishnudxe/status/2013303311441764803)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6741)**
+
+---
+
+### No. 94: การตลาดผลิตภัณฑ์ - ภาพบุคคลรัศมีผ้าแบบ Top-Down สไตล์ Avant-Garde
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+JSON พรอมต์ที่ซับซ้อนทางเทคนิคสูงสำหรับสร้างภาพบุคคลแนวบรรณาธิการล้ำยุคชื่อ 'Textural Rebellion' โดยกำหนดให้เป็นมุมมองจากด้านบนลงมา 90 องศาในแนวตั้งอย่างเคร่งครัด ของตัวแบบที่นอนอยู่บนหินชนวนสีเข้ม ล้อมรอบด้วย 'มงกุฎผ้า' (ผ้าไหมจีบและผ้าไหมยกดอกสีแดงเข้มที่หยุดนิ่งเป็นระลอกคลื่น) ระบุให้ใช้แสงไฟเพื่อความงามที่มีความเข้มสูง (ซอฟต์บ็อกซ์อยู่เหนือศีรษะโดยตรง) และสุนทรียภาพของฟิล์มอนาล็อกขนาดกลาง (Hasselblad 503CW, Kodak Ektar 100)
+
+#### 📝 คำสั่ง
+
+```
+{
+  "vibe_title_en": "การปฏิวัติแห่งพื้นผิว",
+  "master_prompt": "มุมมองภาพแบบ 90 องศาจากด้านบนลงมาในแนวตั้งอย่างเคร่งครัดของตัวละครหลัก (The Protagonist) ที่นอนราบอยู่บนพื้นผิวหินชนวนสีเข้มที่ผุกร่อน ตัวแบบถูกล้อมรอบด้วย 'มงกุฎผ้า' (Crown of Fabric) ซึ่งเป็นการจัดเรียงผ้าไหมดิบจีบและผ้าไหมยกดอกสีแดงเข้มที่ดูเหนือจริงและมีโครงสร้างราวกับสถาปัตยกรรม แผ่ออกมาจากศีรษะคล้ายรัศมี ผ้าเหล่านี้ดูเหมือนถูกแช่แข็งอยู่ในริ้วคลื่นที่ท้าทายแรงโน้มถ่วง ลอยอยู่ราวกับอยู่ใต้น้ำหรือถูกจับไว้ในอุโมงค์ลมความเร็วสูง ทำหน้าที่เป็นประติมากรรมที่สร้างสรรค์จากเทคนิคพิเศษ ตัวแบบยังคงรักษาพลังงานแบบ 'มินิมัลลิสต์ที่เจาะลึก' (The Piercing Minimalist) คือการแสดงออกที่สงบนิ่ง เป็นกลาง พร้อมกับการสบตาตรงไปยังเลนส์อย่างเต็มที่ แสงเป็นแบบ Beauty Lighting ความเข้มสูง: ซอฟต์บ็อกซ์ขนาดใหญ่ที่อยู่เหนือศีรษะโดยตรงสร้างแสงสว่างที่สม่ำเสมอบนใบหน้า ขจัดเงาที่รุนแรง ในขณะเดียวกันก็เน้นรูขุมขนและรายละเอียดที่คมชัดของม่านตา ถ่ายด้วยกล้อง Hasselblad 503CW พร้อมเลนส์ 80 มม. โดยใช้ฟิล์ม Kodak Ektar 100 เพื่อให้ได้สีที่อิ่มตัวและสัมผัสได้จริง พร้อมเกรนละเอียด พื้นผิวมีความสมจริงสูง ไม่มี CGI gloss",
+  "meta": {
+    "intent": "Avant-Garde Editorial",
+    "priorities": "พื้นผิว, ความสมมาตร, เหนือจริง",
+    "device_profile": "อนาล็อกขนาดกลาง"
+  },
+  "frame": {
+    "aspect": "4:5",
+    "composition": "สมมาตรตรงกลาง",
+    "layout": "ตัวแบบอยู่ตรงกลาง ล้อมรอบด้วยพื้นผิว",
+    "camera_angle": "90 องศาจากด้านบนลงมา (มุมมองนก)",
+    "tilt_roll_degrees": "0"
+  },
+  "subject": {
+    "gender": "หญิง",
+    "identity": "ตัวละครหลัก",
+    "demographics": "นางแบบแฟชั่นชั้นสูงระดับสากล",
+    "face": "สมมาตร โครงสร้างกระดูกชัดเจน พื้นผิวผิวสมจริงสูง",
+    "hair": "เสยไปด้านหลังหรือรวมเข้ากับประติมากรรมผ้า",
+    "body": "ตั้งแต่ไหล่ขึ้นไป นอนราบ",
+    "expression": "สงบนิ่ง เป็นกลาง จ้องมองอย่างเข้มข้น ริมฝีปากผ่อนคลายแต่ปิดสนิท",
+    "pose": "นอนหงาย จัดวางอย่างสมบูรณ์แบบตามแนวแกนตั้ง"
+  },
+  "wardrobe_accessories": {
+    "garments": [
+      {
+        "item": "เสื้อคลุมคอสูง",
+        "material": "ผ้าไหมดิบ",
+        "color": "ชาร์โคลเข้ม",
+        "fit": "มีโครงสร้าง/สถาปัตยกรรม"
+      }
+    ],
+    "accessories": [
+      {
+        "item": "รัศมีผ้า",
+        "color": "สีแดงเข้มและสีน้ำเงินเที่ยงคืน",
+        "material": "ผ้าไหมจีบและผ้าไหมยกดอก",
+        "brand_style": "Surreal Couture"
+      }
+    ]
+  },
+  "environment": {
+    "setting": "พื้นผิวที่มีลักษณะนามธรรม",
+    "surfaces": "หินชนวนผุกร่อน ผ้าทอหลายชั้น",
+    "depth": "ตื้น (ระนาบ)",
+    "atmosphere": "ความนิ่งเหมือนสุญญากาศ การเคลื่อนไหวที่ถูกระงับ",
+    "lens_interaction": "โฟกัสคมชัดจากขอบถึงขอบ"
+  },
+  "lighting": {
+    "key": "Beauty Dish เหนือศีรษะ (นุ่มนวล)",
+    "fill": "แผ่นสะท้อนแสงสีขาว (จากใต้กล้อง)",
+    "rim": "ไม่มี",
+    "shadows": "น้อยที่สุด เงาจางลงอย่างนุ่มนวลใต้คาง",
+    "color_temperature": "5600K (สมดุลแสงกลางวัน)",
+    "sensor_flare": "ไม่มี"
+  },
+  "camera": {
+    "lens_type": "Prime Macro-Capable",
+    "focal_length": "80 มม.",
+    "aperture": "f/8",
+    "focus": "ล็อคที่ E"
+  }
+}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890669025_vlz5ay_G_CwIS7XsAAYt4-.jpg" width="600" alt="การตลาดผลิตภัณฑ์ - ภาพบุคคลรัศมีผ้าแบบ Top-Down สไตล์ Avant-Garde - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890669374_nim0pj_G_CwIR0WYAAxYd6.jpg" width="600" alt="การตลาดผลิตภัณฑ์ - ภาพบุคคลรัศมีผ้าแบบ Top-Down สไตล์ Avant-Garde - Image 2">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [timedoctor.eth](https://x.com/timedoctor_nft)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/timedoctor_nft/status/2013302693515661588)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6742)**
+
+---
+
+### No. 95: การตลาดผลิตภัณฑ์ - พรอมต์ภาพถ่ายบุคคลโรงแรมหรูช่วง Golden Hour
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+JSON พรอมต์ที่มีรายละเอียดสูงสำหรับสร้างภาพบุคคล 8K ที่สมจริงเป็นพิเศษของผู้หญิงที่กำลังเอนกายในห้องพักโรงแรมหรูช่วงเวลา Golden Hour โดยเน้นแสงแดดธรรมชาติที่ส่องตรงและแรงจัด ทำให้เกิดเงาเรขาคณิตที่ชัดเจน, พื้นผิวที่มีรายละเอียด (ชุดเดรสลายร่อง, ผมเปียก) และมุมมองแบบ Low-angle ที่เน้นไปที่ขาและเท้าเปล่าของตัวแบบ เพื่อให้ได้สุนทรียภาพที่ดูหรูหราแบบสบายๆ และไม่ยี่หระ
+
+#### 📝 คำสั่ง
+
+```
+{
+  "meta": {
+    "aspect_ratio": "4:5",
+    "quality": "ultra_photorealistic, raw, influencer lifestyle, high-end editorial",
+    "resolution": "8k",
+    "camera": "Mirrorless camera (เช่น Sony A7R IV)",
+    "lens": "เลนส์ 35mm f/1.4 (เก็บภาพเต็มตัวและสภาพแวดล้อม)",
+    "style": "หรูหราแบบสบายๆ, แสงแดดส่องถึง, สุนทรียภาพยามพระอาทิตย์ตกดิน, ความมั่นใจที่ผ่อนคลาย",
+    "composition": "ภาพเต็มตัวของผู้หญิงกำลังเอนกายบนเก้าอี้, มุมต่ำเน้นช่วงขา, จัดองค์ประกอบภาพตรงกลาง"
+  },
+  "scene": {
+    "location": "ห้องพักโรงแรมหรือห้องนอนที่ทันสมัยและเรียบง่าย",
+    "environment": [
+      "เก้าอี้เลานจ์ผ้าสีเบจทันสมัยพร้อมที่วางเท้าเข้าชุดกัน",
+      "โต๊ะข้างเตียงไม้สีอ่อนแบบลอยตัวพร้อมหูฟังแบบครอบหูสีน้ำเงินวางอยู่",
+      "หม้อน้ำสีขาวมองเห็นได้ในพื้นหลัง",
+      "ผนังสีเบจ/ขาวนวลเรียบๆ",
+      "โคมไฟตั้งโต๊ะสีเบจที่มุมด้านบน"
+    ],
+    "time": "ช่วงบ่ายแก่ๆ, Golden Hour",
+    "atmosphere": "ขี้เกียจ, อบอุ่น, หรูหราอย่างเงียบๆ, ไม่สนใจสิ่งใด, เก๋ไก๋"
+  },
+  "lighting": {
+    "type": "แสงแดดธรรมชาติโดยตรงที่สว่างจ้า",
+    "source": "หน้าต่างอยู่นอกเฟรมทางด้านซ้าย",
+    "effect": "สร้างเงาเรขาคณิตที่คมชัดและโดดเด่น (น่าจะมาจากกรอบหน้าต่าง) บนผนังด้านหลัง, แสงสะท้อนที่ตัดกันสูงบนใบหน้าและขา, โทนสีทองอบอุ่น"
+  },
+  "subject": {
+    "identity": "หญิงสาวสวยผมบลอนด์แพลตตินัมยาวสลวยแบบเปียกๆ ตกลงมาบนไหล่ เธอมีผิวสีแทน, ริมฝีปากอวบอิ่ม, และสายตาที่มั่นใจและตรงไปตรงมา",
+    "body": {
+      "pose": "เอนกายลึกลงไปในเก้าอี้เลานจ์, ไขว้ขาและเหยียดไปทางกล้อง (เน้นเท้าเปล่าและขา), มือข้างหนึ่งวางบนที่วางแขนของเก้าอี้, อีกข้างวางบนขาของเธอ",
+      "physique": "รูปร่างกระชับ, มีส่วนโค้งเว้า"
+    },
+    "outfit": {
+      "clothing": "มินิเดรสรัดรูปแขนยาวผ้าถักลายร่องสี {argument name=\"dress color\" default=\"purple\"}",
+      "accessories": "สร้อยข้อมือเชือกสีแดงบนข้อมือ, ยาทาเล็บสีดำบนมือและเท้า"
+    }
+  },
+  "realism_focus": {
+    "textures": "พื้นผิวผ้าถักลายร่องของเดรสสีม่วง, พื้นผิวผิวหนังที่สมจริงภายใต้แสงแดดจ้าโดยตรง, เส้นผมบลอนด์เปียกๆ แต่ละเส้น, ลายผ้าทอของเก้าอี้สีเบจ",
+    "imperfections": "เงาที่สมจริงและคมชัดบนผนัง, รอยยับตามธรรมชาติบนชุดบริเวณที่ร่างกายงอ, การวางหูฟังแบบสบายๆ"
+  }
+}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890699553_a7klpc_G_Cub-7XoAA7srN.jpg" width="600" alt="การตลาดผลิตภัณฑ์ - พรอมต์ภาพถ่ายบุคคลโรงแรมหรูช่วง Golden Hour - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Mikasa](https://x.com/Mikasa_rose729)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Mikasa_rose729/status/2013300949834702966)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6787)**
+
+---
+
+### No. 96: การตลาดผลิตภัณฑ์ - ภาพบุคคลแฟชั่นชั้นสูงเสมือนจริงในท่วงท่าคลาน
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+พรอมต์ที่มีรายละเอียดสูงสำหรับ Nano Banana Pro โดยเน้นที่การสร้างภาพบุคคลแนวแฟชั่นแบบบรรณาธิการที่สมจริงเป็นพิเศษของผู้หญิงในท่าคลานต่ำที่สื่อถึงความตึงเครียดแบบนักล่า โดยเน้นความสมจริงขั้นสุดของพื้นผิวผิวหนัง สรีระที่เป็นธรรมชาติ แสงสตูดิโอแบบภาพยนตร์ (แสงคีย์นุ่มนวล แสงริมไลท์ที่ชัดเจน) และแฟชั่นแนวอาวองต์การ์ดพร้อมรายละเอียดพื้นผิวผ้าและขนนก
+
+#### 📝 คำสั่ง
+
+```
+ภาพบุคคลแฟชั่นชั้นสูงแนวบรรณาธิการที่สมจริงขั้นสุด
+หญิงสาวในท่าคลานต่ำเอนไปข้างหน้า ร่างกายวางเฉียงข้ามเฟรม สื่อถึงการควบคุมที่เหนือกว่าและความตึงเครียดแบบนักล่า มือข้างหนึ่งวางแน่นบนพื้นสตูดิโอ นิ้วกางออกตามธรรมชาติรับน้ำหนัก ส่วนอีกมือหนึ่งยกขึ้นใกล้ใบหน้า สร้างท่าทางที่แหลมคมคล้ายกรงเล็บซึ่งจัดกรอบดวงตาอย่างละเอียดโดยไม่บิดเบี้ยว สีหน้าของเธอเย้ายวนแต่ก็น่าเกรงขาม — ดวงตาหรี่ลงพร้อมการจ้องมองที่หนักแน่นและจงใจ ริมฝีปากเผยอเล็กน้อย กล้ามเนื้อใบหน้าผ่อนคลายแต่ตั้งใจ โครงสร้างใบหน้าคมชัดด้วยสัดส่วนที่เป็นธรรมชาติ โครงกระดูกที่มองเห็นได้ ความไม่สมมาตรที่สมจริง และพื้นผิวผิวที่แท้จริง: รูขุมขน ความไม่สมบูรณ์เล็กน้อย การเปลี่ยนโทนสีที่นุ่มนวล ไม่มีการปรับให้เรียบเนียนเทียม
+ผมยาวตรงหน้าม้าทื่อ ไม่สม่ำเสมอและเป็นธรรมชาติเล็กน้อย เงางามแต่ไม่เหมือนพลาสติก เส้นผมแต่ละเส้นจับแสง
+การจัดแต่งทรงผมแฟชั่นแนวอาวองต์การ์ด: กางเกงเข้ารูปพร้อมการตัดเย็บที่แม่นยำและความตึงของผ้าที่ดูสมจริง; แขนหุ้มด้วยองค์ประกอบที่มีขนนกหรือพื้นผิวขนสัตว์ที่แสดงเส้นใยแต่ละเส้น ความหนาแน่นที่ไม่สม่ำเสมอ และความลึกที่สัมผัสได้ แยกออกจากผิวหนังอย่างชัดเจน
+แสง: การจัดแสงสตูดิโอแบบภาพยนตร์ — แสงหลักที่นุ่มนวลจากด้านหน้าส่วนบนที่สร้างรูปทรงใบหน้า แสงขอบที่แข็งแกร่งจากด้านหลังเพื่อสร้างเงา เงาที่ควบคุมอย่างลึกซึ้งพร้อมคอนทราสต์สูง ไม่มีแสงที่แบนราบ
+กล้อง: มุมมองแบบบรรณาธิการแฟชั่น, ลักษณะเลนส์ 50–85 มม., ระยะชัดตื้น, โฟกัสคมชัดที่ดวงตาและมือ, การลดทอนความคมชัดอย่างละเอียดทั่วร่างกาย
+พื้นหลังสตูดิโอแบบมินิมอลพร้อมการไล่ระดับสีเข้มหรือโทนสีทึบ สะอาดและปราศจากสิ่งรบกวน ช่วยเสริมท่าโพสท่าประติมากรรม
+อารมณ์โดยรวม: มืดมน, มีเสน่ห์, พลังแบบบรรณาธิการ Vogue แฟชั่นชั้นสูง — ทรงพลัง, เย้ายวน, น่าเกรงขาม, มีพื้นฐานอยู่บนความสมจริง
+รายละเอียดสุดขีด, ความสมจริงแบบภาพถ่าย, กายวิภาคที่เป็นธรรมชาติ, คุณภาพระดับบรรณาธิการแฟชั่นมืออาชีพ, ความคมชัด 8K
+--ar 9:16 --v 6 --style raw --s 250
+🚫 PROMPT เชิงลบ:
+นิ้วเกิน, มือติดกันหรือผิดรูป, กายวิภาคที่ไม่ถูกต้อง, ข้อต่อบิดเบี้ยว, สัดส่วนที่เกินจริง, ผิวพลาสติก, พื้นผิวที่เรียบเนียนเกินไป, แสงแบนราบ, คอนทราสต์ต่ำ, การ์ตูน, อะนิเมะ, รูปลักษณ์ CGI, เบลอ, รายละเอียดต่ำ, ท่าโพสที่แปลกประหลาดหรือไม่สามารถทำได้
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890709710_4q0uuk_G_CqgkRXwAANPJ6.jpg" width="600" alt="การตลาดผลิตภัณฑ์ - ภาพบุคคลแฟชั่นชั้นสูงเสมือนจริงในท่วงท่าคลาน - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Anissa](https://x.com/SimplyAnnisa)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/SimplyAnnisa/status/2013296513519346097)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6803)**
+
+---
+
+### No. 97: ภาพหลักสำหรับอีคอมเมิร์ซ - ภาพมาโครน้ำโซดาเชอร์รี่กระเด็น
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+ข้อความแจ้งที่ละเอียดมากสำหรับการสร้างโฆษณาเครื่องดื่มเชิงพาณิชย์ที่สมจริงเป็นพิเศษ โดยอธิบายถึงกระป๋องโซดาอะลูมิเนียมสีแดงเชอร์รี่ที่ถูกบดขยี้ลอยอยู่กลางอากาศพร้อมกับการระเบิดของของเหลวอย่างรุนแรง ล้อมรอบด้วยเชอร์รี่แช่แข็งและละอองขนาดเล็ก เน้นพื้นผิวมาโคร แสงที่น่าทึ่ง และความงามของการถ่ายภาพสาดน้ำความเร็วสูง
+
+#### 📝 คำสั่ง
+
+```
+โฆษณาเครื่องดื่มเชิงพาณิชย์ที่สมจริงเป็นพิเศษ, จัดองค์ประกอบแนวตั้ง, กระป๋องโซดาอะลูมิเนียมมันวาวที่ถูกบีบอัดลอยอยู่กลางอากาศ, ตัวกระป๋องสีแดงเชอร์รี่เมทัลลิกเข้มพร้อมขอบด้านบนและล่างสีเงิน, กระป๋องถูกฉีกขาดอย่างรุนแรงตรงกลาง, ขอบอะลูมิเนียมหยักแหลมงอออกด้านนอก, ด้านในบรรจุเชอร์รี่สีแดงเลือดหมูเข้มสองลูกอยู่ภายในช่องเปิด, น้ำผลไม้หยดจากโลหะที่ฉีกขาด
+
+สไตล์แบรนด์: ตัวอักษรแบบเขียนหวัดสีขาวคลาสสิกพาดผ่านกระป๋อง, ขอบตัวอักษรเน้นสีทอง, คำว่า “Cherry” เป็นตัวหนาสีขาวแบบบล็อกอยู่ด้านล่าง, พิมพ์นูนที่สมจริงบนอะลูมิเนียมเปียก
+
+องค์ประกอบและการเคลื่อนไหวที่แม่นยำ: กระป๋องอยู่ตรงกลาง, เอียงไปทางขวาเล็กน้อย, ลอยอยู่กลางอากาศ
+น้ำโซดาเชอร์รี่สีแดงเข้มข้นกระเด็นขึ้นและออกด้านนอกอย่างรุนแรงจากรอยฉีกขาด, ก่อตัวเป็นมงกุฎของเหลวรอบช่องเปิด
+เชอร์รี่สุกมันวาวหลายลูกพร้อมก้านสีเขียวยาวถูกแช่แข็งอยู่กลางอากาศ:
+
+• เชอร์รี่หนึ่งลูกอยู่เหนือกระป๋องเยื้องไปทางซ้ายเล็กน้อย
+• เชอร์รี่หนึ่งลูกอยู่เหนือกระป๋องเยื้องไปทางขวาเล็กน้อย
+• เชอร์รี่หนึ่งลูกอยู่ทางขวาของกลางอากาศ
+• เชอร์รี่สองลูกอยู่ภายในช่องเปิดที่ฉีกขาด
+• เชอร์รี่หนึ่งลูกกำลังจะหลุดออกจากรอยฉีกขาดด้านล่างบางส่วน
+
+ใบไม้สีเขียวสดขนาดเล็กกระจัดกระจายอยู่ในอากาศระหว่างเชอร์รี่
+
+ฟิสิกส์ของเหลว: รูปลักษณ์การถ่ายภาพสาดน้ำความเร็วสูง, น้ำโซดาเชอร์รี่ข้นคล้ายน้ำเชื่อม, หยดน้ำคมชัดลอยอยู่ในอากาศ, หยดน้ำขนาดเล็กอยู่ทุกที่, ส่วนโค้งของเหลวโอบรอบขอบกระป๋อง
+
+รายละเอียดพื้นผิว: ลูกปัดไอน้ำเกาะอยู่ทั่วกระป๋อง, พื้นผิวมาโครที่คมชัดเป็นพิเศษบนอะลูมิเนียม, หยดน้ำขนาดเล็กที่มองเห็นได้, โลหะเปียกสะท้อนแสง
+
+แสง: แสงสตูดิโอแบบโลว์คีย์ที่น่าทึ่ง, แสงขอบสีขาวเข้มจากด้านบนซ้าย, แสงเติมสีแดงอ่อนจากด้านหน้า, แสงแบ็คไลท์ที่ละเอียดอ่อนเน้นขอบการกระเด็น, ไฮไลท์คอนทราสต์สูงบนหยดน้ำ, การสะท้อนแสงแบบสเปกคูลาร์สไตล์ภาพยนตร์
+
+พื้นหลัง: ฉากหลังไล่ระดับสีแดงเลือดหมูเข้มไปจนถึงดำเรียบ, มืดกว่าที่ขอบ, สว่างกว่าด้านหลังกระป๋องเพื่อสร้างรัศมีเรืองแสง
+
+กล้องและสไตล์: รูปลักษณ์เลนส์มาโคร 85 มม., ระยะชัดตื้น, โฟกัสแบบเน้นกลางที่ช่องเปิดกระป๋อง, การเคลื่อนไหวที่หยุดนิ่ง, การจำลองของไหลที่สมจริงเป็นพิเศษ, สไตล์โฆษณาเครื่องดื่มหรูหรา, ฉากสตูดิโอที่สะอาดเป็นพิเศษ, การปรับสีแบบภาพยนตร์, คอนทราสต์สูง, รายละเอียด 8K พิเศษ, สมจริง, สุนทรียภาพการถ่ายภาพเชิงพาณิชย์ระดับพรีเมียม
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890655915_mt8gkq_G_Bh2ctWgAA9osF.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - ภาพมาโครน้ำโซดาเชอร์รี่กระเด็น - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890656109_cejq92_G_Bh2bzWIAAmUzP.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - ภาพมาโครน้ำโซดาเชอร์รี่กระเด็น - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890656182_rpdqxf_G_Bh2cpWkAAvJvi.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - ภาพมาโครน้ำโซดาเชอร์รี่กระเด็น - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890657048_av36te_G_Bh2cnW4AAOmST.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - ภาพมาโครน้ำโซดาเชอร์รี่กระเด็น - Image 4">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [𝐌](https://x.com/Strength04_X)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Strength04_X/status/2013216643103793212)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6724)**
+
+---
+
+### No. 98: ภาพหลักสำหรับอีคอมเมิร์ซ - การถ่ายภาพอาหารพราลีนที่มีรายละเอียดสูง
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+พรอมต์ที่เฉพาะเจาะจงอย่างยิ่งสำหรับการสร้างภาพถ่ายอาหาร AI ระดับสูงของพราลีนรวม โดยให้รายละเอียดองค์ประกอบ (หอคอยสลับชั้น), เนื้อสัมผัสของไส้ (ชิ้นเฮเซลนัท, เจลราสเบอร์รี่, คาราเมลเกลือ), แสง (แสงด้านข้างแบบดราม่า) และพื้นหลัง (การไล่ระดับสีจากเขียวอมน้ำเงินไปจนถึงน้ำเงินเข้ม)
+
+#### 📝 คำสั่ง
+
+```
+พราลีนรวมวางซ้อนกันอย่างหลวม ๆ ตรงกลางบนขาตั้งสีทองขัดเงา ด้านข้างเผยให้เห็นไส้ธรรมชาติที่ไหลออกมา: ชิ้นเฮเซลนัทด้านล่างจับตัวกันอย่างไม่สม่ำเสมอ, เจลราสเบอร์รี่จับตัวเป็นก้อนอย่างเป็นธรรมชาติ, คาราเมลเค็มพร้อมเส้นการไหลที่สมจริง, กานาชคอฟฟี่เป็นคลื่นเรียบ, เสาวรสพร้อมเนื้อผลไม้เป็นจุด ๆ เกล็ดโลหะที่เป็นเอกลักษณ์ (ถั่วสีทองหนึ่งเม็ดต่อไส้แต่ละชนิด) วางอยู่ตามธรรมชาติที่รอยต่อแต่ละชั้น {argument name="background color" default="Teal-to-navy gradient"} พื้นหลังแบบไล่ระดับสีเขียวอมน้ำเงินพร้อมละอองทองลอยอยู่ แสงด้านข้างที่ส่องมาจากด้านซ้าย 35° สร้างการหักเหของไส้และเงาที่สมจริง การจัดองค์ประกอบแบบหอคอยที่เหลื่อมกันดึงดูดสายตาในแนวตั้งผ่านความหลากหลายของรสชาติ
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890644813_2dzxig_G_BUEPMXoAAyOMv.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - การถ่ายภาพอาหารพราลีนที่มีรายละเอียดสูง - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [TheAIHeadquarters](https://x.com/DavisonDabiri)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/DavisonDabiri/status/2013201475346842049)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6702)**
+
+---
+
+### No. 99: ภาพหลักสำหรับอีคอมเมิร์ซ - เครื่องมือสร้างภาพหลักสำหรับผลิตภัณฑ์ดูแลผิว
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+เทมเพลตพร้อมต์ที่ปรับแต่งได้สำหรับการสร้างภาพหลักผลิตภัณฑ์สกินแคร์ระดับพรีเมียมที่สมจริงเป็นพิเศษ โดยใช้ตัวยึดตำแหน่งสำหรับผลิตภัณฑ์ สีพื้นหลัง และส่วนผสมหลัก โดยเน้นที่แสงสตูดิโอที่สะอาดตา การสะท้อนที่คมชัด และองค์ประกอบที่ลอยอยู่ (พืชพรรณ, เจลวน, หยดน้ำ) เพื่อความสวยงามเชิงพาณิชย์ระดับไฮเอนด์
+
+#### 📝 คำสั่ง
+
+```
+จัดวาง {argument name="product type" default="FACEWASH_PACKAGING"} ไว้ตรงกลางบนพื้นหลังไล่ระดับสีแบบตัวหนา {argument name="background color 1" default="BG_COLOR_1"}→{argument name="background color 2" default="BG_COLOR_2"} แสงสตูดิโอที่ทันสมัย แสงสะท้อนคมชัด + เงาที่นุ่มนวล ข้อความบนฉลากอ่านง่าย: "{argument name="brand name" default="BRAND"} {argument name="product name" default="PRODUCT_NAME"}" เท่านั้น ล้อมรอบด้วย KEY_INGREDIENT_1, KEY_INGREDIENT_2, BOTANICAL ที่ลอยอยู่ในการจัดวางแบบวงแหวนที่สมดุล พร้อมด้วยริบบิ้นเจล/โฟมมันวาว (ลูปที่เรียบเนียน), หยดน้ำขนาดเล็ก + ละอองบางๆ โฟกัสคมชัดเป็นพิเศษ, DOF ตื้น, 85 มม., HDR, ISO100, พื้นที่ว่างสะอาดตา, ไม่มีสิ่งรกเร้า, ไม่มีลายน้ำ เอาต์พุต {ASPECT} (1:1/4:5/9:16)
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890669960_389lzs_G_A1y5CXIAANTX2.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - เครื่องมือสร้างภาพหลักสำหรับผลิตภัณฑ์ดูแลผิว - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890669812_67410t_G_A1zAVX0AAJa21.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - เครื่องมือสร้างภาพหลักสำหรับผลิตภัณฑ์ดูแลผิว - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890670260_lu04jb_G_A1y1wWgAAyNDH.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - เครื่องมือสร้างภาพหลักสำหรับผลิตภัณฑ์ดูแลผิว - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890671110_l4u0yi_G_A1zA8XQAAPvm1.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - เครื่องมือสร้างภาพหลักสำหรับผลิตภัณฑ์ดูแลผิว - Image 4">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [TheAIHeadquarters](https://x.com/DavisonDabiri)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/DavisonDabiri/status/2013168193196449941)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6744)**
+
+---
+
+### No. 100: ภาพหลักสำหรับอีคอมเมิร์ซ - การถ่ายภาพผลิตภัณฑ์ระดับภาพยนตร์ 8K (น้ำหอม)
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+พรอมต์แบบโมดูลาร์ที่มีรายละเอียดสูง สำหรับสร้างภาพถ่ายผลิตภัณฑ์น้ำหอมระดับ 8K แบบภาพยนตร์ ประกอบด้วยสองโมดูลที่แตกต่างกัน: โมดูลหนึ่งสำหรับขวดน้ำหอมธีมป่า และอีกโมดูลหนึ่งสำหรับฉากน้ำกระเซ็น โดยระบุรายละเอียดของแสง วัสดุ และรายละเอียดขนาดเล็กพิเศษ
+
+#### 📝 คำสั่ง
+
+```
+{
+  "global_settings": {
+    "resolution": "8K",
+    "aspect_ratio": "3:4",
+    "style": "ภาพถ่ายสินค้าแบบภาพยนตร์ที่สมจริง",
+    "detail_level": "รายละเอียดระดับจุลภาคสูงสุด",
+    "sharpness": "คมชัดเป็นพิเศษ",
+    "noise": "ไม่มี",
+    "compression_artifacts": "ไม่มี",
+    "color_depth": "สี 16 บิตที่เข้มข้น",
+    "render_quality": "คุณภาพระดับพรีเมียมเชิงพาณิชย์",
+    "ai_finish": "ความสมจริงที่ปรับปรุงด้วย AI ที่สะอาดตา"
+  },
+
+  "module_1": {
+    "scene_identity": "น้ำหอม_ป่า_สีเขียว",
+    "environment": {
+      "setting": "บรรยากาศป่าทึบ",
+      "background": "ใบไม้สีเขียวเบลออ่อนๆ พร้อมการแยกความลึก",
+      "foreground": "พื้นป่าธรรมชาติที่มีดิน ตะไคร่น้ำ และเศษซากเล็กๆ",
+      "props": [
+        "แท่นหินธรรมชาติแบน",
+        "หินรูปทรงไม่สม่ำเสมอวางอยู่ด้านหลังขวดเล็กน้อย",
+        "กิ่งสนที่มีใบสนที่มองเห็นได้ทางด้านขวา"
+      ],
+      "atmosphere": "ควันหรือหมอกจางๆ ลอยขึ้นด้านหลังขวด"
+    },
+    "product": {
+      "object_type": "ขวดน้ำหอม",
+      "material": "แก้วโปร่งแสงมีร่อง",
+      "color": "ของเหลวสีเขียวมรกตเข้ม",
+      "shape": "ทรงกระบอกมีร่องแนวตั้ง",
+      "cap": {
+        "material": "โลหะ",
+        "finish": "ทองขัดเงา",
+        "shape": "ทรงกระบอกเรียบ"
+      },
+      "label": "ไม่มีข้อความแบรนด์ที่มองเห็นได้"
+    },
+    "lighting": {
+      "key_light": "แสงธรรมชาติแบบกระจายตัวอ่อนๆ จากด้านหน้าซ้าย",
+      "fill_light": "แสงป่าโดยรอบที่ละเอียดอ่อน",
+      "highlights": "แสงสะท้อนอ่อนๆ บนร่องแก้วและฝาสีทอง",
+      "shadows": "เงาที่สมจริงอ่อนๆ ใต้ขวดและหิน"
+    },
+    "camera": {
+      "angle": "มุมผลิตภัณฑ์ระดับสายตา",
+      "focus": "โฟกัสคมชัดที่ขวด, ระยะชัดตื้น",
+      "lens_effect": "พื้นหลังโบเก้ธรรมชาติ"
+    },
+    "mood": "สดชื่น, กลิ่นไม้, สงบ, พรีเมียม, แรงบันดาลใจจากธรรมชาติ"
+  },
+
+  "module_2": {
+    "scene_identity": "น้ำหอม_น้ำกระเซ็น_สีน้ำเงิน",
+    "environment": {
+      "setting": "ฉากสตูดิโอใต้น้ำมืด",
+      "background": "ไล่ระดับสีน้ำเงินกรมท่าถึงดำ",
+      "surface": "น้ำกระเพื่อมพร้อมแสงสะท้อน",
+      "motion_elements": [
+        "น้ำกระเซ็นขนาดใหญ่พุ่งขึ้นด้านหลังขวด",
+        "หยดน้ำลอยอยู่กลางอากาศ"
+      ],
+      "props": [
+        "ชิ้นมะนาว (มองเห็นเนื้อสีเหลือง)",
+        "ชิ้นส้มเขียวหวาน",
+        "ผลเบอร์รี่สีแดงเล็กๆ",
+        "กิ่งสมุนไพรสีเขียว"
+      ]
+    },
+    "product": {
+      "object_type": "ขวดน้ำหอม",
+      "material": "แก้วทึบแสง",
+      "color": "สีน้ำเงินเที่ยงคืนเข้ม",
+      "shape": "สี่เหลี่ยมผืนผ้ามีขอบคม",
+      "cap": {
+        "material": "แก้วสีเข้มที่เข้ากัน",
+        "shape": "ทรงกระบอก"
+      },
+      "text_visible": [
+        "BLEU DE CHANEL",
+        "EAU DE PARFUM"
+      ]
+    },
+    "lighting": {
+      "key_light": "แสงทิศทางที่แรงจากด้านหน้าบน",
+      "rim_light": "ไฮไลต์เย็นๆ บนน้ำกระเซ็น",
+      "reflections": "แสงสะท้อนแบบสเปกคูลาร์"
+    }
+  }
+}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890638679_0rbo6y_G_Auiz5WgAEqfUY.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - การถ่ายภาพผลิตภัณฑ์ระดับภาพยนตร์ 8K (น้ำหอม) - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890639096_qd2s06_G_AuizDWQAA9keU.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - การถ่ายภาพผลิตภัณฑ์ระดับภาพยนตร์ 8K (น้ำหอม) - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890638950_22nc5e_G_Aui3fXEAENHXC.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - การถ่ายภาพผลิตภัณฑ์ระดับภาพยนตร์ 8K (น้ำหอม) - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890640110_sd69rb_G_Aui9WWwAANyRn.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - การถ่ายภาพผลิตภัณฑ์ระดับภาพยนตร์ 8K (น้ำหอม) - Image 4">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [ShaHid WaNii](https://x.com/meng_dagg695)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/meng_dagg695/status/2013160227835933059)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6696)**
+
+---
+
+### No. 101: ภาพหลักสำหรับอีคอมเมิร์ซ - พรอมต์คอลลาจแสดงภาพผลิตภัณฑ์กริ่งประตูอัจฉริยะ
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+นี่คือข้อความแจ้งที่มีโครงสร้างโดยละเอียดสำหรับ Nano Banana Pro ซึ่งออกแบบมาเพื่อสร้างภาพคอลลาจเชิงพาณิชย์แบบหลายเฟรมสำหรับกริ่งประตูอัจฉริยะ โดยระบุคุณสมบัติของผลิตภัณฑ์ กำหนดเก้าเฟรมที่แตกต่างกัน (Hero Shot, Close Up, Brand Environment, In Use, Isometric Grid, Levitating, Detail Extreme, Editorial Unexpected, Wide Use Scenario) และตั้งค่าพารามิเตอร์สไตล์กล้อง เช่น โทนสีและอารมณ์
+
+#### 📝 คำสั่ง
+
+```
+{
+  "ProductReference": "{argument name=\"Product Features\" default=\"Smart doorbell with facial recognition, two-way audio, night vision, motion detection, weather-resistant, sleek design, app control\"}",
+  "Frame1_HeroShot": {
+    "Product": "กริ่งประตูติดตั้งอยู่ตรงทางเข้า เลนส์อยู่ตรงกลาง",
+    "Background": "ทางเข้าสไตล์โมเดิร์นสีเทาเรียบ"
+  },
+  "Frame2_CloseUp": {
+    "Focus": "ความคมชัดของเลนส์กล้อง, ตะแกรงไมโครโฟน, กลไกปุ่มกด, ซีลกันสภาพอากาศ, ไฟแสดงสถานะ LED, ขายึด"
+  },
+  "Frame3_BrandEnvironment": {
+    "Setting": "ความสวยงามของทางเข้าบ้านอัจฉริยะ, ความปลอดภัยที่ทันสมัย",
+    "Props": {
+      "Background": "พื้นผิวประตูหน้าบ้าน",
+      "Surface": "บริเวณระเบียงหน้าบ้าน"
+    }
+  },
+  "Frame4_InUse": {
+    "Interaction": "เจ้าของบ้านรับการแจ้งเตือนบนโทรศัพท์, ท่าทางการสนทนาสองทาง",
+    "Styling": "การโต้ตอบกับระบบรักษาความปลอดภัยในบ้านอัจฉริยะ"
+  },
+  "Frame5_IsometricGrid": {
+    "Count": "กริ่งประตูพร้อมการแสดงผลอินเทอร์เฟซแอป",
+    "Arrangement": "การจัดวางระบบทางเข้าอัจฉริยะ"
+  },
+  "Frame6_Levitating": {
+    "Concept": "กริ่งประตูลอยอยู่พร้อมการแสดงภาพโซนความปลอดภัย"
+  },
+  "Frame7_DetailExtreme": {
+    "Focus": "เซ็นเซอร์จดจำใบหน้า, คุณภาพไมโครโฟน, เอาต์พุตลำโพง, แบตเตอรี่สำรอง, เสาอากาศ WiFi, ระยะเซ็นเซอร์ตรวจจับความเคลื่อนไหว"
+  },
+  "Frame8_EditorialUnexpected": {
+    "Concept": "กริ่งประตูในฐานะผู้พิทักษ์บ้าน, การแสดงภาพเครือข่ายความปลอดภัย",
+    "Materials": "ระบบนิเวศความปลอดภัยอัจฉริยะ"
+  },
+  "Frame9_WideUseScenario": {
+    "Location": "ทางเข้าบ้านอัจฉริยะที่สมบูรณ์แบบพร้อมระบบรักษาความปลอดภัย",
+    "Props": ["กลอนประตูอัจฉริยะ", "ไฟทางเข้า", "พรมเช็ดเท้า", "กระถางต้นไม้", "อุปกรณ์ประตู", "กล้องวงจรปิด"]
+  },
+  "CameraStyle": {
+    "ColorPalette": "กริ่งประตูสีดำ, เลนส์กล้องสีฟ้า, ไฟ LED, สีประตู",
+    "Mood": "ความปลอดภัยอัจฉริยะ, ทางเข้าบ้าน, ความสะดวกสบายที่ทันสมัย"
+  }
+}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890714990_8c7kb2_G_ATVFcXAAAsNMj.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - พรอมต์คอลลาจแสดงภาพผลิตภัณฑ์กริ่งประตูอัจฉริยะ - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [松果先森](https://x.com/songguoxiansen)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/songguoxiansen/status/2013130384897421728)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6812)**
+
+---
+
+### No. 102: ภาพหลักสำหรับอีคอมเมิร์ซ - พร้อมท์สำหรับประติมากรรมซูเปอร์คาร์แก้วแบบโปร่งใสหลายชั้น
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+JSON พรอมต์ทางเทคนิคขั้นสูงสำหรับสร้างภาพซูเปอร์คาร์ที่สมจริงแบบ ray-traced รถยนต์ถูกเรนเดอร์เป็นประติมากรรมแบบ topological sliced ที่ทำจากอะคริลิกเกรดออปติคัลแบบหลายชั้น โดยมีรายละเอียดกลไกภายในที่มองเห็นได้ พรอมต์เน้นการจัดแสง (rim lighting, internal glow, caustics) บนพื้นหลังที่เป็นช่องว่างสีดำสนิท สร้างสุนทรียภาพแบบ exploded view
+
+#### 📝 คำสั่ง
+
+```
+{
+  "prompt_configuration": {
+    "parameters": {
+      "car_model": "{argument name=\"car model\" default=\"SUPERCAR MODEL\"}",
+      "material_color": "{argument name=\"material color\" default=\"warm amber and deep orange\"}"
+    },
+    "aspect_ratio": "16:9",
+    "viewpoint": "มุมมองด้านหน้า 3/4, เห็นรถทั้งคัน"
+  },
+  "prompt_payload": {
+    "subject_definition": {
+      "core_subject": "{car_model}",
+      "representation_style": "ประติมากรรมแบบ topological sliced สร้างจากแผ่นวัสดุโปร่งแสงที่วางซ้อนกันเป็นชั้นขนาน"
+    },
+    "material_physics": {
+      "medium": "กระจกอะคริลิกเกรดออปติคอลแบบหลายชั้น",
+      "texture": "ขอบที่ตัดด้วยเลเซอร์, ความโปร่งใสแบบปริมาตร, การกระเจิงใต้พื้นผิว",
+      "color_palette": "การไล่ระดับสีโปร่งแสง {material_color}, การหักเหภายในที่เรืองแสง"
+    },
+    "technical_details": {
+      "structure": "โครงสร้างแบบซี่โครง, ระนาบหน้าตัด, รายละเอียดกลไกภายในที่มองเห็นได้ผ่านชั้นต่างๆ (เครื่องยนต์, ระบบกันสะเทือน, ระบบส่งกำลัง)",
+      "fidelity": "รายละเอียดสูงมาก, ความแม่นยำระดับ CAD, สุนทรียภาพแบบ exploded view แต่ประกอบเข้าด้วยกัน"
+    },
+    "lighting_and_atmosphere": {
+      "environment": "พื้นหลังเป็นช่องว่างสีดำสนิท, สตูดิโอสีเข้มไร้ขีดจำกัด",
+      "lighting_setup": "ไฟขอบเพื่อจับขอบกระจก, แสงเรืองภายในแบบปริมาตร, แสงคอสติก, คอนทราสต์สูงแบบภาพยนตร์"
+    },
+    "rendering_engine": {
+      "style": "Octane Render, raytracing, ความละเอียด 8k, คุณสมบัติวัสดุที่สมจริง, ระยะชัดลึกแบบมาโคร"
+    }
+  },
+  "negative_prompt": [
+    "ตัวถังโลหะทึบ",
+    "สีทึบ",
+    "การ์ตูน",
+    "ภาพประกอบ",
+    "ล้อบิดเบี้ยว",
+    "ภาพถูกตัด",
+    "แสงกลางวัน",
+    "เงาสะท้อนของช่างภาพ"
+  ]
+}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804263037_da8uj6_G--zMlXXYAEyetJ.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - พร้อมท์สำหรับประติมากรรมซูเปอร์คาร์แก้วแบบโปร่งใสหลายชั้น - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804263002_8omzrs_G--zMqUWEAADVF1.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - พร้อมท์สำหรับประติมากรรมซูเปอร์คาร์แก้วแบบโปร่งใสหลายชั้น - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804263805_3sf4w4_G--zMlfXMAAav79.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - พร้อมท์สำหรับประติมากรรมซูเปอร์คาร์แก้วแบบโปร่งใสหลายชั้น - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804264278_z57ws5_G--zMiCW8AAx8Ze.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - พร้อมท์สำหรับประติมากรรมซูเปอร์คาร์แก้วแบบโปร่งใสหลายชั้น - Image 4">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Lloyd Creates](https://x.com/lloydcreates)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/lloydcreates/status/2013024593246568485)
+- **เผยแพร่เมื่อ:** 18 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6587)**
+
+---
+
+### No. 103: ภาพหลักสำหรับอีคอมเมิร์ซ - พรอมต์ภาพ Hero Shot สำหรับผลิตภัณฑ์หรูหราทั่วไป
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+คำแนะนำทั่วไปง่ายๆ ในการสร้างภาพฮีโร่สินค้าหรูหรา โดยบอกเป็นนัยว่าผู้ใช้ควรให้รายละเอียดสินค้า
+
+#### 📝 คำสั่ง
+
+```
+สร้างภาพฮีโร่ผลิตภัณฑ์หรูหราโดยใช้พรอมต์นี้ 👇
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804205123_px1nxv_G-9TgfNbgAA8ntT.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - พรอมต์ภาพ Hero Shot สำหรับผลิตภัณฑ์หรูหราทั่วไป - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Amira Zairi](https://x.com/azed_ai)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/azed_ai/status/2012919379575570766)
+- **เผยแพร่เมื่อ:** 18 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6508)**
+
+---
+
+### No. 104: ภาพหลักสำหรับอีคอมเมิร์ซ - พรอมต์การออกแบบอุตสาหกรรมถักนิตติ้งแสนสบาย
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+พรอมต์นี้ออกแบบมาเพื่อสร้างวัตถุใดๆ ที่ระบุให้ดูเหมือนถักด้วยมือทั้งหมดจากไหมพรมเส้นใหญ่ โดยผสมผสานสุนทรียภาพแบบ Hygge ของสแกนดิเนเวียเข้ากับการออกแบบเชิงอุตสาหกรรม โดยเน้นที่การมองเห็นลายถัก ลายถักเปีย แสงที่อบอุ่น และความละเอียดสูงเป็นพิเศษเพื่อเน้นพื้นผิวที่นุ่มนวลของเส้นไหมพรม
+
+#### 📝 คำสั่ง
+
+```
+วัตถุ {argument name="object" default="[OBJECT]"} ถูกเรนเดอร์ให้ดูเหมือนถักด้วยมือทั้งหมดจากไหมพรมเส้นใหญ่ ดูใช้งานได้จริงอย่างเหลือเชื่อแม้จะเป็นงานฝีมือที่นุ่มนวล มองเห็นรอยเย็บ ลวดลายถักนิตติ้งแบบเคเบิลบนบริเวณที่จับ การถักแบบริบในส่วนที่ต้องการความยืดหยุ่น ปลายไหมพรมถูกเก็บอย่างเรียบร้อย จัดวางอยู่บนฉากหลังที่ให้ความรู้สึกอบอุ่นสบาย หรือสตูดิโอที่มีพื้นผิวขนสัตว์ที่สะอาดตา สไตล์สแกนดิเนเวียน Hygge ผสมผสานกับการออกแบบเชิงอุตสาหกรรม แสงไฟที่นุ่มนวลและอบอุ่นเน้นย้ำถึงพื้นผิวของไหมพรม คุณภาพงานฝีมือ และความอบอุ่นสบายที่ดูไม่น่าจะเป็นไปได้ของเครื่องจักร โฟกัสที่คมชัดบนรายละเอียดการเย็บ สีเส้นใยที่อิ่มตัวและอบอุ่น สุนทรียภาพของผลิตภัณฑ์ไลฟ์สไตล์ ความละเอียดสูงพิเศษ ความแข็งที่กลายเป็นความนุ่มนวล
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804224845_ln7rbo_G-7ORciXsAAtAR7.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - พรอมต์การออกแบบอุตสาหกรรมถักนิตติ้งแสนสบาย - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804224837_cp3qvl_G-7OWw3XUAAzd1l.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - พรอมต์การออกแบบอุตสาหกรรมถักนิตติ้งแสนสบาย - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804224863_8ssifo_G-7Ogj5XgAAlFtT.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - พรอมต์การออกแบบอุตสาหกรรมถักนิตติ้งแสนสบาย - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804226001_g1x8cv_G-7OpVTWwAAYDCQ.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - พรอมต์การออกแบบอุตสาหกรรมถักนิตติ้งแสนสบาย - Image 4">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Alexandra Aisling](https://x.com/AllaAisling)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/AllaAisling/status/2012909092210381048)
+- **เผยแพร่เมื่อ:** 18 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6537)**
+
+---
+
+### No. 105: ภาพหลักสำหรับอีคอมเมิร์ซ - ภาพถ่ายผลิตภัณฑ์ปากกาที่สมจริงเป็นพิเศษ
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+ข้อความแจ้งสำหรับการสร้างภาพถ่ายผลิตภัณฑ์ปากกาลูกลื่นระดับพรีเมียมในสตูดิโอแบบมืออาชีพที่สมจริงเป็นพิเศษระดับ 8K โดยเน้นที่การแสดงพื้นผิวโลหะ รายละเอียดการแกะสลัก และการสะท้อนที่สมจริงโดยใช้แสงแบบภาพยนตร์ที่นุ่มนวลและพื้นหลังที่หรูหราแบบมินิมอล เหมาะสำหรับการโฆษณาเชิงพาณิชย์ระดับไฮเอนด์
+
+#### 📝 คำสั่ง
+
+```
+ภาพถ่ายสินค้าปากกาลูกลื่นระดับพรีเมียม สไตล์สตูดิโอระดับมืออาชีพที่สมจริงเป็นพิเศษ โดยจัดวางอยู่กึ่งกลางบนพื้นผิวสะท้อนแสงที่สะอาดตาอย่างสมบูรณ์แบบ
+ปากกาทำมุมเล็กน้อยเพื่อความสง่างาม เผยให้เห็นพื้นผิวโลหะ รายละเอียดที่สลัก และการสะท้อนแสงที่สมจริง
+แสงไฟแบบภาพยนตร์ที่นุ่มนวล พร้อมไฮไลท์และเงาที่ละเอียดอ่อนเพื่อเน้นงานฝีมือ
+พื้นหลังหรูหราสไตล์มินิมอลพร้อมโทนสีไล่ระดับที่นุ่มนวล
+สไตล์การโฆษณาเชิงพาณิชย์ระดับไฮเอนด์ วัสดุที่มีรายละเอียดสูง โฟกัสคมชัด ระยะชัดลึก ภาพถ่ายสินค้าสไตล์บรรณาธิการ
+ไม่มีข้อความ ไม่มีลายน้ำ ไม่เบลอ
+ขนาดภาพ: 3:4
+ความละเอียด: 8K
+สไตล์: พรีเมียม, ทันสมัย, มินิมอล, แบรนด์หรู
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804308646_mr7mc5_G-8OLh_XYAEzJfc.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - ภาพถ่ายผลิตภัณฑ์ปากกาที่สมจริงเป็นพิเศษ - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Milo](https://x.com/Milo_Bahi_02)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Milo_Bahi_02/status/2012843154928783620)
+- **เผยแพร่เมื่อ:** 18 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6647)**
+
+---
+
+### No. 106: ภาพหลักสำหรับอีคอมเมิร์ซ - พรอมต์ถ่ายภาพผลิตภัณฑ์ Micro World Discovery
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+ข้อความแจ้งที่สร้างสรรค์สำหรับการถ่ายภาพผลิตภัณฑ์ที่เปลี่ยนผลิตภัณฑ์มาตรฐานให้เป็นโครงสร้างขนาดมหึมาในโลกจิ๋ว โดยสั่งให้ AI สร้างผู้คนตัวเล็ก ๆ ที่กำลังโต้ตอบกับผลิตภัณฑ์ขนาดใหญ่โดยใช้บันไดและทางเดิน โดยเน้นความแตกต่างของขนาด หมอกควันในบรรยากาศที่นุ่มนวล และสไตล์การเล่าเรื่องที่สนุกสนานแต่ยังคงความพรีเมียม
+
+#### 📝 คำสั่ง
+
+```
+[PRODUCT] แปลงร่างเป็นโครงสร้างขนาดมหึมาในโลกจิ๋ว ผู้คนตัวเล็กๆ กำลังโต้ตอบกับมัน มีบันได ทางเดิน ความแตกต่างของสเกล หมอกจางๆ ที่ให้บรรยากาศนุ่มนวล การเล่าเรื่องที่สนุกสนานแต่ยังคงความพรีเมียม
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804256685_aueevn_G-8IOTmXIAAQWhR.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - พรอมต์ถ่ายภาพผลิตภัณฑ์ Micro World Discovery - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804257070_4femui_G-8IWV3XUAAC85c.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - พรอมต์ถ่ายภาพผลิตภัณฑ์ Micro World Discovery - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804258197_7qntmy_G-8IXb_XsAAKiwP.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - พรอมต์ถ่ายภาพผลิตภัณฑ์ Micro World Discovery - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804257680_nthi9r_G-8IUNuWAAAtuHv.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - พรอมต์ถ่ายภาพผลิตภัณฑ์ Micro World Discovery - Image 4">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Aleena Amir](https://x.com/aleenaamiir)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/aleenaamiir/status/2012837083627319764)
+- **เผยแพร่เมื่อ:** 18 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6580)**
+
+---
+
+### No. 107: ภาพหลักสำหรับอีคอมเมิร์ซ - พรอมต์ถ่ายภาพอาหารทาร์ตกล้วยคาราเมลที่สมจริงเป็นพิเศษ
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+ข้อความพร้อมท์ที่มีรายละเอียดสูงสำหรับการสร้างภาพถ่ายอาหารที่สมจริงและเหมือนภาพยนตร์ของทาร์ตกล้วยคาราเมล โดยระบุส่วนผสม พื้นผิว แสง (ช่วง Golden Hour) องค์ประกอบพื้นหลัง (ขนมหวานอื่นๆ) และการตั้งค่ากล้องทางเทคนิค (Sony A1 85mm f/1.4) เพื่อความสวยงามของขนมหวานสุดหรู
+
+#### 📝 คำสั่ง
+
+```
+{
+"prompt": "ภาพถ่ายอาหารระยะใกล้สมจริงขั้นสุดของทาร์ตกล้วยคาราเมลอบสดใหม่, เปลือกพายสีน้ำตาลทองแบบชนบทที่มีเนื้อสัมผัสเป็นชั้นๆ, สอดไส้คัสตาร์ดคาราเมลเนื้อครีม, ราดหน้าด้วยกล้วยสุกหั่นบางๆ ที่ผ่านการเบิร์นไฟเล็กน้อย, ราดด้วยซอสคาราเมลสีทอง, โรยด้วยถั่วพิสตาชิโอบดและช็อกโกแลตขูดฝอยเล็กๆ, ช้อนกำลังตักส่วนหนึ่งเผยให้เห็นหน้าตัดอันเย้ายวนของชั้นคาราเมลและกล้วยเนื้อครีม, บรรยากาศร้านเบเกอรี่อบอุ่น, พื้นหลังเบลอเล็กน้อยเผยให้เห็นขนมหวานอื่นๆ: ช็อกโกแลตทรัฟเฟิล, มินิพาฟโลวาเบอร์รี่, และครัวซองต์โรยอัลมอนด์, พื้นผิวเขียงไม้แบบชนบท, แสงสีทองยามเย็น, โบเก้นุ่มนวล, สุนทรียภาพของขนมหวานหรูหรา, รายละเอียดพื้นผิวสูง, สมจริงราวกับภาพถ่าย, ภาพถ่ายอาหารแบบภาพยนตร์, ความละเอียด 8k, ถ่ายด้วย Sony A1 85mm f/1.4, โฟกัสคมชัดบนทาร์ตและช้อน, โทนสีอบอุ่นเข้มข้นด้วยสีน้ำตาลคาราเมล, สีเหลืองกล้วย, และสีเขียวอ่อนๆ",
+"negative_prompt": "เบลอ, ความละเอียดต่ำ, สิ่งแปลกปลอมจาก jpeg, การ์ตูน, ภาพประกอบ, ภาพวาด, ภาพระบายสี, ดูเหมือนพลาสติก, อาหารปลอม, ช้อนผิดรูป, สัดส่วนไม่ดี, ข้อความ, ลายน้ำ, ลายเซ็น, โลโก้, สีจัดเกินไป, สีซีดจาง, แฟลชแรงเกินไป, แสงเย็น, ภาพ 3 มิติ, cgi, อาหารของเล่น, บ้านตุ๊กตาจิ๋ว",
+"aspect_ratio": "4:5",
+"seed": -1,
+"cfg_scale": 7.5,
+"steps": 40,
+"sampler": "DPM++ 2M Karras or Euler a",
+"clip_skip": 2
+}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804210387_ve6r9j_G-69KEDW0AAFJpJ.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - พรอมต์ถ่ายภาพอาหารทาร์ตกล้วยคาราเมลที่สมจริงเป็นพิเศษ - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Waqar Ali](https://x.com/Waqar_sahito01)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Waqar_sahito01/status/2012754075578978700)
+- **เผยแพร่เมื่อ:** 18 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6516)**
+
+---
+
+### No. 108: ภาพหลักสำหรับอีคอมเมิร์ซ - การถ่ายภาพมาโครผลิตภัณฑ์สำหรับอาหารลอยน้ำ
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+ข้อความแจ้งที่กระชับสำหรับ Nano Banana Pro เพื่อสร้างภาพโฆษณาอาหารระดับพรีเมียมที่มีส่วนผสมลอยอยู่ในการจัดองค์ประกอบแบบซ้อนกันบนพื้นหลังสีขาวไร้รอยต่อ โดยเน้นรายละเอียดแบบมาโครและสไตล์บรรณาธิการเชิงพาณิชย์
+
+#### 📝 คำสั่ง
+
+```
+{argument name="food item" default="[Food]"} โฆษณาอาหารพรีเมียม, พื้นหลังสีขาวไร้รอยต่อ, แสงสตูดิโอแบบ High Key, จัดองค์ประกอบแบบลอยตัวซ้อนกัน, ชิ้นส่วนลอยอยู่กลางอากาศ, {argument name="ingredient details" default="[ingredient_bits]"} กระจัดกระจาย, เลย์เอาต์สะอาดตาแบบมินิมอล, เงาอ่อนนุ่มคมชัดบนพื้นผิว, สมจริงเป็นพิเศษ, การถ่ายภาพมาโครผลิตภัณฑ์, ลักษณะเลนส์ 100 มม., โฟกัสคมชัด f/8, รายละเอียดพื้นผิวที่ละเอียดอ่อน, เชิงพาณิชย์แบบบรรณาธิการ, 8k
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804278441_4mxmy7_G-6l3LuXwAAcPza.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - การถ่ายภาพมาโครผลิตภัณฑ์สำหรับอาหารลอยน้ำ - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804278584_8cxrej_G-6l3NhWEAAFJD1.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - การถ่ายภาพมาโครผลิตภัณฑ์สำหรับอาหารลอยน้ำ - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804278726_xhgx5l_G-6l3PkXkAEQtX-.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - การถ่ายภาพมาโครผลิตภัณฑ์สำหรับอาหารลอยน้ำ - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804279887_riv44a_G-6l3RtXoAAZlEH.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - การถ่ายภาพมาโครผลิตภัณฑ์สำหรับอาหารลอยน้ำ - Image 4">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Meem](https://x.com/mehvishs25)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/mehvishs25/status/2012728463443251526)
+- **เผยแพร่เมื่อ:** 18 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6608)**
+
+---
+
+### No. 109: ภาพหลักสำหรับอีคอมเมิร์ซ - พรอมต์ถ่ายภาพอาหารเชิงพาณิชย์ที่สมจริงขั้นสุด
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+พรอมต์โดยละเอียดสำหรับการสร้างภาพถ่ายอาหารเชิงพาณิชย์ที่สมจริงเป็นพิเศษ โดยเน้นที่ความละเอียดสูง โฟกัสคมชัด และการจัดแสงสตูดิโอที่ควบคุมได้ เพื่อจับภาพการเคลื่อนไหวของส่วนผสมที่ลอยอยู่กลางอากาศ พรอมต์นี้มีโครงสร้างโดยใช้ JSON เพื่อการควบคุมการตั้งค่าเอาต์พุตและรายละเอียดด้านสุนทรียภาพได้อย่างแม่นยำ
+
+#### 📝 คำสั่ง
+
+```
+"resolution": "{argument name="resolution" default="8K UHD"}",
+
+"aspect_ratio": "3:4",
+
+{ "image_style": "{argument name="image style" default="hyper-realistic commercial food photography"}", "quality": "รายละเอียดสูงเป็นพิเศษ, โฟกัสคมชัด, ความคมชัดระดับสตูดิโอ", "lighting": "แสงสตูดิโอที่นุ่มนวลแต่ควบคุมได้ พร้อมไฮไลต์ที่มองเห็นได้และรายละเอียดของละอองน้ำ", "motion": "การเคลื่อนไหวที่หยุดนิ่งกลางอากาศ, ส่วนผสมลอยอยู่",
+
+"global_settings": {
+
+"background_style": "พื้นหลังสีทึบหรือไล่ระดับสีเรียบ, สีแตกต่างกันไปในแต่ละโมดูล", 
+"camera": "ลักษณะการถ่ายภาพความเร็วสูง, ระยะชัดตื้นถึงปานกลาง", "post_processing": "คอนทราสต์ที่สมดุล, ความอิ่มตัวของสีที่เป็นธรรมชาติ, ไม่มีแสงเรืองแสงเทียม" }}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768717588616_6tvblq_G-4KPKGWsAEk3FE.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - พรอมต์ถ่ายภาพอาหารเชิงพาณิชย์ที่สมจริงขั้นสุด - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768717588696_15yk0k_G-4KPJqWoAAzMee.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - พรอมต์ถ่ายภาพอาหารเชิงพาณิชย์ที่สมจริงขั้นสุด - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768717588636_hmnjxa_G-4KPJhXsAAoIPq.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - พรอมต์ถ่ายภาพอาหารเชิงพาณิชย์ที่สมจริงขั้นสุด - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768717590696_ewqa6m_G-4KPKCW0AEHtnA.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - พรอมต์ถ่ายภาพอาหารเชิงพาณิชย์ที่สมจริงขั้นสุด - Image 4">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Oogie](https://x.com/oggii_0)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/oggii_0/status/2012557350591434765)
+- **เผยแพร่เมื่อ:** 17 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6493)**
+
+---
+
+### No. 110: ภาพหลักสำหรับอีคอมเมิร์ซ - การถ่ายภาพอาหารเชิงพาณิชย์ที่สมจริงขั้นสุด
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+ข้อความแจ้งทางเทคนิคที่เน้นการสร้างภาพถ่ายอาหารเชิงพาณิชย์ที่สมจริงเป็นพิเศษ โดยเฉพาะการจับภาพการเคลื่อนไหวกลางอากาศของส่วนผสมที่ถูกแช่แข็งด้วยความงามแบบกล้องความเร็วสูงและแสงสตูดิโอที่ควบคุมได้
+
+#### 📝 คำสั่ง
+
+```
+{
+'resolution': '8K UHD',
+'aspect_ratio': '3:4',
+'image_style': 'ภาพถ่ายอาหารเชิงพาณิชย์ที่สมจริงขั้นสุด',
+'global_settings': {
+'quality': 'รายละเอียดคมชัดเป็นพิเศษ, โฟกัสคมกริบ, ความคมชัดระดับสตูดิโอ',
+'lighting': 'แสงสตูดิโอที่นุ่มนวลแต่ควบคุมได้ พร้อมไฮไลต์ที่มองเห็นได้และรายละเอียดของละอองน้ำ',
+'motion': 'การเคลื่อนไหวที่หยุดนิ่งกลางอากาศ, ส่วนผสมลอยอยู่',
+'background_style': 'พื้นหลังทึบหรือไล่ระดับสีอย่างนุ่มนวล, สีแตกต่างกันไปในแต่ละโมดูล',
+'camera': 'ลักษณะการถ่ายภาพความเร็วสูง, ระยะชัดตื้นถึงปานกลาง',
+'post_processing': 'คอนทราสต์สมดุล, ความอิ่มตัวของสีธรรมชาติ, ไม่มีแสงเรืองแสงเทียม'
+}}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768717518115_xlrzuh_G-3tFT8aAAAhglp.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - การถ่ายภาพอาหารเชิงพาณิชย์ที่สมจริงขั้นสุด - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768717518114_mzz1pn_G-3tFTAbkAEXFia.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - การถ่ายภาพอาหารเชิงพาณิชย์ที่สมจริงขั้นสุด - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768717518102_8djjav_G-3tFTtakAI0WQ3.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - การถ่ายภาพอาหารเชิงพาณิชย์ที่สมจริงขั้นสุด - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768717519186_r2eeu3_G-3tFVWasAAjgWp.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - การถ่ายภาพอาหารเชิงพาณิชย์ที่สมจริงขั้นสุด - Image 4">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [𝐌](https://x.com/Strength04_X)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Strength04_X/status/2012525300761133195)
+- **เผยแพร่เมื่อ:** 17 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6389)**
+
+---
+
+### No. 111: ภาพหลักสำหรับอีคอมเมิร์ซ - ภาพจำลองผลิตภัณฑ์ฮันบกเกาหลีสุดหรู (จัดวางแบบสมมาตร)
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+ข้อความแจ้งที่เจาะจงสูงซึ่งออกแบบมาเพื่อสร้างภาพจำลองผลิตภัณฑ์หรูหราของชุดฮันบกเกาหลีแบบดั้งเดิม ในรูปแบบการจัดวางแบบ Flat-lay ที่สมมาตรและอยู่ตรงกลาง โดยกำหนดให้มีพื้นหลังสีขาวบริสุทธิ์ที่ไร้รอยต่อ และระบุรายละเอียดอย่างพิถีพิถันถึงตำแหน่ง สี และพื้นผิวของทุกรายการ ตั้งแต่เสื้อ Jeogori ผ้าไหมสีแดงเลือดหมูที่อยู่ตรงกลาง ไปจนถึงเครื่องประดับโดยรอบ เช่น Bokjumeoni และ Binyeo โดยมีเป้าหมายเพื่อให้ได้สไตล์การถ่ายภาพเชิงพาณิชย์แบบบรรณาธิการที่สมดุล
+
+#### 📝 คำสั่ง
+
+```
+ภาพจำลองผลิตภัณฑ์ฮันบก (한복) แบบเกาหลีโบราณสุดหรูหรา จัดองค์ประกอบตรงกลางอย่างสมดุลบนพื้นหลังสีขาวไร้รอยต่อ
+
+ผ้าใบและพื้นหลัง - สำคัญมาก:
+- ฉากหลังสีขาวไร้รอยต่อเต็มเฟรมจรดขอบ
+- พื้นหลังขยายจากมุมหนึ่งไปอีกมุมหนึ่งโดยไม่มีขอบที่มองเห็นได้
+- โทนสีขาวนวล (#FFFAF5) สะอาดตา สม่ำเสมอทั่วทั้งผืนผ้าใบ
+- ไม่มีขอบมืด (vignetting) ไม่มีแสงลดลง ไม่มีส่วนมืดที่ขอบ
+- มุมทั้งสี่มีสีและความสว่างเท่ากัน
+- การเปิดรับแสงสม่ำเสมอทั่วทั้งภาพจากซ้ายไปขวา จากบนลงล่าง
+องค์ประกอบ - การจัดวางแบบสมมาตรตรงกลาง:
+- จัดแนวแกนกลางอย่างสมบูรณ์แบบ
+- น้ำหนักภาพเท่ากันทั้งด้านซ้ายและขวา
+- จัดเรียงผลิตภัณฑ์ในลักษณะลำดับชั้นสามเหลี่ยม
+- มีระยะขอบขั้นต่ำ 10% ระหว่างผลิตภัณฑ์กับขอบเฟรม
+แถวหลัง (บนสุดตรงกลาง):
+- ตรงกลาง-ด้านหลัง: กล่องของขวัญสีดำด้านพร้อมขอบลายดันชอง (Dancheong) สีทอง, ลายนูนดอกบัว (연꽃문), ข้อความ "한스타일 Hstyle" สีทอง
+- ซ้าย-ด้านหลัง: ถุงช้อปปิ้งสีครีมพร้อมสัญลักษณ์แทกึก (Taegeuk) สีทอง
+- ขวา-ด้านหลัง: กล่องเปิดเผยให้เห็นผ้าไหมซับในสีครีมพร้อมลายนกกระเรียนสีทอง
+แถวกลาง (จุดเด่นตรงกลาง):
+- ตรงกลางเป๊ะ: เสื้อเจอกอรี (저고리) ฮันบกผ้าไหมสีแดงเลือดหมูพร้อมงานปักลายดอกโบตั๋นสีทองบนผ้าไหมสีครีม, แขนเสื้อกางออกอย่างสมมาตร, คอเสื้อสีขาว (동정) มองเห็นได้
+แถวหน้า (จัดระยะห่างเท่ากัน):
+- ซ้าย: พัดโบราณ (부채) ลายดอกเหมย
+- กลาง-ซ้าย: กิ่งดอกเหมย
+- กลาง: ถุงนำโชคบกจูมอนี (복주머니) สีน้ำเงินรอยัลบลูพร้อมอักษร 福 สีทอง
+- กลาง-ขวา: ปิ่นปักผมบินยอ (비녀) สีทองวางบนหมอนอิงสีครีม
+- ขวา: กิ่งดอกเหมย
+แสง:
+- แสงส่องจากด้านบนแบบนุ่มนวลและกระจาย
+- แสงสว่างสม่ำเสมอครอบคลุมทุกมุมและขอบ
+- ไม่มีเงาที่พุ่งไปทางขอบเฟรม
+- ความสว่างสม่ำเสมอทั่วทั้งเฟรม
+กล้อง:
+- ถ่ายตรงหน้า, กล้องอยู่ตรงกลางอย่างสมบูรณ์แบบ
+- อัตราส่วนภาพ 4:5
+- จัดองค์ประกอบผลิตภัณฑ์โดยมีระยะขอบที่ปลอดภัยจากทุกด้าน
+- พื้นหลังครอบคลุมเต็มเฟรม
+สไตล์: ความหรูหราแบบบรรณาธิการที่สมดุล, มรดกเกาหลี, การถ่ายภาพผลิตภัณฑ์เชิงพาณิชย์
+ข้อความเชิงลบ: ขอบมืด (vignetting), มุมมืด, พื้นหลังไม่สม่ำเสมอ, ขอบภาพถูกตัด, แสงลดหลั่นเป็นเกรเดียนต์, ขอบฉากหลังที่มองเห็นได้, แสงไม่สม่ำเสมอที่ขอบ
+ลายเซ็นเขียนด้วยลายมืออย่างมีสไตล์ "Willy" ตัวอักษรสีทองขนาดเล็กที่มุมล่างขวา
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768717573973_la4jzd_G-3I-OnXgAAXBks.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - ภาพจำลองผลิตภัณฑ์ฮันบกเกาหลีสุดหรู (จัดวางแบบสมมาตร) - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Willy](https://x.com/jw660227)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/jw660227/status/2012485594723848458)
+- **เผยแพร่เมื่อ:** 17 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6472)**
+
+---
+
+### No. 112: ภาพหลักสำหรับอีคอมเมิร์ซ - ภาพถ่ายสแปลชกาแฟและช็อกโกแลตสไตล์ภาพยนตร์สุดอลังการ
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+JSON พร้อมรายละเอียดสูงสำหรับสร้างภาพแนวตั้งแบบภาพยนตร์สุดอลังการขององค์ประกอบกาแฟที่ลอยอยู่กลางอากาศ ออกแบบมาสำหรับการโฆษณาคาเฟ่ระดับพรีเมียม โดยระบุถึงเมล็ดกาแฟที่ร่วงหล่น ช็อกโกแลตบอนบอนที่ลอยอยู่ ลวดลายลาเต้อาร์ตที่หมุนวน และหยดนมกับเอสเพรสโซที่หยุดนิ่ง โดยใช้แสงสตูดิโอคอนทราสต์สูงที่น่าทึ่งและรายละเอียดการถ่ายภาพมาโครเพื่อความสมจริงขั้นสุด
+
+#### 📝 คำสั่ง
+
+```
+{
+  "composition": {
+    "orientation": "แนวตั้ง",
+    "style": "อัลตร้า-ซีเนมาติก",
+    "scene_type": "องค์ประกอบลอยอยู่กลางอากาศ",
+    "depth_of_field": "ระยะชัดตื้นแบบซีเนมาติก"
+  },
+  "subject": {
+    "main_elements": [
+      "เมล็ดกาแฟคั่วที่ร่วงหล่นเป็นชั้นๆ",
+      "ช็อกโกแลตบอนบอนลอยอยู่",
+      "ถ้วยกาแฟลอยอยู่กลางอากาศพร้อมลาเต้อาร์ตที่หมุนวน",
+      "นมที่กระเซ็นหยุดนิ่งกลางอากาศ",
+      "เอสเพรสโซที่กระเซ็นหยุดนิ่งกลางอากาศ",
+      "ผงกาแฟละเอียดฟุ้งกระจายในอากาศ"
+    ],
+    "motion_state": "ภาพถ่ายสแปลชแอคชั่นที่หยุดนิ่ง"
+  },
+  "color_palette": {
+    "primary_colors": [
+      "สีน้ำตาลกาแฟเข้มข้น",
+      "สีครีมอบอุ่น",
+      "สีดำเอสเพรสโซ"
+    ],
+    "background": "สีดำกำมะหยี่เข้ม"
+  },
+  "lighting": {
+    "type": "แสงสตูดิโอคอนทราสต์สูงแบบดราม่า",
+    "highlights": "แสงสะท้อนมันวาวบนของเหลว",
+    "shadows": "เงาแบบซีเนมาติกที่ลึก"
+  },
+  "texture_detail": {
+    "liquids": [
+      "นมกระเซ็นที่มันวาว",
+      "เอสเพรสโซกระเซ็นที่มันวาว",
+      "ฟองครีม่าที่มีรายละเอียดเล็กๆ"
+    ],
+    "solids": [
+      "เมล็ดกาแฟคั่วแบบด้าน",
+      "พื้นผิวช็อกโกแลตบอนบอนที่เรียบเนียน",
+      "ผงกาแฟละเอียดเป็นเม็ด"
+    ]
+  },
+  "photography_style": {
+    "genre": "โฆษณาคาเฟ่ระดับพรีเมียม",
+    "aesthetic": "ภาพถ่ายสแปลชสไตล์นิตยสาร",
+    "clarity": "คมชัดละเอียดพิเศษ"
+  },
+  "camera": {
+    "camera_model": "Nikon D850 (เสมือนจริง)",
+    "lens": "เลนส์มาโคร 105 มม.",
+    "aperture": "f/4.0",
+    "focus": "โฟกัสวัตถุคมชัดพร้อมฉากหลังเบลอ"
+  },
+  "render_quality": {
+    "detail_level": "ละเอียดพิเศษ",
+    "realism": "สมจริงราวกับภาพถ่าย",
+    "finish": "ผลงานเชิงพาณิชย์ระดับไฮเอนด์"
+  }
+}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768631177621_l8dp06_G-0YhclaQAEgsW-.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - ภาพถ่ายสแปลชกาแฟและช็อกโกแลตสไตล์ภาพยนตร์สุดอลังการ - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768631177668_8j4gck_G-0YhemaQAAlZOq.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - ภาพถ่ายสแปลชกาแฟและช็อกโกแลตสไตล์ภาพยนตร์สุดอลังการ - Image 2">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Sharon Riley](https://x.com/Just_sharon7)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Just_sharon7/status/2012291576119312710)
+- **เผยแพร่เมื่อ:** 16 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6319)**
+
+---
+
+### No. 113: ภาพหลักสำหรับอีคอมเมิร์ซ - คอลเลกชันช็อกโกแลตกูร์เมต์ ตาราง 2x2
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+พรอมต์แบบมีโครงสร้างสำหรับสร้างภาพคอลลาจแบบตาราง 2x2 ของภาพถ่ายอาหารระดับมืออาชีพความละเอียดสูงที่เน้นช็อกโกแลตกูร์เมต์ แต่ละช่องแสดงให้เห็นถึงแง่มุมที่แตกต่างกันของช็อกโกแลต (แท่ง, ทรัฟเฟิล, ฟองดู และกระบวนการผลิต) โดยระบุแสง (แสงสตูดิโอที่นุ่มนวลและกระจาย) และโทนสี (สีน้ำตาลเข้ม, สีแดงก่ำ) เพื่อสร้างอารมณ์ที่น่ารับประทานและเย้ายวน
+
+#### 📝 คำสั่ง
+
+```
+{
+  "image_metadata": {
+    "title": "คอลเลกชันช็อกโกแลตกูร์เมต์",
+    "layout": "ตารางสี่ช่อง (ภาพปะติด 2x2)",
+    "theme": "ศิลปะการทำอาหารและขนมหวาน",
+    "image_type": "ภาพถ่ายอาหารระดับมืออาชีพความละเอียดสูง"
+  },
+  "panels": [
+    {
+      "position": "top_left",
+      "subject": "ดาร์กช็อกโกแลตบาร์ทำมือ",
+      "details": {
+        "base": "ดาร์กช็อกโกแลตหนาสองแผ่น",
+        "toppings": ["อัลมอนด์เต็มเม็ด", "วอลนัทครึ่งซีก", "แครนเบอร์รี่อบแห้ง", "เม็ดมะม่วงหิมพานต์"],
+        "surface": "โต๊ะไม้เก่าแก่สไตล์ชนบท",
+        "composition": "ภาพโคลสอัพมุมเอียงเน้นพื้นผิว"
+      }
+    },
+    {
+      "position": "top_right",
+      "subject": "กล่องช็อกโกแลตทรัฟเฟิลรวมรส",
+      "details": {
+        "packaging": "กล่องของขวัญสีน้ำตาลเข้มหรูหราพร้อมฐานสีครีม",
+        "varieties": [
+          "ช็อกโกแลตนมลายเกลียว",
+          "ทรัฟเฟิลลายทางช็อกโกแลตขาว",
+          "ดาร์กช็อกโกแลตบอลคลุกผงโกโก้",
+          "สี่เหลี่ยมตกแต่งด้วยทองคำเปลว",
+          "พราลีนหน้าเฮเซลนัท"
+        ],
+        "quantity": "ชิ้นงานฝีมือ 12 ชิ้นวางในถ้วยกระดาษแต่ละชิ้น"
+      }
+    },
+    {
+      "position": "bottom_left",
+      "subject": "น้ำพุช็อกโกแลตฟองดู",
+      "details": {
+        "fountain": "น้ำพุสเตนเลสสตีลหลายชั้นพร้อมช็อกโกแลตนมละลายไหล",
+        "dipping_items": ["{argument name=\"dipping item 1\" default=\"สตรอว์เบอร์รีสีแดงสด\"}", "{argument name=\"dipping item 2\" default=\"มาร์ชเมลโลว์สีขาวและชมพูฟูฟ่อง\"}"],
+        "background": "พื้นหลังโบเก้ (เบลอ) แสดงขนมหวานอื่น ๆ",
+        "vibe": "งานเลี้ยงของหวานหรืองานบุฟเฟต์หรูหรา"
+      }
+    },
+    {
+      "position": "bottom_right",
+      "subject": "กระบวนการทำช็อกโกแลต",
+      "details": {
+        "person": "เชฟในชุดเครื่องแบบทำอาหารสีขาว",
+        "action": "เทช็อกโกแลตเหลวที่ผ่านการเทมเปอร์แล้วจากเหยือกโลหะลงในแม่พิมพ์โพลีคาร์บอเนตใส",
+        "equipment": ["แม่พิมพ์ช็อกโกแลต", "ชามผสม", "เคาน์เตอร์ครัวมืออาชีพ"],
+        "focus": "ความแม่นยำและฝีมือในการเทมเปอร์ช็อกโกแลต"
+      }
+    }
+  ],
+  "aesthetic_summary": {
+    "lighting": "แสงสตูดิโอที่นุ่มนวลและกระจายตัวเพื่อเพิ่มความโดดเด่นของพื้นผิวอาหาร",
+    "color_scheme": "สีน้ำตาลเข้ม, สีแดงเข้ม, สีขาวครีม และโทนสีไม้อบอุ่น",
+    "overall_mood": "หรูหรา, ซับซ้อน และน่ารับประทาน"
+  }
+}
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768631150315_8xogzk_G-y5TM2agAA8q6n.jpg" width="600" alt="ภาพหลักสำหรับอีคอมเมิร์ซ - คอลเลกชันช็อกโกแลตกูร์เมต์ ตาราง 2x2 - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Bahar azam](https://x.com/BaharAzamm561)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/BaharAzamm561/status/2012186879136035098)
+- **เผยแพร่เมื่อ:** 16 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6284)**
+
+---
+
+### No. 114: สินทรัพย์เกม - ขั้นตอนการทำงานสำหรับการถ่ายทอดสไตล์และการสร้างสตอรี่บอร์ด
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+นี่ไม่ใช่พรอมต์เดียว แต่เป็นคำอธิบายของเวิร์กโฟลว์แบบหลายขั้นตอนที่ใช้ Nano Banana Pro สำหรับการถ่ายโอนสไตล์และการสร้างสตอรี่บอร์ด ซึ่งต้องใช้ทั้งรูปภาพตัวละครและรูปภาพอ้างอิงสำหรับสไตล์ที่ต้องการ (ตัวละคร 'พองลม')
+
+#### 📝 คำสั่ง
+
+```
+ภาพตัวละครของฉันที่สมจริง + ภาพอ้างอิงของตัวละครที่ "พองลม"
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890736096_xfe39s_G_C2IC_XgAA2YbQ.jpg" width="600" alt="สินทรัพย์เกม - ขั้นตอนการทำงานสำหรับการถ่ายทอดสไตล์และการสร้างสตอรี่บอร์ด - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890736113_3oxikz_G_C2IDAWsAAyRJ2.jpg" width="600" alt="สินทรัพย์เกม - ขั้นตอนการทำงานสำหรับการถ่ายทอดสไตล์และการสร้างสตอรี่บอร์ด - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890736408_czx7hx_G_C2IDAWUAAhSiy.jpg" width="600" alt="สินทรัพย์เกม - ขั้นตอนการทำงานสำหรับการถ่ายทอดสไตล์และการสร้างสตอรี่บอร์ด - Image 3">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [proper](https://x.com/ProperPrompter)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/ProperPrompter/status/2013309729167089868)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6836)**
+
+---
+
+### No. 115: สินทรัพย์เกม - การถ่ายโอนสไตล์การเรนเดอร์วิดีโอเกมยุคต้นปี 2000
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+ข้อความแจ้งที่ออกแบบมาเพื่อเปลี่ยนรูปภาพที่กำหนดให้เป็นสุนทรียภาพของการเรนเดอร์วิดีโอเกมยุคต้นปี 2000 โดยเฉพาะอย่างยิ่งการเลียนแบบรูปลักษณ์ของการเรนเดอร์ด้วย Maya 4.0 โดยเน้นที่รูปทรงเรขาคณิตแบบ low-poly, พื้นผิวความละเอียดต่ำ และเอฟเฟกต์บรรยากาศ เช่น การทำให้วัตถุที่อยู่ไกลออกไปมีหมอกลง ในขณะที่หลีกเลี่ยงสไตล์ pixel art หรือ voxel อย่างชัดเจน
+
+#### 📝 คำสั่ง
+
+```
+Low poly, low res textures
+- วัตถุที่อยู่ไกลจะถูกลดความซับซ้อนและมีหมอกปกคลุม
+- หลีกเลี่ยงปัญหาที่อาจเกิดขึ้น เช่น pixel art และ voxels
+- อ้างอิงจากการเรนเดอร์ของ Maya 4.0
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890735407_gwm2z0_G_B_Z9fXAAAZLep.jpg" width="600" alt="สินทรัพย์เกม - การถ่ายโอนสไตล์การเรนเดอร์วิดีโอเกมยุคต้นปี 2000 - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890735785_lglk0f_G_B_hMaW8AAjgyt.jpg" width="600" alt="สินทรัพย์เกม - การถ่ายโอนสไตล์การเรนเดอร์วิดีโอเกมยุคต้นปี 2000 - Image 2">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [fofr](https://x.com/fofrAI)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/fofrAI/status/2013250137661817194)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6837)**
+
+---
+
+### No. 116: สินทรัพย์เกม - การสร้างแผ่นภาพตัวละครแบบหมุนรอบตัว
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+
+#### 📖 คำอธิบาย
+
+ข้อความแจ้งง่ายๆ ที่ใช้กับ Nano Banana Pro เพื่อสร้างแผ่นงานหมุนสามมุมมอง (ด้านหน้า ด้านข้าง ด้านหลัง) ของตัวละคร โดยอิงจากภาพต้นฉบับที่อัปโหลดซึ่งสร้างด้วย Stable Diffusion สิ่งนี้แสดงให้เห็นถึงวิธีการสร้างองค์ประกอบการออกแบบตัวละครได้อย่างรวดเร็ว
+
+#### 📝 คำสั่ง
+
+```
+โปรดสร้างชีทภาพสามมุมสำหรับเด็กผู้หญิงที่แนบมา
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890724152_s82h0m_G-_fDj1XYAAA2J-.jpg" width="600" alt="สินทรัพย์เกม - การสร้างแผ่นภาพตัวละครแบบหมุนรอบตัว - Image 1">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Kuchan](https://x.com/kuchan5963)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/kuchan5963/status/2013072871703429311)
+- **เผยแพร่เมื่อ:** 19 มกราคม 2569
+- **ภาษา:** ja
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6824)**
+
+---
+
+### No. 117: สินทรัพย์เกม - พรอมต์การเปลี่ยนตัวละครที่น่าทึ่ง
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 คำอธิบาย
+
+พรอมต์ Nano Banana Pro ที่ออกแบบมาเพื่อเปลี่ยนภาพถ่ายต้นฉบับให้เป็นตัวละคร 4 สไตล์ที่แตกต่างกัน โดยมีความสมจริงสูง รายละเอียดคมชัดพิเศษ ด้วยการใช้ภาพถ่ายมุมกว้างระยะใกล้ปานกลาง และมุมกล้องที่จัดจ้านและไดนามิก
+
+#### 📝 คำสั่ง
+
+```
+เปลี่ยนภาพต้นฉบับให้กลายเป็นตัวละคร 4 สไตล์ที่แตกต่างกันอย่างน่าทึ่ง สมจริง และมีรายละเอียดสูง โดยแต่ละภาพเป็นช็อตระยะใกล้ปานกลางแบบมุมกว้าง พร้อมมุมกล้องที่จัดวางอย่างสุดขีดและมีพลวัต โดยตัวละครจะอยู่ถัดจากเลนส์และดูใหญ่โต
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804342437_nu8lid_G-67I_KW0AA-y2h.jpg" width="600" alt="สินทรัพย์เกม - พรอมต์การเปลี่ยนตัวละครที่น่าทึ่ง - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804342494_29ks18_G-62zL4WAAEtkio.jpg" width="600" alt="สินทรัพย์เกม - พรอมต์การเปลี่ยนตัวละครที่น่าทึ่ง - Image 2">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [ANKIT PATEL 🇮🇳 | AI](https://x.com/Ankit_patel211)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/Ankit_patel211/status/2012751932407107585)
+- **เผยแพร่เมื่อ:** 18 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6688)**
+
+---
+
+### No. 118: สินทรัพย์เกม - ไดโอรามา 3 มิติแบบไอโซเมตริกของวัตถุในครัวเรือนที่กลายเป็นสถาปัตยกรรม
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+ข้อความแจ้งสำหรับการสร้างไดโอรามา 3 มิติแบบไอโซเมตริกที่ดูสะอาดตาและเรียบง่าย โดยที่วัตถุในครัวเรือนที่ระบุจะถูกเปลี่ยนให้เป็นโครงสร้างสถาปัตยกรรมขนาดเล็ก ข้อความนี้เน้นวัสดุที่สมจริง แสงไฟสตูดิโอที่นุ่มนวล และสไตล์โมเดลสถาปัตยกรรมขนาดจิ๋ว
+
+#### 📝 คำสั่ง
+
+```
+ภาพ 3 มิติไอโซเมตริกแบบไดโอรามาที่สะอาดตาและเรียบง่าย โดยเปลี่ยน {argument name="household object" default="HOUSEHOLD OBJECT"} ให้กลายเป็นโครงสร้างสถาปัตยกรรมขนาดเล็ก องค์ประกอบการใช้งานถูกปรับให้เป็นประตู หน้าต่าง และปริมาตร ใช้วัสดุที่สมจริง แสงไฟสตูดิโอที่นุ่มนวล ขอบโค้งมน สไตล์โมเดลสถาปัตยกรรมจิ๋ว พื้นหลังเป็นสีกลาง
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804300421_dnjx48_G-6zqv-XgAAiRfz.jpg" width="600" alt="สินทรัพย์เกม - ไดโอรามา 3 มิติแบบไอโซเมตริกของวัตถุในครัวเรือนที่กลายเป็นสถาปัตยกรรม - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804300228_vgyh8m_G-6zn0XaUAAJDSL.jpg" width="600" alt="สินทรัพย์เกม - ไดโอรามา 3 มิติแบบไอโซเมตริกของวัตถุในครัวเรือนที่กลายเป็นสถาปัตยกรรม - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804300310_bxodc0_G-6zoUpWwAA3YBF.jpg" width="600" alt="สินทรัพย์เกม - ไดโอรามา 3 มิติแบบไอโซเมตริกของวัตถุในครัวเรือนที่กลายเป็นสถาปัตยกรรม - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804301814_rfw4oq_G-6zsnAXwAAyVnh.jpg" width="600" alt="สินทรัพย์เกม - ไดโอรามา 3 มิติแบบไอโซเมตริกของวัตถุในครัวเรือนที่กลายเป็นสถาปัตยกรรม - Image 4">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Aleena Amir](https://x.com/aleenaamiir)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/aleenaamiir/status/2012743833902370831)
+- **เผยแพร่เมื่อ:** 18 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6636)**
+
+---
+
+### No. 119: สินทรัพย์เกม - การสร้างภาพประกอบห้องไอโซเมตริกตามแนวคิดตัวละคร
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+
+#### 📖 คำอธิบาย
+
+ข้อความแจ้งที่ใช้กับ Nano Banana Pro เพื่อสร้างภาพประกอบไอโซเมตริกของห้องที่สะท้อนบุคลิกเฉพาะของตัวละคร โดยไม่รวมตัวละครนั้นออกจากภาพอย่างชัดเจน
+
+#### 📝 คำสั่ง
+
+```
+โปรดอธิบายห้องของตัวละครนี้ในภาพประกอบไอโซเมตริกสมมุติ
+ไม่จำเป็นต้องมีภาพบุคคล
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804335672_ihlc7t_G-6jeQsXAAAjbhJ.jpg" width="600" alt="สินทรัพย์เกม - การสร้างภาพประกอบห้องไอโซเมตริกตามแนวคิดตัวละคร - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804335434_1znwwv_G-6jbd3XcAA1QBT.jpg" width="600" alt="สินทรัพย์เกม - การสร้างภาพประกอบห้องไอโซเมตริกตามแนวคิดตัวละคร - Image 2">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [十三不塔](https://x.com/shiisanpuutaa13)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/shiisanpuutaa13/status/2012729009126416430)
+- **เผยแพร่เมื่อ:** 18 มกราคม 2569
+- **ภาษา:** ja
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6680)**
+
+---
+
+### No. 120: สินทรัพย์เกม - พรอมต์พาโนรามาแบบ Equirectangular 360 องศา
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 คำอธิบาย
+
+ข้อความแจ้งทางเทคนิคขั้นสูงที่ออกแบบมาเพื่อสร้างภาพพาโนรามาแบบ Equirectangular 360 องศาที่ไร้รอยต่อ ซึ่งปรับให้เหมาะสมสำหรับแสงและองค์ประกอบที่สอดคล้องกันทั่วทั้งมุมมองทรงกลมทั้งหมด โดยระบุฉากทางประวัติศาสตร์และมีกฎเพื่อป้องกันสิ่งแปลกปลอมทางสายตา เช่น รอยต่อหรือเงาตามทิศทาง ทำให้เหมาะสำหรับสภาพแวดล้อมเสมือนจริง
+
+#### 📝 คำสั่ง
+
+```
+[SCENE] = {argument name="scene description" default="เมืองทรอย อนาโตเลีย ประมาณศตวรรษที่ 12 ก่อนคริสตกาล ช่วงเวลาหลังจากที่ม้าโทรจันถูกลากเข้าไปในกำแพงเมือง"}
+
+สร้างภาพพาโนรามาแบบ Equirectangular 360 องศา ในอัตราส่วนภาพ 21:9
+เรนเดอร์ฉากเป็นภาพพาโนรามาทรงกลมเต็มรูปแบบพร้อมการฉายภาพแบบ Equirectangular ที่ถูกต้อง
+กำหนดสภาพแวดล้อมทั้งหมดอย่างเคร่งครัดตาม [SCENE]
+วางกล้องไว้ที่กึ่งกลางของฉากพอดี โดยมีมุมมองคงที่
+ออกแบบสภาพแวดล้อมให้เป็นโลกต่อเนื่องเป็นวงกลม โดยไม่มีขอบซ้ายหรือขวา
+ตรวจสอบให้แน่ใจว่าขอบแนวนอนแรกและสุดท้ายเชื่อมต่อกันอย่างสมบูรณ์แบบ
+กระจายสถาปัตยกรรม ผู้คน และวัตถุอย่างสม่ำเสมอทั่วทั้งมุมมอง 360°
+ใช้แสง วัสดุ และพฤติกรรมทางกายภาพที่สมจริงเหมือนในโลกจริง
+รักษาความคมชัดทั่วทั้งภาพพาโนรามา
+ใช้แสงธรรมชาติในเวลากลางวันที่สม่ำเสมอ โดยไม่มีทิศทางแสงที่โดดเด่น
+ตรวจสอบให้แน่ใจว่าความเข้มของแสงและสีคงที่ทั่วทั้งภาพพาโนรามา 360°
+ถือว่าสภาพแวดล้อมได้รับแสงจากโดมท้องฟ้าที่กระจายแสงอย่างสม่ำเสมอ แทนที่จะเป็นแหล่งกำเนิดแสงดวงอาทิตย์ดวงเดียว
+ใช้เงาแบบ Global Shadows ที่นุ่มนวลซึ่งไม่เอื้อต่อทิศทางแนวนอนใดๆ
+หลีกเลี่ยงการไล่ระดับแสงแดดแบบมีทิศทางที่อาจทำให้เกิดความไม่ตรงกันของแสงตามรอยต่อ
+หลีกเลี่ยงองค์ประกอบที่ทันสมัย, UI overlays, เส้นขอบ, กรอบ, มุมมองที่ถูกครอบตัด, รูปแบบแฟนตาซี หรือรอยต่อพาโนรามาที่ขาด
+```
+
+#### 🖼️ รูปภาพที่สร้าง
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804204059_0knjxw_G-6FROjXwAAhlGv.jpg" width="600" alt="สินทรัพย์เกม - พรอมต์พาโนรามาแบบ Equirectangular 360 องศา - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804204223_htd648_G-6FhchXQAAg2v9.jpg" width="600" alt="สินทรัพย์เกม - พรอมต์พาโนรามาแบบ Equirectangular 360 องศา - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804204700_mp84c0_G-6FROdXEAA5Ebi.jpg" width="600" alt="สินทรัพย์เกม - พรอมต์พาโนรามาแบบ Equirectangular 360 องศา - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804205830_ybuinq_G-3jkdbWIAA-73-.jpg" width="600" alt="สินทรัพย์เกม - พรอมต์พาโนรามาแบบ Equirectangular 360 องศา - Image 4">
+</div>
+
+##### Image 5
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804205613_2j0lcg_G-3iiIrWsAEbmso.jpg" width="600" alt="สินทรัพย์เกม - พรอมต์พาโนรามาแบบ Equirectangular 360 องศา - Image 5">
+</div>
+
+#### 📌 รายละเอียด
+
+- **ผู้เขียน:** [Aimi Kōda](https://x.com/aimikoda)
+- **แหล่งที่มา:** [Twitter Post](https://x.com/aimikoda/status/2012694679628677523)
+- **เผยแพร่เมื่อ:** 18 มกราคม 2569
+- **ภาษา:** en
+
+**[👉 ลองเลย →](https://youmind.com/th-TH/nano-banana-pro-prompts?id=6509)**
+
+---
+
+---
+
+## 📚 มีคำสั่งเพิ่มเติม
+
+<div align="center">
+
+### 🎯 5898 คำสั่งเพิ่มเติมที่ไม่ได้แสดงที่นี่
+
+Due to GitHub's content length limitations, we can only display the first 120 regular prompts in this README.
+
+**[👉 ดูคำสั่งทั้งหมดในแกลเลอรีเว็บของเรา](https://youmind.com/th-TH/nano-banana-pro-prompts)**
+
+The gallery features:
+
+✨ เลย์เอาต์กริด Masonry ที่สวยงาม
+
+🔍 การค้นหาข้อความเต็มและตัวกรอง
+
+🌍 รองรับ 17 ภาษา
+
+📱 ประสบการณ์ที่เหมาะสำหรับมือถือ
+
+</div>
+
+---
+
+## 🤝 วิธีการมีส่วนร่วม
+
+เรายินดีต้อนรับการมีส่วนร่วม! คุณสามารถส่งคำสั่งผ่าน:
+
+### 🐛 GitHub Issue
+
+1. Click [**ส่งคำสั่งใหม่**](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/issues/new?template=submit-prompt.yml)
+2. กรอกแบบฟอร์มพร้อมรายละเอียดคำสั่งและรูปภาพ
+3. ส่งและรอการตรวจสอบจากทีม
+4. หากได้รับการอนุมัติ (เราจะเพิ่มป้ายกำกับ `approved`) มันจะซิงค์กับ CMS โดยอัตโนมัติ
+5. คำสั่งของคุณจะปรากฏใน README ภายใน 4 ชั่วโมง
+
+**หมายเหตุ:** เรารับเฉพาะการส่งผ่าน GitHub Issues เพื่อให้แน่ใจว่ามีการควบคุมคุณภาพ
+
+ดู [CONTRIBUTING.md](docs/CONTRIBUTING.md) สำหรับแนวทางโดยละเอียด
+
+---
+
+## 📄 ใบอนุญาต
+
+ได้รับอนุญาตภายใต้ [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+---
+
+## 🙏 กิตติกรรมประกาศ
+
+- [Payload CMS](https://payloadcms.com/)
+- [youmind.com](https://youmind.com)
+
+---
+
+## ⭐ ประวัติดาว
+
+[![Star History Chart](https://api.star-history.com/svg?repos=YouMind-OpenLab/awesome-nano-banana-pro-prompts&type=Date)](https://star-history.com/#YouMind-OpenLab/awesome-nano-banana-pro-prompts&Date)
+
+---
+
+<div align="center">
+
+**[🌐 ดูในแกลเลอรีเว็บ](https://youmind.com/th-TH/nano-banana-pro-prompts)** •
+**[📝 ส่งคำสั่ง](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/issues/new?template=submit-prompt.yml)** •
+**[⭐ ให้ดาวกับที่เก็บนี้](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts)**
+
+<sub>🤖 README นี้ถูกสร้างขึ้นโดยอัตโนมัติ อัปเดตล่าสุด: 2026-01-20T20:38:09.050Z</sub>
+
+</div>

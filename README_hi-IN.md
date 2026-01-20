@@ -1,0 +1,8540 @@
+
+# 🚀 शानदार Nano Banana Pro प्रॉम्पट्स
+
+[![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
+[![GitHub stars](https://img.shields.io/github/stars/YouMind-OpenLab/awesome-nano-banana-pro-prompts?style=social)](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+[![Update README](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/actions/workflows/update-readme.yml/badge.svg)](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/actions)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](docs/CONTRIBUTING.md)
+
+> 🎨 Google Nano Banana Pro के लिए रचनात्मक प्रॉम्पट्स का संग्रह
+
+> 💡 **Note**: यदि आप Gemini 3 प्रॉम्पट्स में रुचि रखते हैं, तो कृपया 50+ चयनित प्रॉम्पट्स के साथ हमारे अन्य रिपॉजिटरी को देखें: https://github.com/YouMind-OpenLab/awesome-gemini-3-prompts
+
+> ⚠️ **कॉपीराइट सूचना**: सभी प्रॉम्पट्स शैक्षिक उद्देश्यों के लिए समुदाय से एकत्र किए गए हैं। यदि आपको लगता है कि कोई सामग्री आपके अधिकारों का उल्लंघन करती है, तो कृपया [एक समस्या खोलें](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/issues/new?template=bug-report.yml) और हम इसे तुरंत हटा देंगे।
+
+---
+
+[![English](https://img.shields.io/badge/English-Click%20to%20View-lightgrey)](README.md) [![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Click%20to%20View-lightgrey)](README_zh.md) [![繁體中文](https://img.shields.io/badge/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-Click%20to%20View-lightgrey)](README_zh-TW.md) [![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-Click%20to%20View-lightgrey)](README_ja-JP.md) [![한국어](https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-Click%20to%20View-lightgrey)](README_ko-KR.md) [![ไทย](https://img.shields.io/badge/%E0%B9%84%E0%B8%97%E0%B8%A2-Click%20to%20View-lightgrey)](README_th-TH.md) [![Tiếng Việt](https://img.shields.io/badge/Ti%E1%BA%BFng%20Vi%E1%BB%87t-Click%20to%20View-lightgrey)](README_vi-VN.md) [![हिन्दी](https://img.shields.io/badge/%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80-Current-brightgreen)](README_hi-IN.md) [![Español](https://img.shields.io/badge/Espa%C3%B1ol-Click%20to%20View-lightgrey)](README_es-ES.md) [![Español (Latinoamérica)](https://img.shields.io/badge/Espa%C3%B1ol%20(Latinoam%C3%A9rica)-Click%20to%20View-lightgrey)](README_es-419.md) [![Deutsch](https://img.shields.io/badge/Deutsch-Click%20to%20View-lightgrey)](README_de-DE.md) [![Français](https://img.shields.io/badge/Fran%C3%A7ais-Click%20to%20View-lightgrey)](README_fr-FR.md) [![Italiano](https://img.shields.io/badge/Italiano-Click%20to%20View-lightgrey)](README_it-IT.md) [![Português (Brasil)](https://img.shields.io/badge/Portugu%C3%AAs%20(Brasil)-Click%20to%20View-lightgrey)](README_pt-BR.md) [![Português](https://img.shields.io/badge/Portugu%C3%AAs-Click%20to%20View-lightgrey)](README_pt-PT.md) [![Türkçe](https://img.shields.io/badge/T%C3%BCrk%C3%A7e-Click%20to%20View-lightgrey)](README_tr-TR.md)
+
+---
+
+## 🌐 वेब गैलरी में देखें
+
+<div align="center">
+
+![Cover](public/images/nano-banana-pro-prompts-cover-en.png)
+
+</div>
+
+**[👉 YouMind Nano Banana Pro गैलरी ब्राउज़ करें](https://youmind.com/hi-IN/nano-banana-pro-prompts)**
+
+हमारी गैलरी का उपयोग क्यों करें?
+
+| Feature | GitHub README | youmind.com गैलरी |
+|---------|--------------|---------------------|
+| 🎨 दृश्य लेआउट | रैखिक सूची | सुंदर Masonry ग्रिड |
+| 🔍 खोजें | केवल Ctrl+F | फ़िल्टर के साथ पूर्ण-पाठ खोज |
+| 🤖 AI एक-क्लिक जनरेशन | - | AI एक-क्लिक जनरेशन |
+| 📱 मोबाइल | बुनियादी | पूरी तरह से उत्तरदायी |
+| 🏷️ श्रेणियाँ | - | श्रेणी ब्राउज़िंग |
+
+
+### 🏷️ श्रेणी के अनुसार ब्राउज़ करें
+
+- **उपयोग के मामले**
+  - [प्रोफ़ाइल / अवतार](https://youmind.com/hi-IN/nano-banana-pro-prompts?categories=profile-avatar)
+  - [सोशल मीडिया पोस्ट](https://youmind.com/hi-IN/nano-banana-pro-prompts?categories=social-media-post)
+  - [इन्फोग्राफिक / शैक्षिक विज़ुअल](https://youmind.com/hi-IN/nano-banana-pro-prompts?categories=infographic-edu-visual)
+  - [YouTube थंबनेल](https://youmind.com/hi-IN/nano-banana-pro-prompts?categories=youtube-thumbnail)
+  - [कॉमिक / स्टोरीबोर्ड](https://youmind.com/hi-IN/nano-banana-pro-prompts?categories=comic-storyboard)
+  - [प्रोडक्ट मार्केटिंग](https://youmind.com/hi-IN/nano-banana-pro-prompts?categories=product-marketing)
+  - [ई-कॉमर्स मुख्य इमेज](https://youmind.com/hi-IN/nano-banana-pro-prompts?categories=ecommerce-main-image)
+  - [गेम एसेट](https://youmind.com/hi-IN/nano-banana-pro-prompts?categories=game-asset)
+  - [पोस्टर / फ़्लायर](https://youmind.com/hi-IN/nano-banana-pro-prompts?categories=poster-flyer)
+  - [ऐप / वेब डिज़ाइन](https://youmind.com/hi-IN/nano-banana-pro-prompts?categories=app-web-design)
+- **शैली**
+  - [फोटोग्राफी](https://youmind.com/hi-IN/nano-banana-pro-prompts?categories=photography)
+  - [सिनेमैटिक / फ़िल्म स्टिल](https://youmind.com/hi-IN/nano-banana-pro-prompts?categories=cinematic-film-still)
+  - [एनिमे / मंगा](https://youmind.com/hi-IN/nano-banana-pro-prompts?categories=anime-manga)
+  - [चित्रण](https://youmind.com/hi-IN/nano-banana-pro-prompts?categories=illustration)
+  - [स्केच / लाइन आर्ट](https://youmind.com/hi-IN/nano-banana-pro-prompts?categories=sketch-line-art)
+  - [कॉमिक / ग्राफिक नॉवेल](https://youmind.com/hi-IN/nano-banana-pro-prompts?categories=comic-graphic-novel)
+  - [3D रेंडर](https://youmind.com/hi-IN/nano-banana-pro-prompts?categories=3d-render)
+  - [चिबी / क्यू-स्टाइल](https://youmind.com/hi-IN/nano-banana-pro-prompts?categories=chibi-q-style)
+  - [आइसोमेट्रिक](https://youmind.com/hi-IN/nano-banana-pro-prompts?categories=isometric)
+  - [पिक्सेल आर्ट](https://youmind.com/hi-IN/nano-banana-pro-prompts?categories=pixel-art)
+  - [तैल चित्रकला](https://youmind.com/hi-IN/nano-banana-pro-prompts?categories=oil-painting)
+  - [वॉटरकलर](https://youmind.com/hi-IN/nano-banana-pro-prompts?categories=watercolor)
+  - [स्याही / चीनी शैली](https://youmind.com/hi-IN/nano-banana-pro-prompts?categories=ink-chinese-style)
+  - [रेट्रो / विंटेज](https://youmind.com/hi-IN/nano-banana-pro-prompts?categories=retro-vintage)
+  - [साइबरपंक / साइंस-फाई](https://youmind.com/hi-IN/nano-banana-pro-prompts?categories=cyberpunk-sci-fi)
+  - [मिनिमलिज़्म](https://youmind.com/hi-IN/nano-banana-pro-prompts?categories=minimalism)
+- **मुख्य सामग्री**
+  - [पोर्ट्रेट / सेल्फ़ी](https://youmind.com/hi-IN/nano-banana-pro-prompts?categories=portrait-selfie)
+  - [इन्फ्लुएंसर / मॉडल](https://youmind.com/hi-IN/nano-banana-pro-prompts?categories=influencer-model)
+  - [कैरेक्टर](https://youmind.com/hi-IN/nano-banana-pro-prompts?categories=character)
+  - [समूह / युगल](https://youmind.com/hi-IN/nano-banana-pro-prompts?categories=group-couple)
+  - [उत्पाद](https://youmind.com/hi-IN/nano-banana-pro-prompts?categories=product)
+  - [भोजन / पेय](https://youmind.com/hi-IN/nano-banana-pro-prompts?categories=food-drink)
+  - [फ़ैशन आइटम](https://youmind.com/hi-IN/nano-banana-pro-prompts?categories=fashion-item)
+  - [पशु / जीव](https://youmind.com/hi-IN/nano-banana-pro-prompts?categories=animal-creature)
+  - [वाहन](https://youmind.com/hi-IN/nano-banana-pro-prompts?categories=vehicle)
+  - [आर्किटेक्चर / इंटीरियर](https://youmind.com/hi-IN/nano-banana-pro-prompts?categories=architecture-interior)
+  - [लैंडस्केप / प्रकृति](https://youmind.com/hi-IN/nano-banana-pro-prompts?categories=landscape-nature)
+  - [शहर का नज़ारा / सड़क](https://youmind.com/hi-IN/nano-banana-pro-prompts?categories=cityscape-street)
+  - [आरेख / चार्ट](https://youmind.com/hi-IN/nano-banana-pro-prompts?categories=diagram-chart)
+  - [टेक्स्ट / टाइपोग्राफी](https://youmind.com/hi-IN/nano-banana-pro-prompts?categories=text-typography)
+  - [सार / पृष्ठभूमि](https://youmind.com/hi-IN/nano-banana-pro-prompts?categories=abstract-background)
+
+---
+
+## 📖 विषय सूची
+
+- [🌐 वेब गैलरी में देखें](#-view-in-web-gallery)
+- [🤔 Nano Banana Pro क्या है?](#-what-is-nano-banana-pro)
+- [📊 आंकड़े](#-statistics)
+- [🔥 विशेष प्रॉम्पट्स](#-featured-prompts)
+- [📋 सभी प्रॉम्पट्स](#-all-prompts)
+- [🤝 योगदान कैसे करें](#-how-to-contribute)
+- [📄 लाइसेंस](#-license)
+- [🙏 आभार](#-acknowledgements)
+- [⭐ स्टार इतिहास](#-star-history)
+
+---
+
+## 🤔 Nano Banana Pro क्या है?
+
+**Nano Banana Pro** Google का नवीनतम मल्टीमॉडल AI मॉडल है जिसमें निम्नलिखित विशेषताएं हैं:
+
+- 🎯 **मल्टीमॉडल समझ** - टेक्स्ट, छवियों और वीडियो को प्रोसेस करें
+- 🎨 **उच्च गुणवत्ता जनरेशन** - फोटोरियलिस्टिक से कलात्मक शैलियों तक
+- ⚡ **तेज़ पुनरावृत्ति** - त्वरित संपादन और विविधताएं
+- 🌈 **विविध शैलियां** - पिक्सेल आर्ट से तेल चित्रों तक
+- 🔧 **सटीक नियंत्रण** - विस्तृत रचना और प्रकाश व्यवस्था
+- 📐 **जटिल दृश्य** - मल्टी-ऑब्जेक्ट, मल्टी-कैरेक्टर रेंडरिंग
+
+📚 **अधिक जानें**: [Nano Banana Pro: 10 वास्तविक मामले](https://youmind.com/blog/nano-banana-pro-10-real-cases)
+
+### 🚀 Raycast एकीकरण
+
+कुछ प्रॉम्पट्स [Raycast Snippets](https://raycast.com/help/snippets) सिंटैक्स का उपयोग करके **गतिशील तर्क** का समर्थन करते हैं। 🚀 Raycast Friendly बैज देखें!
+
+**उदाहरण:**
+```
+A quote card with "{argument name="quote" default="Stay hungry, stay foolish"}"
+by {argument name="author" default="Steve Jobs"}
+```
+
+Raycast में उपयोग करते समय, आप त्वरित पुनरावृत्ति के लिए तर्कों को गतिशील रूप से प्रतिस्थापित कर सकते हैं!
+
+---
+
+## 📊 आंकड़े
+
+<div align="center">
+
+| मीट्रिक | गिनती |
+|--------|-------|
+| 📝 कुल प्रॉम्पट्स | **6018** |
+| ⭐ विशेष | **10** |
+| 🔄 अंतिम अपडेट | **मंगलवार, 20 जनवरी 2026 को 8:38:16 pm UTC बजे** |
+
+</div>
+
+---
+
+## 🔥 विशेष प्रॉम्पट्स
+
+> ⭐ असाधारण गुणवत्ता और रचनात्मकता के लिए हमारी टीम द्वारा हाथ से चुना गया
+
+### No. 1: पोर्ट्रेट और चीनी/अंग्रेजी अनुकूलन के साथ वाइड कोट कार्ड
+
+![Language-ZH](https://img.shields.io/badge/Language-ZH-blue)
+![Featured](https://img.shields.io/badge/⭐-Featured-gold)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+एक प्रसिद्ध व्यक्ति के चित्र वाली एक चौड़ी कोट कार्ड बनाने के लिए एक प्रॉम्प्ट, जिसमें भूरा बैकग्राउंड, हल्के-सुनहरे सेरिफ़ कोट टेक्स्ट और ऐसा लेआउट हो जहाँ टेक्स्ट दो-तिहाई और व्यक्ति एक-तिहाई जगह घेरे। कोट टेक्स्ट और लेखक को पुन: उपयोग के लिए पैरामीटराइज़ किया गया है।
+
+#### 📝 प्रॉम्पट
+
+```
+एक प्रसिद्ध व्यक्ति की एक चौड़ी उद्धरण कार्ड, जिसमें भूरे रंग की पृष्ठभूमि और उद्धरण के लिए हल्के-सुनहरे सेरिफ़ फ़ॉन्ट का उपयोग किया गया है: “{argument name="famous_quote" default="Stay Hungry, Stay Foolish"}” और छोटे अक्षरों में: “—{argument name="author" default="Steve Jobs"}।” टेक्स्ट से पहले एक बड़ा, सूक्ष्म उद्धरण चिह्न है। व्यक्ति का चित्र बाईं ओर है, टेक्स्ट दाईं ओर है। टेक्स्ट छवि का दो-तिहाई और चित्र एक-तिहाई भाग घेरता है, जिसमें चित्र पर थोड़ा ग्रेडिएंट ट्रांज़िशन प्रभाव है।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1763886933714_5zqn1e_G6QBjQHbgAE3Yt_.jpg" width="700" alt="पोर्ट्रेट और चीनी/अंग्रेजी अनुकूलन के साथ वाइड कोट कार्ड - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1763886938314_wbcfc7_G6QBiiracAInQ8z.jpg" width="700" alt="पोर्ट्रेट और चीनी/अंग्रेजी अनुकूलन के साथ वाइड कोट कार्ड - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1763886941069_1d9ace_G6QBii_acAIRxKd.jpg" width="700" alt="पोर्ट्रेट और चीनी/अंग्रेजी अनुकूलन के साथ वाइड कोट कार्ड - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1763886946388_nwahev_G6QBikOaEAAmYkO.jpg" width="700" alt="पोर्ट्रेट और चीनी/अंग्रेजी अनुकूलन के साथ वाइड कोट कार्ड - Image 4">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Nicolechan](https://x.com/stark_nico99)
+- **स्रोत:** [Twitter Post](https://x.com/stark_nico99/status/1991718646570426763)
+- **प्रकाशित:** 21 नवंबर 2025
+- **भाषाएं:** zh
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=151)**
+
+---
+
+### No. 2: फोटो से हाथ से बनाई गई शैली वाली हेडर इमेज प्रॉम्प्ट
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+![Featured](https://img.shields.io/badge/⭐-Featured-gold)
+
+#### 📖 विवरण
+
+Nano Banana Pro का परिचय देते हुए एक व्यक्ति की हाथ से बनी शैली वाली हेडर इमेज के लिए प्रॉम्प्ट
+
+#### 📝 प्रॉम्पट
+
+```
+अपलोड किए गए व्यक्ति को पूरी तरह से फिर से बनाएं।
+इसे एक नोट लेख के लिए हेडर इमेज बनाएं, जहाँ वह व्यक्ति "Nano Banana Pro" का परिचय दे रहा हो।
+आस्पेक्ट रेश्यो: हॉरिजॉन्टल 16:9।
+शैली और रंग: सरल, हाथ से बनाया गया स्टाइल, इटैलिक, नीले और हरे रंग के ग्रेडिएंट के साथ।
+शीर्षक पाठ: "Google के नए AI 'Nano Banana Pro' की गहन व्याख्या"।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1763885651870_4szbai_G6VZiROagAAqsIh.jpg" width="700" alt="फोटो से हाथ से बनाई गई शैली वाली हेडर इमेज प्रॉम्प्ट - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1763885654537_qf6h9o_G6VZiRWaIAA_9x5.jpg" width="700" alt="फोटो से हाथ से बनाई गई शैली वाली हेडर इमेज प्रॉम्प्ट - Image 2">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [セミナー講師専門AIコンシェルジュ｜工藤 晶](https://x.com/akirakudo_ai)
+- **स्रोत:** [Twitter Post](https://x.com/akirakudo_ai/status/1992096860765561190)
+- **प्रकाशित:** 22 नवंबर 2025
+- **भाषाएं:** ja
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=498)**
+
+---
+
+### No. 3: जर्मनी का वॉटरकलर मानचित्र, जिसमें राज्यों के नाम अंकित हैं
+
+![Language-DE](https://img.shields.io/badge/Language-DE-blue)
+![Featured](https://img.shields.io/badge/⭐-Featured-gold)
+
+#### 📖 विवरण
+
+जर्मनी का वॉटरकलर-शैली का नक्शा बनाने के लिए एक जर्मन प्रॉम्प्ट, जिसमें सभी संघीय राज्यों को बॉलपॉइंट पेन से लेबल किया गया है, जो शैक्षिक या इन्फोग्राफिक-शैली के नक्शों के लिए उपयोगी है।
+
+#### 📝 प्रॉम्पट
+
+```
+वॉटरकलर शैली में जर्मनी का एक नक्शा बनाएं, जिस पर सभी संघीय राज्यों को बॉलपॉइंट पेन से लेबल किया गया हो।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1763886061720_fzgqaq_G6RIeSZXgAA7cOf.jpg" width="700" alt="जर्मनी का वॉटरकलर मानचित्र, जिसमें राज्यों के नाम अंकित हैं - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Florian Gallwitz](https://x.com/FlorianGallwitz)
+- **स्रोत:** [Twitter Post](https://x.com/FlorianGallwitz/status/1991796624646091091)
+- **प्रकाशित:** 21 नवंबर 2025
+- **भाषाएं:** de
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=380)**
+
+---
+
+### No. 4: नव वर्ष दिवस विशेष: 2026 के आशीर्वाद के लिए चार-पैनल पहेली
+
+![Language-ZH](https://img.shields.io/badge/Language-ZH-blue)
+![Featured](https://img.shields.io/badge/⭐-Featured-gold)
+
+#### 📖 विवरण
+
+नैनो बनाना प्रो (Nano Banana Pro) के लिए एक विस्तृत मल्टी-पैनल प्रॉम्प्ट, जिसमें 2x2 ग्रिड वाला एक फोटो कोलाज बनाया गया है। इसमें एक अकेली महिला पात्र चार अलग-अलग पोशाकों और सेटिंग्स में एक पहेली जोड़ रही है, जिसके केंद्र में '2026 न्यू ईयर'स डे हैप्पी' लिखा हुआ है। प्रॉम्प्ट में चेहरे की विशेषताओं, कपड़ों के विवरण, पृष्ठभूमि के तत्वों और फैशन मैगज़ीन शैली के लिए फोटोग्राफिक मापदंडों को सटीक रूप से बनाए रखने का उल्लेख है।
+
+#### 📝 प्रॉम्पट
+
+```
+[मुख्य: चेहरे की सटीक विशेषताओं को बनाए रखें, मूल चेहरे की संरचना को बरकरार रखें, छवि में पात्र अपलोड की गई संदर्भ छवि के साथ पूरी तरह से सुसंगत होना चाहिए] हाई-एंड फोटो स्टूडियो 2x2 ग्रिड फोटो। ऊपर-बायां पैनल (नेवी ब्लू बैकग्राउंड): पात्र नेवी ब्लू यूनिफॉर्म-स्टाइल ड्रेस पहने हुए है, जो सुनहरे बटनों से सजी है, नीली बेरेट और मोतियों की बालियों के साथ विंटेज कर्ल। वह दोनों हाथों से एक बड़ा पहेली का टुकड़ा (ऊपर-बायां टुकड़ा, जिस पर "20" नंबर लिखा है) पकड़े हुए है, उसे फ्रेम के केंद्र की ओर ले जा रही है। उसकी आँखें केंद्रीय पहेली क्षेत्र पर केंद्रित हैं, उसका भाव गंभीर है, हल्की मुस्कान के साथ। बैकग्राउंड में नेवी स्ट्राइप्स, एक एंकर और "Set Sail for the New Year" टेक्स्ट है। ऊपर-दायां पैनल (चेरी ब्लॉसम पिंक बैकग्राउंड): वही महिला गुलाबी लेस वाली ड्रेस, मोतियों का हार, गुलाबी गुलाब के हेयरपिन और क्रिस्टल बालियों के साथ राजकुमारी हेयरस्टाइल पहने हुए है। वह दोनों हाथों से ऊपर-दायां पहेली का टुकड़ा (जिस पर "26" नंबर लिखा है) पकड़े हुए है, उसे केंद्र की ओर ले जा रही है ताकि वह ऊपर-बाएं टुकड़े से जुड़ सके। उसकी आँखें पहेली के जोड़ पर टिकी हैं, उसका भाव केंद्रित और आशावान है, और उसका शरीर आगे की ओर झुका हुआ है। बैकग्राउंड में गुलाबी चेरी ब्लॉसम, "Beautiful Encounter" टेक्स्ट, तितलियाँ और पंखुड़ियाँ हैं। नीचे-बायां पैनल (मिंट ग्रीन बैकग्राउंड): वही महिला मिंट ग्रीन कॉटन और लिनन की ड्रेस पहने हुए है, कलात्मक शैली में, प्राकृतिक लंबे बाल, हरे रंग का हेयरबैंड और लकड़ी की बालियाँ। वह दोनों हाथों से नीचे-बायां पहेली का टुकड़ा (जिस पर "New Year's Day" टेक्स्ट लिखा है) पकड़े हुए है, उसे ऊपर की ओर ले जा रही है ताकि वह ऊपर-बाएं टुकड़े से जुड़ सके। उसकी आँखें पहेली पर टिकी हैं, उसका भाव गंभीर है, और उसके होंठ हल्के से कसे हुए हैं। बैकग्राउंड में हरे पौधे, "Hope Grows" टेक्स्ट, नए अंकुर और पत्तियाँ हैं। नीचे-दायां पैनल (लेमन येलो बैकग्राउंड): वही महिला सूरजमुखी के पैटर्न वाली पीली ड्रेस, पीले धनुष के साथ चोटी पहने हुए है। वह अंतिम नीचे-दाएं पहेली के टुकड़े (जिस पर "Happy" टेक्स्ट लिखा है) को अंदर धकेलती है ताकि पहेली पूरी हो सके। चारों टुकड़े फ्रेम के केंद्र में "2026 New Year's Day Happy" का पूरा पैटर्न बनाते हैं। वह अपना सिर पीछे की ओर झुकाती है, पूरी हुई पहेली को देखती है, उसका चेहरा एक सफल, आनंदमय मुस्कान के साथ चमक रहा है। फ्रेम के केंद्र में सुनहरी रोशनी और कंफ़ेटी फूट रहे हैं। बैकग्राउंड में एक पीला सूरज, "Complete Success" टेक्स्ट, स्माइली चेहरे और सूरजमुखी हैं। पहेली के टुकड़े चारों कोनों से केंद्र की ओर अभिसरित होकर एक पूरी तस्वीर बनाते हैं। स्पष्ट मेकअप, चमकदार रिंग लाइट, 85mm लेंस, f/1.8 अपर्चर, पहेली इंटरैक्शन के साथ चार-पैनल संरचना, फैशन मैगज़ीन शैली।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1767455034932_ivuvu0_G9V-MszakAEAIBw.jpg" width="700" alt="नव वर्ष दिवस विशेष: 2026 के आशीर्वाद के लिए चार-पैनल पहेली - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [松果先森](https://x.com/songguoxiansen)
+- **स्रोत:** [Twitter Post](https://x.com/songguoxiansen/status/2005822648027091031)
+- **प्रकाशित:** 30 दिसंबर 2025
+- **भाषाएं:** zh
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=4031)**
+
+---
+
+### No. 5: किसी आविष्कार के लिए विंटेज पेटेंट दस्तावेज़
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Featured](https://img.shields.io/badge/⭐-Featured-gold)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+एक प्रॉम्प्ट जिसे 1800 के दशक के अंत के एक विंटेज संयुक्त राज्य अमेरिका के पेटेंट दस्तावेज़ की छवि बनाने के लिए डिज़ाइन किया गया है। यह सटीक तकनीकी चित्र, हस्तलिखित एनोटेशन, पुरानी कागज़ की बनावट, फॉक्सिंग के दाग, एक उभरी हुई मुहर और एक मोम की मुहर जैसे विवरण निर्दिष्ट करता है, जो इसे ऐतिहासिक या पुरालेखीय सौंदर्यशास्त्र के लिए आदर्श बनाता है।
+
+#### 📝 प्रॉम्पट
+
+```
+{argument name="invention" default="आविष्कार"} के लिए एक विंटेज पेटेंट दस्तावेज़, जो 1800 के दशक के अंत में संयुक्त राज्य अमेरिका के पेटेंट कार्यालय की फाइलिंग के बाद तैयार किया गया है। पृष्ठ में संख्यात्मक कॉलआउट (चित्र 1, चित्र 2, चित्र 3) के साथ सटीक तकनीकी चित्र हैं जो सामने, किनारे और विस्तृत दृश्यों को दर्शाते हैं। फाउंटेन-पेन स्याही में हस्तलिखित एनोटेशन तंत्र का वर्णन करते हैं। कागज़ पुराने हाथीदांत रंग का है जिसमें फॉक्सिंग के दाग और हल्के मोड़ के निशान हैं। कोने में एक आधिकारिक उभरी हुई मुहर और लाल मोम की मुहर दिखाई देती है। नीचे एक हस्त-हस्ताक्षरित आविष्कारक का नाम और तारीख दिखाई देती है। पूरी छवि एक बरामद पुरालेख दस्तावेज़ जैसी लगती है—आधिकारिक, ऐतिहासिक और थोड़ी रहस्यमय।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1766940094520_1mg5pd_G8_m2ZVWEAAMG7y.jpg" width="700" alt="किसी आविष्कार के लिए विंटेज पेटेंट दस्तावेज़ - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1766940095035_8t8iil_G8_mW4FWwAEwERE.jpg" width="700" alt="किसी आविष्कार के लिए विंटेज पेटेंट दस्तावेज़ - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1766940095188_kt8ksq_G8_m_7hWoAAw19u.jpg" width="700" alt="किसी आविष्कार के लिए विंटेज पेटेंट दस्तावेज़ - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1766940096864_fhv4oo_G8_nePrXUAAHvgn.jpg" width="700" alt="किसी आविष्कार के लिए विंटेज पेटेंट दस्तावेज़ - Image 4">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Alexandra Aisling](https://x.com/AllaAisling)
+- **स्रोत:** [Twitter Post](https://x.com/AllaAisling/status/2004212035333365763)
+- **प्रकाशित:** 25 दिसंबर 2025
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=3438)**
+
+---
+
+### No. 6: चॉकबोर्ड-शैली में AI समाचार सारांश
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+![Featured](https://img.shields.io/badge/⭐-Featured-gold)
+
+#### 📖 विवरण
+
+AI समाचार सामग्री को हाथ से बने, शिक्षक-शैली के चॉकबोर्ड आरेख में स्पष्टीकरण के साथ बदलने के लिए एक जापानी प्रॉम्प्ट।
+
+#### 📝 प्रॉम्पट
+
+```
+निम्नलिखित सामग्री का उपयोग करके, समाचारों को चॉकबोर्ड-शैली, हस्तलिखित रूप में सारांशित करें, और इसे आरेखों और आसानी से समझ में आने वाली अभिव्यक्तियों के साथ तोड़ें, जैसे कि किसी शिक्षक ने इसे लिखा हो।
+—-
+ग्रोक (Grok) से खोज परिणाम
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1763885620059_vzaj75_G6WfVvIbAAEgvYg.jpg" width="700" alt="चॉकबोर्ड-शैली में AI समाचार सारांश - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1763885622901_pk1vka_G6P2CkracAINIfP.jpg" width="700" alt="चॉकबोर्ड-शैली में AI समाचार सारांश - Image 2">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [ひでもん | AI開発@ニュース発信](https://x.com/okknews)
+- **स्रोत:** [Twitter Post](https://x.com/okknews/status/1992173611520868372)
+- **प्रकाशित:** 22 नवंबर 2025
+- **भाषाएं:** ja
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=509)**
+
+---
+
+### No. 7: एआई एजेंट डेवलपमेंट 'स्वैम्प' डायग्राम प्रॉम्प्ट
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+![Featured](https://img.shields.io/badge/⭐-Featured-gold)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+AI एजेंट डेवलपमेंट में फंसे रहने के चक्रीय स्वरूप को दर्शाने वाले 'स्वैम्प' डायग्राम (एक लोकप्रिय इंटरनेट मीम फॉर्मेट) को जनरेट करने के लिए नैनो बनाना प्रो (Nano Banana Pro) के लिए एक विस्तृत JSON-आधारित प्रॉम्प्ट। प्रॉम्प्ट डायग्राम की संरचना, शैली (सरल, प्यारा संपादकीय), लेआउट (सीधा इंट्रो ट्रैक जो दक्षिणावर्त लूप में जाता है), और पात्रों, दृश्यों और संवाद/विचार शब्दों के साथ विशिष्ट नोड्स को परिभाषित करता है।
+
+#### 📝 प्रॉम्पट
+
+```
+diagram:
+  title: "{argument name="diagram title" default="जेनरेटिव एआई एजेंट डेवलपमेंट के दलदल का चक्र"}"
+  style:
+    character: "simple_editorial_cute"
+    tone: "light_like_original"
+    line: "soft_round"
+    shading: "flat_minimal"
+    palette: "muted_editorial"
+    background: "light_beige_or_white"
+
+  rule:
+    first_character_only: "केवल पहला व्यक्ति अलग है"
+    others_same_character: "बाकी सभी एक ही व्यक्ति हैं"
+    anxiety_requires_tech_terms: true
+    dialogue_tone: "मूल आरेख के छोटे, हल्के वाक्यांशों को बनाए रखें"
+
+layout:
+  intro_track: "ऊपरी भाग एक सीधी रेखा (बाएं से दाएं) है, फिर लूप में शामिल होने के लिए नीचे गिरता है"
+  loop_track: "एक लूप (रिंग) के रूप में व्यवस्थित, जिसमें तीर परिधि के साथ दक्षिणावर्त घूमते हैं"
+
+nodes:
+  # ===== Upper Section: Straight Introduction =====
+  - id: A
+    zone: "intro"
+    position: "upper_left"
+    actor: "अलग व्यक्ति (सीनियर इंजीनियर)"
+    visual: "लैपटॉप की ओर इशारा करते हुए"
+    item: "एआई एजेंट डेमो स्क्रीन"
+    says: "यह आपको खुश कर देगा।"
+    arrow_to: { id: B, shape: "straight", direction: "right" }
+
+  - id: B
+    zone: "intro"
+    position: "upper_center"
+    actor: "नायक (वही व्यक्ति)"
+    visual: "हल्के से हाथ हिलाते हुए"
+    says: "यहां तक कि एक साधारण एजेंट भी..."
+    arrow_to: { id: C, shape: "straight", direction: "right" }
+
+  - id: C
+    zone: "intro"
+    position: "upper_right"
+    actor: "नायक (वही व्यक्ति)"
+    visual: "नमूना कोड निष्पादित करते हुए"
+    item: "LangChain / CrewAI सैंपल"
+    arrow_to: { id: D, shape: "straight", direction: "down" }
+
+  # ===== D: Awakening Point =====
+  - id: D
+    zone: "connector"
+    position: "right_outer_before_loop"
+    actor: "नायक (वही व्यक्ति)"
+    visual:
+      face: "आँखें खुली हुई (प्यारी)"
+      effect: "प्रेरणा रेखा की छोटी चमक"
+      posture: "आगे की ओर झुका हुआ"
+    state: "जागृति"
+    says: "एजेंट, यह तो पागलपन है..."
+    micro_text: "(यहां जागता है)"
+    arrow_to:
+      id: E
+      shape: "gentle_curve"
+      direction: "down_into_ring"
+
+  # ===== Loop Start (Must rotate from here) =====
+  - id: E
+    zone: "loop"
+    position: "loop_right_upper"
+    actor: "नायक (वही व्यक्ति)"
+    visual: "हाथों में सिर पकड़े हुए (प्यारा)"
+    state: "चिंता/परेशानी शुरू होती है"
+    says: "परेशान"
+    thought_terms:
+      - "Prompt Design"
+      - "Tool Selection"
+      - "Memory Design"
+    thought_text: "यह इरादे के अनुसार काम नहीं कर रहा है..."
+    arrow_to: { id: F, shape: "curved_along_ring", direction: "clockwise" }
+
+  - id: F
+    zone: "loop"
+    position: "loop_right_lower"
+    actor: "नायक (वही व्यक्ति)"
+    visual: "कोड और लॉग से घिरा हुआ"
+    state: "परेशानी घर कर जाती है"
+    says: "परेशानी की स्थिति में"
+    callout: "लूप! भगोड़ा! मतिभ्रम!"
+    thought_terms:
+      - "RAG"
+      - "Function Calling"
+      - "Tool-Use"
+    arrow_to: { id: G, shape: "curved_along_ring", direction: "clockwise" }
+
+  - id: G
+    zone: "loop"
+    position: "loop_bottom"
+    actor: "नायक (वही व्यक्ति)"
+    visual: "स्टिकर नोट्स और आरेखों से ढका हुआ"
+    says: "शरीर धीरे-धीरे सहनशीलता विकसित करता है, और उपयोग बढ़ता है।"
+    items:
+      - "एजेंट आर्किटेक्चर डायग्राम"
+      - "भूमिका असाइनमेंट मेमो"
+      - "स्टेट ट्रांजिशन फ्लो"
+    arrow_to: { id: H, shape: "curved_along_ring", direction: "clockwise" }
+
+  - id: H
+    zone: "loop"
+    position: "loop_left_lower"
+    actor: "नायक (वही व्यक्ति)"
+    visual: "अच्छी तरह से काम करता है, छोटी मुट्ठी बांधता है"
+    state: "अस्थायी संतुष्टि"
+    says: "इच्छा अस्थायी रूप से संतुष्ट होती है"
+    arrow_to: { id: I, shape: "curved_along_ring", direction: "clockwise" }
+
+  - id: I
+    zone: "loop"
+    position: "loop_left_upper"
+    actor: "नायक (वही व्यक्ति)"
+    visual: "फिर से सोच रहा है"
+    state: "जुनून/विचार का कब्जा"
+    says: "एजेंट के बारे में सोच रहा है"
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1766667407596_i77nzi_G8ybmHWagAUO-CF.jpg" width="700" alt="एआई एजेंट डेवलपमेंट 'स्वैम्प' डायग्राम प्रॉम्प्ट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Studio Veco|日本一ダサい画像を生成する人](https://x.com/studio_veco)
+- **स्रोत:** [Twitter Post](https://x.com/studio_veco/status/2003147059298443496)
+- **प्रकाशित:** 22 दिसंबर 2025
+- **भाषाएं:** ja
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=3132)**
+
+---
+
+### No. 8: किर्बी के बुलबुले उड़ाने वाली ड्रीम डायरी
+
+![Language-ZH](https://img.shields.io/badge/Language-ZH-blue)
+![Featured](https://img.shields.io/badge/⭐-Featured-gold)
+
+#### 📖 विवरण
+
+एक तारे पर सो रहे गुलाबी किर्बी के एक स्वप्निल डायरी-शैली के चित्रण के लिए एक प्यारा प्रॉम्प्ट, जो पेस्टल बादलों और कैंडी के बीच इंद्रधनुषी बुलबुले उड़ा रहा है।
+
+#### 📝 प्रॉम्पट
+
+```
+ड्रीम डायरी। एक गुलाबी किर्बी एक तारे पर सो रहा है, जिसके मुँह से इंद्रधनुषी रंग के बुलबुले निकल रहे हैं। नरम मैकरॉन कलर पैलेट, बादल और कैंडी स्टिकर, चमकीले क्रेयॉन जैसे विवरण, स्वप्निल और प्यारा।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1763886710060_ndpy3q_G6RHoGna4AArBDN.jpg" width="700" alt="किर्बी के बुलबुले उड़ाने वाली ड्रीम डायरी - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [松果先森](https://x.com/songguoxiansen)
+- **स्रोत:** [Twitter Post](https://x.com/songguoxiansen/status/1991795708308189668)
+- **प्रकाशित:** 21 नवंबर 2025
+- **भाषाएं:** zh
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=217)**
+
+---
+
+### No. 9: विस्तृत मिरर-सेल्फी ओटाकू कमरे का दृश्य
+
+![Language-ZH](https://img.shields.io/badge/Language-ZH-blue)
+![Featured](https://img.shields.io/badge/⭐-Featured-gold)
+
+#### 📖 विवरण
+
+एक बहुत ही विस्तृत नैनो बनाना प्रॉम्प्ट जिसमें नीले रंग के ओटाकू कंप्यूटर कॉर्नर में एक महिला की मिरर सेल्फी का वर्णन किया गया है, जिसमें कैरेक्टर, वातावरण, लाइटिंग, कैमरा और नेगेटिव प्रॉम्प्ट के लिए पूर्ण स्पेसिफिकेशन्स दिए गए हैं।
+
+#### 📝 प्रॉम्पट
+
+```
+### दृश्य
+ओटाकू-शैली के कंप्यूटर कॉर्नर में मिरर सेल्फी, नीले रंग का टोन।
+
+### विषय
+* लिंग अभिव्यक्ति: महिला
+* आयु: लगभग 25
+* जातीयता: पूर्वी एशियाई
+* शारीरिक बनावट: पतली, सुडौल कमर के साथ; प्राकृतिक शारीरिक अनुपात
+* त्वचा का रंग: हल्का तटस्थ रंग
+* केश विन्यास:
+    * लंबाई: कमर तक लंबे बाल
+    * शैली: सीधे, हल्के घुंघराले सिरे
+    * रंग: मध्यम भूरा
+* मुद्रा:
+    * स्थिति: हल्की कॉन्ट्रापोस्टो मुद्रा में खड़ी
+    * दाहिना हाथ: अपने चेहरे के सामने एक स्मार्टफोन पकड़े हुए (पहचान छिपी हुई)
+    * बायां हाथ: धड़ के साथ स्वाभाविक रूप से नीचे लटका हुआ
+    * धड़: शरीर थोड़ा पीछे की ओर झुका हुआ; कमर और पेट खुला हुआ
+* कपड़े:
+    * टॉप: हल्का नीला क्रॉप किया हुआ निट कार्डिगन, ऊपर के दो बटन लगे हुए; एक नीली फ्रेंच-शैली की ब्रा हल्की-सी दिखाई दे रही है
+    * बॉटम: डेनिम अल्ट्रा-शॉर्ट्स, कूल्हों के दोनों ओर नीले साटन रिबन का धनुष
+    * मोज़े: नीले और सफेद क्षैतिज धारीदार घुटने तक के मोज़े
+    * एक्सेसरी: एक नीला प्यारा शुभंकर फोन केस
+
+### वातावरण
+* विवरण: दीवार पर लगे शीशे से दिख रहा बेडरूम का कंप्यूटर कॉर्नर
+* साज-सामान:
+    * सफेद डेस्क
+    * एक मॉनिटर जिस पर हल्का नीला वॉलपेपर दिख रहा है (कोई पठनीय टेक्स्ट नहीं)
+    * नीले डेस्क मैट पर सफेद कीकैप वाला मैकेनिकल कीबोर्ड
+    * एक छोटे नीले माउस पैड पर माउस
+    * दाहिनी ओर नीली केस लाइटिंग वाला पीसी टावर
+    * पीसी टावर पर या उसके पास तीन एनीमे फिगर्स
+    * दीवार पर एक शिवालय का पोस्टर
+    * नीले रंग के एक्सेंट वाला बिल्ली के आकार का डेस्क लैंप
+    * पानी का एक पारदर्शी गिलास
+    * खिड़की के पास एक लंबा हरा पत्तीदार पौधा (फ्रेम के बाईं ओर)
+* रंग प्रतिस्थापन: सभी मूल रूप से गुलाबी तत्वों (कपड़े और कमरे की सजावट) को नीले रंगों (बेबी ब्लू से स्काई ब्लू/पेरीविंकल ब्लू) से बदलें।
+
+### प्रकाश व्यवस्था
+* प्रकाश स्रोत: कैमरे के बाईं ओर एक बड़ी खिड़की से, पतले पर्दों के माध्यम से आने वाली दिन की रोशनी
+* प्रकाश की गुणवत्ता: नरम, फैला हुआ प्रकाश
+* व्हाइट बैलेंस (K): 5200
+
+### कैमरा
+* मोड: शीशे के माध्यम से स्मार्टफोन के रियर कैमरे से शूटिंग (कोई पोर्ट्रेट/बोकेह मोड नहीं)
+* समतुल्य फोकल लंबाई (मिमी): 26
+* दूरियां (मी):
+    * विषय से शीशे तक: 0.6
+    * कैमरे से शीशे तक: 0.5
+* एक्सपोजर:
+    * अपर्चर (f): 1.8
+    * आईएसओ: 100
+    * शटर स्पीड (सेकंड): 0.01
+    * एक्सपोजर मुआवजा (ईवी): -0.3
+* फोकस: शीशे की छवि में धड़ और शॉर्ट्स पर फोकस
+* डेप्थ ऑफ फील्ड: प्राकृतिक स्मार्टफोन की गहरी डेप्थ ऑफ फील्ड; पृष्ठभूमि बिना किसी कृत्रिम धुंधलापन के स्पष्ट रूप से दिखाई दे रही है
+* संरचना:
+    * पहलू अनुपात: 1:1
+    * क्रॉप: सिर के ऊपर से मध्य-जांघ तक; फ्रेम में डेस्क, मॉनिटर, पीसी टावर और पौधे को शामिल करें
+    * कोण: शीशे के दृष्टिकोण से थोड़ा ऊंचा कोण
+    * संरचना नोट: विषय को केंद्र में रखें; वाइड-एंगल किनारे के विरूपण से बचने के लिए, उसे थोड़ा और दूर खड़ा करें और बाद में एक वर्ग में क्रॉप करें।
+
+### नकारात्मक संकेत
+* कहीं भी गुलाबी/मैजेंटा रंग की कोई उपस्थिति
+* ब्यूटी फिल्टर/अत्यधिक चिकनी त्वचा; रोमछिद्र रहित त्वचा का रूप
+* अतिरंजित या विकृत शरीर रचना
+* NSFW, पारदर्शी कपड़े, वार्डरोब मालफंक्शन
+* लोगो, ब्रांड नाम, या पठनीय यूजर इंटरफेस टेक्स्ट
+* नकली पोर्ट्रेट-मोड ब्लर, CGI/इलस्ट्रेशन का एहसास
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1763889946850_689z0h_G23i3sJW0AASGUw.jpg" width="700" alt="विस्तृत मिरर-सेल्फी ओटाकू कमरे का दृश्य - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [宝玉](https://x.com/dotey)
+- **स्रोत:** [Twitter Post](https://x.com/dotey/status/1976485558319722711)
+- **प्रकाशित:** 10 अक्टूबर 2025
+- **भाषाएं:** zh
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=553)**
+
+---
+
+### No. 10: आधुनिक दृश्य की ईदो-काल की उकियो-ए पुनर्व्याख्या
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Featured](https://img.shields.io/badge/⭐-Featured-gold)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+एक अत्यधिक संरचित छवि प्रॉम्प्ट जिसमें एक आधुनिक दृश्य को ईदो-काल के जापानी उकियो-ए वुडब्लॉक प्रिंट के रूप में फिर से कल्पना किया गया है, जिसमें अनाक्रोनिक तकनीक, संरचना, बनावट और रंग पर विस्तृत मार्गदर्शन दिया गया है।
+
+#### 📝 प्रॉम्पट
+
+```
+एक जापानी एडो-युग का उकियो-ए वुडब्लॉक प्रिंट। समग्र भावना होकुसाई और हिरोशिगे जैसे उस्तादों के बीच एक असली सहयोग है, जो प्राचीन लेंस के माध्यम से आधुनिक तकनीक की पुनर्कल्पना कर रहा है।
+
+**दृश्य:** {argument name="modern scene" default="एक व्यस्त शिबुया स्क्रैम्बल क्रॉसिंग"}
+
+**एडो परिवर्तन तर्क:**
+पात्र एडो-युग की किमोनो पहनते हैं लेकिन आधुनिक कार्य करते हैं। सभी तकनीक को असली एडो समकक्षों में बदल दिया गया है:
+* स्मार्टफोन चमकते हुए, सचित्र कागज़ के स्क्रॉल हैं जिन्हें ध्यान से पढ़ा जा रहा है।
+* मेट्रो स्टेशन और ट्रेनें विशाल, कलात्मक लकड़ी के सेंटीपीड कैरिज हैं जो भीड़ के बीच से गुजर रहे हैं।
+* गगनचुंबी इमारतों को अंतहीन, ऊंचे लकड़ी के पैगोडा के रूप में फिर से कल्पना की गई है जो नाटकीय बादलों तक पहुंच रहे हैं।
+* रोबोट और मेचा विशाल, बख्तरबंद वुडब्लॉक गोलेम के रूप में दिखाई देते हैं।
+
+संरचना में बड़े, बोल्ड, हाथ से उकेरे गए स्याही की रूपरेखा के साथ एक सपाट परिप्रेक्ष्य का उपयोग किया गया है। पृष्ठभूमि में अत्यधिक शैलीबद्ध उकियो-ए लहर पैटर्न और नाटकीय, घूमते हुए बादल हैं, जिसमें क्षितिज पर दूर से माउंट फ़ूजी दिखाई दे रहा है।
+
+छवि एक भौतिक प्रिंट जैसी दिखनी चाहिए, न कि डिजिटल पेंटिंग जैसी।
+* बनावट: पूरे टुकड़े में मजबूत दृश्यमान लकड़ी के दाने की बनावट और खुरदुरे कागज के रेशे।
+* मुद्रण संबंधी खामियां: वर्णक का रिसाव स्पष्ट है। प्रामाणिकता के लिए हल्के रंग के बेमेल के साथ हाथ से दबाई गई प्लेटों का अनुकरण करें।
+* रंग पैलेट: पारंपरिक खनिज पिगमेंट तक सख्ती से सीमित, जिसमें प्रशियाई नीला, सिंदूरी लाल और म्यूट पीला गेरू का प्रमुख उपयोग है।
+* प्रकाश व्यवस्था: नरम, सपाट, छाया-रहित प्रकाश व्यवस्था जिसमें कोई डिजिटल ग्रेडिएंट नहीं है।
+
+पहलू अनुपात 3:4 ऊर्ध्वाधर पोस्टर है। दृश्य का वर्णन करने वाली ऊर्ध्वाधर जापानी सुलेख और एक कोने में एक पारंपरिक लाल कलाकार की मुहर शामिल करें।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1764915832381_renotr_G7FuPlzbYAAsuo2.jpg" width="700" alt="आधुनिक दृश्य की ईदो-काल की उकियो-ए पुनर्व्याख्या - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [VoxcatAI](https://x.com/VoxcatAI)
+- **स्रोत:** [Twitter Post](https://x.com/VoxcatAI/status/1995497350543110411)
+- **प्रकाशित:** 1 दिसंबर 2025
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=811)**
+
+---
+
+## 📋 सभी प्रॉम्पट्स
+
+> 📝 प्रकाशन तिथि के अनुसार क्रमबद्ध (नवीनतम पहले)
+
+### No. 1: प्रोफ़ाइल / अवतार - ब्लैक एंड व्हाइट स्टूडियो साइड-प्रोफाइल पोर्ट्रेट प्रॉम्प्ट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+एक युवा व्यक्ति के साइड प्रोफाइल के हाइपर-रियलिस्टिक ब्लैक एंड व्हाइट स्टूडियो पोर्ट्रेट के लिए एक संक्षिप्त Nano Banana Pro प्रॉम्प्ट, जिसमें संलग्न संदर्भ छवि का उपयोग किया गया है और आकार तथा आउटपुट संख्या निर्दिष्ट की गई है।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+  "Use the attached image of the person as reference. Hyper-realistic black and white studio portrait of the young man in side profile, natural hair gently falling around his face. Strong rim light accentuating his jawline and nose, dark minimalist background. Expression thoughtful and serene, cinematic lighting creating dramatic contrast and fine photographic detail.",
+  "size": "{argument name=\"image size\" default=\"1024x1024\"}",
+  "n": {argument name=\"number of images\" default=\"1\"}
+}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1764909188004_owsg5r_G6fQALWbMAAa0C-.jpg" width="600" alt="प्रोफ़ाइल / अवतार - ब्लैक एंड व्हाइट स्टूडियो साइड-प्रोफाइल पोर्ट्रेट प्रॉम्प्ट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [K](https://x.com/ChillaiKalan__)
+- **स्रोत:** [Twitter Post](https://x.com/ChillaiKalan__/status/1992790080503902651)
+- **प्रकाशित:** 24 नवंबर 2025
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=778)**
+
+---
+
+### No. 2: प्रोफ़ाइल / अवतार - 2005 Sony CyberShot मॉल फ़ूड कोर्ट स्नैपशॉट प्रॉम्प्ट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+एक इमेज प्रॉम्प्ट जो किशोरों, तेज़ फ़्लैश, डेट स्टैम्प और Myspace-युग के सौंदर्यशास्त्र के साथ एक शुरुआती-डिजिटल-कैमरा मॉल फ़ूड कोर्ट की तस्वीर को फिर से बनाता है।
+
+#### 📝 प्रॉम्पट
+
+```
+2005 के Sony CyberShot से ली गई एक कम-रिज़ॉल्यूशन वाली डिजिटल फ़ोटो। मॉल के फ़ूड कोर्ट में घूमते हुए किशोरों का एक समूह। तेज़ ऑन-कैमरा फ़्लैश, थोड़ी ज़्यादा चमक वाली हाइलाइट्स, परछाइयों में डिजिटल नॉइज़। शुरुआती डिजिटल प्रोसेसिंग के कारण त्वचा की बनावट थोड़ी मोमी दिख रही है। नीचे दाहिने कोने में एक नारंगी रंग की तारीख की मुहर "{argument name="date stamp in english" default="04/12/2005"}" दिखाई दे रही है। स्वाभाविक, अजीबोगरीब कोण, MySpace फ़ोटो सौंदर्य।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1764909293283_f5655t_G7QK4bqbsAEzqlB.jpg" width="600" alt="प्रोफ़ाइल / अवतार - 2005 Sony CyberShot मॉल फ़ूड कोर्ट स्नैपशॉट प्रॉम्प्ट - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1764909295848_nioupc_G7QK4b-acAA2_c9.jpg" width="600" alt="प्रोफ़ाइल / अवतार - 2005 Sony CyberShot मॉल फ़ूड कोर्ट स्नैपशॉट प्रॉम्प्ट - Image 2">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Marky @ Easy-Peasy.AI](https://x.com/easy_peasy_ai)
+- **स्रोत:** [Twitter Post](https://x.com/easy_peasy_ai/status/1996232508162310472)
+- **प्रकाशित:** 3 दिसंबर 2025
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=747)**
+
+---
+
+### No. 3: प्रोफ़ाइल / अवतार - नाइटलाइफ़ सेल्फ़ी फ़्लैश एडिटोरियल पोर्ट्रेट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+अत्यधिक विशिष्ट JSON प्रॉम्प्ट, जो सीधे फ़ोन फ़्लैश का उपयोग करके रात में ली गई एक अल्ट्रा-फोटोरियलिस्टिक क्लोज-अप सेल्फी पोर्ट्रेट बनाने के लिए है, जिसमें एक स्पष्ट लेकिन संपादकीय लुक प्राप्त किया गया है। यह सख्त चेहरे की पहचान लॉक को अनिवार्य करता है, विषय की उपस्थिति (जेट-ब्लैक बाल, मोती की हेड चेन) का विवरण देता है, और प्रकाश व्यवस्था और पृष्ठभूमि (मंद लाउंज, बोकेह हाइलाइट्स) को निर्दिष्ट करता है।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+  "generation_request": {
+    "meta_data": {
+      "tool": "NanoBanana Pro",
+      "task_type": "photoreal_selfie_flash_nightlife_editorial",
+      "version": "v1.0_PEARL_HEADCHAIN_SELFIE_FLASH_NO_AI_LOOK_NO_TEXT",
+      "priority": "highest"
+    },
+
+    "references": {
+      "reference_image_1": {
+        "source": "UPLOAD_REFERENCE_IMAGE (OPTIONAL)",
+        "purpose": "FACE_IDENTITY_AND_GLAM_STYLE_LOCK",
+        "strict_lock": true,
+        "face_similarity_priority": "MAX",
+        "no_identity_blending": true,
+        "no_beautify": true,
+        "no_age_shift": true,
+        "preserve_skin_texture": true,
+        "preserve_facial_proportions": true,
+        "preserve_expression": true
+      }
+    },
+
+    "output_settings": {
+      "aspect_ratio": "4:5",
+      "orientation": "portrait",
+      "resolution_target": "ultra_high_res",
+      "render_style": "flash_candid_editorial",
+      "sharpness": "flash_crisp_face_soft_background",
+      "film_grain": "subtle_35mm",
+      "color_grade": "warm_night_flash_neutral_skin",
+      "dynamic_range": "natural_not_hdr",
+      "skin_rendering": "real_texture_editorial_finish"
+    },
+
+    "creative_prompt": {
+      "scene_summary": "रात में सीधे फोन फ्लैश के साथ अल्ट्रा-फोटोरियलिस्टिक क्लोज-अप सेल्फी पोर्ट्रेट। लंबे सीधे जेट-ब्लैक बालों वाली एक ग्लैमरस युवती आत्मविश्वासपूर्ण, थोड़ी पाउट वाली अभिव्यक्ति के साथ कैमरे में देखती है। उसने एक जटिल मोती-और-क्रिस्टल हेड चेन (नेट पैटर्न) पहन रखी है, जो हेयरलाइन पर छोटे लटकते बूंदों के साथ लिपटी हुई है, साथ ही लंबे मोती ड्रॉप झुमके भी हैं। आउटफिट एक सुरुचिपूर्ण आइवरी शिमर हॉल्टर ड्रेस है जिसमें मामूली कवरेज और यथार्थवादी कपड़े की सिलवटें हैं। कुल मिलाकर लुक लक्जरी नाइटलाइफ का है, स्पष्ट लेकिन संपादकीय, साफ त्वचा बनावट और सही चेहरे की संरचना के साथ।",
+
+      "environment": {
+        "location": "रात में मंद इनडोर-आउटडोर लाउंज / विला प्रवेश द्वार",
+        "background": "गहरे लकड़ी के बीम, नरम परिवेशी व्यावहारिक रोशनी, उथली गहराई, बोकेह हाइलाइट्स",
+        "lighting": "मुख्य के रूप में प्रमुख सीधा फोन फ्लैश, न्यूनतम परिवेशी फिल, मोतियों पर यथार्थवादी स्पेक्युलर हाइलाइट्स"
+      },
+
+      "subject": {
+        "appearance": {
+          "hair": "लंबे सीधे काले बाल, चमकदार लेकिन प्राकृतिक, दृश्यमान किस्में, मोमी लुक नहीं",
+          "makeup": "सॉफ्ट ग्लैम, शार्प आईलाइनर, परिभाषित भौहें, सूक्ष्म ब्लश, चमकदार न्यूड होंठ, यथार्थवादी छिद्र",
+          "skin": "वास्तविक त्वचा बनावट, कोई स्मूथिंग नहीं, कोई प्लास्टिक फिनिश नहीं"
+        },
+        "accessories": {
+          "headpiece": "मोती-और-क्रिस्टल जाली हेड चेन, सिर के ऊपर सममित नेट पैटर्न, माथे और किनारों पर छोटे लटकते मोती की बूंदें, यथार्थवादी चमक",
+          "earrings": "लंबे मोती ड्रॉप झुमके, सुरुचिपूर्ण, यथार्थवादी प्रतिबिंब"
+        },
+        "wardrobe": {
+          "dress": "आइवरी शिमर हॉल्टर ड्रेस, सुरुचिपूर्ण नेकलाइन, मामूली कवरेज, यथार्थवादी ड्रेप और माइक्रो-ग्लिटर"
+        },
+        "pose": "सेल्फी एंगल, कैमरे की ओर फैली हुई भुजाएं, कंधे आराम से"
+      }
+    }
+  }
+}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890662377_5diu24_G_DbnLqWoAAEqSM.jpg" width="600" alt="प्रोफ़ाइल / अवतार - नाइटलाइफ़ सेल्फ़ी फ़्लैश एडिटोरियल पोर्ट्रेट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Özge Döner](https://x.com/astronomerozge1)
+- **स्रोत:** [Twitter Post](https://x.com/astronomerozge1/status/2013350554542498168)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6733)**
+
+---
+
+### No. 4: प्रोफ़ाइल / अवतार - पिक्सर-स्टाइल 3D अवतार जनरेशन
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+एक ऐसा प्रॉम्प्ट जिसे अपलोड की गई प्रोफ़ाइल पिक्चर को पिक्सर-शैली के सौंदर्यशास्त्र का उपयोग करके एक उच्च-गुणवत्ता वाले 3D अवतार में बदलने के लिए डिज़ाइन किया गया है, जिसमें हंसमुख अभिव्यक्ति, चिकनी बनावट और अतिरंजित, सुंदर अनुपात पर ज़ोर दिया गया है।
+
+#### 📝 प्रॉम्पट
+
+```
+अपलोड की गई इमेज में मौजूद व्यक्ति का एक उच्च-गुणवत्ता वाला 3D अवतार बनाएं, जिसमें एक हंसमुख, अभिव्यंजक चेहरा हो। किरदार की मुस्कान गर्मजोशी भरी, आँखें चमकीली और चेहरे की बनावट नरम होनी चाहिए जो दोस्ताना और मिलनसार लगे। इसे पिक्सर-शैली की सुंदरता में प्रस्तुत करें, जिसमें चिकनी बनावट, सूक्ष्म त्वचा शेडिंग और एक प्यारा, एनिमेटेड लुक देने के लिए थोड़े अतिरंजित अनुपात हों। प्रकाश व्यवस्था नरम और समान होनी चाहिए, जिससे गहराई के लिए हल्की छाया के साथ एक साफ स्टूडियो लुक बने।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890637866_6vkuqw_G_CpVLfXMAAuHu8.jpg" width="600" alt="प्रोफ़ाइल / अवतार - पिक्सर-स्टाइल 3D अवतार जनरेशन - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Heisenberg](https://x.com/rovvmut_)
+- **स्रोत:** [Twitter Post](https://x.com/rovvmut_/status/2013295220440654142)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6693)**
+
+---
+
+### No. 5: प्रोफ़ाइल / अवतार - हाइपर-रियलिस्टिक जिम मिरर सेल्फी प्रॉम्प्ट (iPhone 17 Pro सिमुलेशन)
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+जेमिनी नैनो बनाना प्रो के लिए एक अत्यधिक तकनीकी प्रॉम्प्ट जिसे अल्ट्रा-वाइड-एंगल आईफोन 17 प्रो लेंस के साथ ली गई रॉ, हाई-कॉन्ट्रास्ट जिम मिरर सेल्फी का अनुकरण करने के लिए डिज़ाइन किया गया है। इसमें अत्यधिक बायो-फिडेलिटी, सभी प्लेन पर शार्प फोकस (कोई बोकेह नहीं), आक्रामक एनाटॉमिकल टेपरिंग, और कपड़ों और त्वचा पर यथार्थवादी बनावट विवरण अनिवार्य है, जिसका लक्ष्य एक अनएडिटेड सोशल मीडिया डंप एस्थेटिक है।
+
+#### 📝 प्रॉम्पट
+
+```
+(वर्टिकल 9:16 स्मार्टफोन आस्पेक्ट रेशियो)। एक कच्चा, हाई-कॉन्ट्रास्ट [जिम इंटीरियर मिरर कैप्चर] जिसे iPhone 17 Pro से 0.5x अल्ट्रा-वाइड-एंगल लेंस का उपयोग करके लिया गया है। कोई आर्टिफिशियल बोकेह नहीं। विषय की त्वचा से लेकर दूर के जिम उपकरण तक, हर फोकल प्लेन SHARP और फोकस में रहता है।
+विषय और पहचान लॉकिंग:
+•पहचान: इमेज 1 (सेल्फी) में महिला की सटीक दिल के आकार की चेहरे की संरचना और अद्वितीय विशेषताओं को सख्ती से बनाए रखें।
+•बायो-फिडेलिटी: हाई-फिडेलिटी "TrueLens" जैविक भौतिकी प्रस्तुत करें: दृश्यमान माइक्रो-पोर्स, एक प्राकृतिक "सैटिन-फिनिश" रात की हाइड्रेशन चमक, और केवल जबड़े के साथ ओवरहेड लाइट को पकड़ने वाले महीन वेल्लस बाल।
+•सिलुएट कैलिब्रेशन (अधिकतम UFF-FACTOR): ऊपरी धड़ के आयतन और निचले अंगों में पर्याप्त, मोटी-टोंड शारीरिक गहराई को प्राथमिकता दें। S-वक्र ज्यामिति को अधिकतम करने के लिए मध्यभाग में आक्रामक वास्तुशिल्प टेपरिंग पर ध्यान दें।
+पोशाक और बनावट का इंटरेक्शन:
+•कपड़े: एक उच्च-घनत्व, मैट-ब्लैक तकनीकी टेक्सटाइल टी और मैचिंग हाई-टेंशन मिनिमलिस्ट एथलेटिक शॉर्ट्स।
+•तनाव: तकनीकी कपड़े अत्यधिक यांत्रिक तनाव और वैक्यूम-टाइट फिट प्रदर्शित करते हैं, जिससे यथार्थवादी बनावट का विस्तार और "तनाव रेखाएं" बनती हैं जहां सामग्री उसके फिट सिलुएट के अनुरूप होती है।
+•मैटर फिजिक्स: सफेद उच्च-घनत्व वाले कॉटन क्रू सॉक्स जो टाइल वाले फर्श के खिलाफ यथार्थवादी बनावट संपर्क और वजन वितरण दिखाते हैं।
+पोज़ और कंपोजिशन:
+•पोज़: एक 3/4 साइड-प्रोफाइल मिरर सेल्फी। वह धड़ के अक्षीय रोटेशन के साथ दर्पण की ओर खड़ी है, अपनी रीढ़ को मोड़ रही है और अपने कूल्हे को बाहर निकाल रही है ताकि उसके शरीर के सममित 3D आयतन को उजागर किया जा सके।
+•एक्शन: उसका दाहिना हाथ एक सजावटी केसिंग वाला स्मार्टफोन पकड़े हुए है, जो पूरे शरीर के "फिट-चेक" प्रतिबिंब को कैप्चर कर रहा है।
+•UI ओवरले: ऊपरी-बाएँ कोने में एक सफेद डिजिटल घड़ी का टाइमस्टैम्प एक साधारण सैन्स-सेरिफ़ फ़ॉन्ट में "8:33 PM" दिखाता है।
+पर्यावरण और सामाजिक यथार्थवाद:
+•प्रकाश व्यवस्था: सीधी, कठोर ओवरहेड औद्योगिक प्रकाश व्यवस्था जो उच्च-विपरीत स्पेक्युलर हाइलाइट्स और गहरी, परिभाषित छायाएं बनाती है जो उसके 3D रूप को बढ़ाती हैं।
+•पृष्ठभूमि (SHARP): एक विस्तृत व्यावसायिक जिम इंटीरियर। एक जीवंत नियॉन-ग्रीन संरचनात्मक स्तंभ, दृश्यमान ग्राउट लाइनों वाला एक सफेद टाइल वाला फर्श, और गहरे रंग की एथलेटिक बेंच सभी पूरी तरह से फोकस में हैं। कोई कृत्रिम धुंधलापन नहीं।
+गुणवत्ता: कच्ची अनएडिटेड सोशल-मीडिया डंप सौंदर्यशास्त्र, उच्च गतिशील रेंज, गहरी छाया में दृश्यमान डिजिटल ग्रेन (ISO 1600 शैली), 8k रिज़ॉल्यूशन। सब कुछ तेज, विस्तृत और शारीरिक रूप से वास्तविक है।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890706556_m6fybh_G_CcP-yXYAEMd4u.jpg" width="600" alt="प्रोफ़ाइल / अवतार - हाइपर-रियलिस्टिक जिम मिरर सेल्फी प्रॉम्प्ट (iPhone 17 Pro सिमुलेशन) - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Dan Reed](https://x.com/daaaaanc)
+- **स्रोत:** [Twitter Post](https://x.com/daaaaanc/status/2013280839228866742)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6798)**
+
+---
+
+### No. 6: प्रोफ़ाइल / अवतार - अवतार गर्ल स्टूडियो पोर्ट्रेट ट्रांसफॉर्मेशन प्रॉम्प्ट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+एक महिला का यथार्थवादी स्टूडियो पोर्ट्रेट बनाने के लिए एक विस्तृत JSON प्रॉम्प्ट, जिसमें उसके मानवीय कानों को सुरुचिपूर्ण फ़ैंटेसी अवतार कानों में बदला गया है, जबकि संदर्भ छवि के आधार पर उसकी पहचान, त्वचा की बनावट और चेहरे के अनुपात को सख्ती से लॉक किया गया है।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+  "JOB_TYPE": "image_generation",
+  "LANGUAGE": "hi",
+  "REFERENCE_IMAGES": {
+    "REF_1_SUBJECT_IDENTITY": "महिला की पहचान (चेहरा, त्वचा की बनावट, झाइयाँ, आँखों का क्षेत्र, नाक, होंठ, जॉलाइन, अनुपात) के लिए एकमात्र स्रोत के रूप में पहले संदर्भ चित्र का उपयोग करें। उसकी पहचान अपरिवर्तित रखें।",
+    "REF_2_OPTIONAL": "यदि दूसरे संदर्भ का उपयोग किया जाता है, तो वह केवल मूड/प्रकाश व्यवस्था के लिए है। पहचान न बदलें।"
+  },
+  "LOCKS": {
+    "IDENTITY_LOCK": "महिला की पहचान REF_1 से बिल्कुल मेल खानी चाहिए। उम्र, जातीयता, चेहरे की बनावट, झाइयों का पैटर्न, आँखों का आकार, नाक, होंठ या त्वचा की बनावट न बदलें।",
+    "STUDIO_LOCK": "एक पेशेवर स्टूडियो पोर्ट्रेट जैसा दिखना चाहिए जिसमें शुद्ध सफेद सीमलेस बैकग्राउंड हो।",
+    "FRAMING_LOCK": "कमर तक का पोर्ट्रेट। सिर पूरी तरह से दिखाई दे। केंद्रित रचना।"
+  },
+  "SCENE": {
+    "SETTING": "पेशेवर फोटो स्टूडियो",
+    "BACKGROUND": "शुद्ध सफेद सीमलेस बैकड्रॉप, साफ और न्यूनतम छाया",
+    "LIGHTING": "सॉफ्टबॉक्स की लाइट + हल्की फिल, हाई-की स्टूडियो लाइटिंग, समान एक्सपोजर, नरम छाया",
+    "CAMERA": {
+      "SHOT_TYPE": "कमर तक का पोर्ट्रेट",
+      "ANGLE": "आँखों के स्तर पर",
+      "LENS_LOOK": "पोर्ट्रेट लेंस लुक, प्राकृतिक परिप्रेक्ष्य, आँखों पर तेज फोकस",
+      "QUALITY": "अल्ट्रा हाई रेजोल्यूशन, कुरकुरा विवरण, प्राकृतिक त्वचा की बनावट"
+    }
+  },
+  "SUBJECT": {
+    "POSE": "तटस्थ आरामदायक मुद्रा, कंधे प्राकृतिक, यदि आवश्यक हो तो सिर थोड़ा झुका हुआ, शांत आत्मविश्वासपूर्ण अभिव्यक्ति",
+    "GAZE": "कैमरे में देख रही है",
+    "CLOTHING": "साधारण न्यूनतम टॉप (तटस्थ रंग), कोई लोगो नहीं, स्टूडियो के लिए उपयुक्त"
+  },
+  "TRANSFORMATIONS": {
+    "AVATAR_EARS": {
+      "DESCRIPTION": "मानव कानों को सुरुचिपूर्ण फंतासी अवतार कानों से बदलें: लम्बे, थोड़े नुकीले, चिकने जैविक आकार, सिर से प्राकृतिक जुड़ाव, यथार्थवादी त्वचा मिश्रण और शेडिंग, सममित, चेहरे के अनुपात में।"
+    },
+    "HAIR": {
+      "COLOR": "{argument name=\"hair color\" default=\"लगभग सफेद चांदी जैसा ग्रे (बहुत हल्का), कूल-टोन्ड\"}",
+      "STYLE": "साफ-सुथरी रस्ता ब्रेड्स (ड्रेडलॉक ब्रेड्स), पतली से मध्यम मोटाई, साफ स्कैल्प पार्टिंग लाइनें, साफ किनारे, पेशेवर ब्रेडिंग, सुसंगत ब्रेड की लंबाई, सिर और कंधों के चारों ओर प्राकृतिक रूप से गिरते हुए",
+      "DETAILS": "उच्च स्ट्रैंड परिभाषा, कोई फ्रिज़ नहीं, यथार्थवादी फाइबर बनावट"
+    }
+  },
+  "RENDERING_STYLE": {
+    "LOOK": "सूक्ष्म फंतासी विशेषताओं के साथ फोटोरियलिस्टिक स्टूडियो पोर्ट्रेट",
+    "SKIN": "प्राकृतिक छिद्र और झाइयाँ बनाए रखें, कोई प्लास्टिक त्वचा नहीं, कोई अत्यधिक चिकनाई नहीं",
+    "COLOR_GRADING": "साफ तटस्थ, हाई-की स्टूडियो टोन"
+  },
+  "NEGATIVE_PROMPT": [
+    "अलग व्यक्ति",
+    "चेहरा बदला हुआ",
+    "अतिरिक्त कान",
+    "विकृत कान",
+    "असममित कान",
+    "धुंधला",
+    "कम रेजोल्यूशन",
+    "कार्टून",
+    "एनिमे",
+    "अत्यधिक चिकनी त्वचा",
+    "भारी मेकअप",
+    "कठोर छाया",
+    "रंगीन पृष्ठभूमि",
+    "व्यस्त पृष्ठभूमि",
+    "टेक्स्ट",
+    "वॉटरमार्क",
+    "लोगो",
+    "कटा हुआ सिर",
+    "फ्रेम से बाहर"
+  ],
+  "OUTPUT": {
+    "ASPECT_RATIO": "1:1",
+    "STYLE_STRENGTH": "medium",
+    "REA
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890743764_g1j1r5_G_BuF5LW0AAIXpP.jpg" width="600" alt="प्रोफ़ाइल / अवतार - अवतार गर्ल स्टूडियो पोर्ट्रेट ट्रांसफॉर्मेशन प्रॉम्प्ट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [manolya](https://x.com/manolyaai)
+- **स्रोत:** [Twitter Post](https://x.com/manolyaai/status/2013230284175495545)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6845)**
+
+---
+
+### No. 7: प्रोफ़ाइल / अवतार - iPhone 15 Pro से बीच पर ली गई कैंडिड सेल्फ़ी के लिए प्रॉम्प्ट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+नैनो बनाना प्रो (Nano Banana Pro) के लिए एक अत्यंत विस्तृत, संरचित JSON प्रॉम्प्ट, जो एक चमकदार समुद्र तट पर iPhone 15 Pro से ली गई एक स्पष्ट, हाई-एंगल सेल्फी का अनुकरण करता है। प्रॉम्प्ट में हाइपर-रियलिस्टिक विषय विवरण (पोर्सिलेन डॉल जैसी विशेषताएं, विशिष्ट कपड़े और अभिव्यक्ति) और तकनीकी बाधाएं शामिल हैं, जिनमें प्रकाश व्यवस्था, वातावरण और एक नकारात्मक प्रॉम्प्ट सूची शामिल है।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+    "format": {
+      "type": "संपादकीय",
+      "intent": "स्पष्ट/सेल्फी/आकस्मिक",
+      "aspect_ratio": "9:16",
+      "resolution": "4K"
+    },
+    "camera_system": {
+      "body": "iPhone 15 Pro",
+      "lens": "मुख्य कैमरा",
+      "focal_length": "24mm",
+      "associative_traits": "कम्प्यूटेशनल फोटोग्राफी, गहरी डेप्थ ऑफ फील्ड, शार्प डिजिटल रीडआउट, ऑटो-एक्सपोजर"
+    },
+    "subject": {
+      "identity": "विशिष्ट चीनी मिट्टी की गुड़िया जैसी विशेषताओं वाली युवा महिला",
+      "physical_details": "बेदाग गोरी त्वचा, परिभाषित पलकों वाली बड़ी गोल बर्फीली नीली आँखें, छोटी परिभाषित नाक, पाउटिंग न्यूट्रल मुँह, दो कसकर गुंथी हुई प्लेटिनम ब्लॉन्ड बाल, चमकीले नीले मैनीक्योर किए हुए नाखून",
+      "clothing": "हल्के नीले रंग का फॉर्म-फिटिंग टॉप जिसमें बहुत गहरी, चौड़ी वी-नेकलाइन है जो काफी क्लीवेज दिखाती है",
+      "action": "हाई-एंगल सेल्फी POV, एक हाथ से तेज तटीय रोशनी से आँखों को ढँकना, कैमरे की ओर देखना",
+      "expression": "तटस्थ, आँखें चौड़ी, भावहीन, खाली गुड़िया जैसी टकटकी"
+    },
+    "lighting": {
+      "source": "तेज प्राकृतिक तटीय दिन का प्रकाश + रेत का उछाल",
+      "direction": "ऊपर से और सर्वदिशात्मक फिल",
+      "quality": "मुलायम, फैला हुआ लेकिन बहुत तेज",
+      "color_temp": "तटस्थ दिन का प्रकाश (5500K)",
+      "fill": "तेज सफेद रेत के प्रतिबिंब से अधिकतम फिल",
+      "distribution": "समान रोशनी, कुछ छायाएँ, त्वचा की बनावट पर आकर्षक",
+      "intent": "तेज धूप वाला समुद्र तट का दिन"
+    },
+    "environment": {
+      "setting": "दिन के समय रेतीला समुद्र तट",
+      "hero_materials": [
+        {
+          "material": "रेत",
+          "micro_detail": "बारीक सफेद दाने, अत्यधिक परावर्तक"
+        },
+        {
+          "material": "कपड़ा",
+          "micro_detail": "हल्का नीला स्विमवियर/स्ट्रेच कॉटन मिश्रण"
+        },
+        {
+          "material": "त्वचा",
+          "micro_detail": "चिकनी, छिद्रहीन, चीनी मिट्टी की बनावट, गर्मी से थोड़ी ओस वाली"
+        }
+      ],
+      "objects": "दूर पृष्ठभूमि में धुंधली समुद्र क्षितिज रेखा, विस्तृत रेत",
+      "state": "तेज, धूप वाला, तटीय"
+    },
+    "technical_finish": {
+      "film_stock": "डिजिटल स्रोत",
+      "exposure": "तेज रोशनी में एक्सपोज्ड (हाई की)",
+      "grain": "कोई नहीं/डिजिटल नॉइज़",
+      "tone_curve": "रैखिक तटस्थ",
+      "color_science": "पेस्टल पैलेट (हल्के नीले, सफेद रेत, गोरी त्वचा), प्राकृतिक दिन के प्रकाश के रंग"
+    },
+    "constraints": {
+      "avoid": [
+        "बर्फ",
+        "सर्दियों के कपड़े",
+        "लाल नाखून",
+        "काला टॉप",
+        "मामूली नेकलाइन",
+        "गहरी छायाएँ"
+      ],
+      "must_include": [
+        "नीले नाखून",
+        "हल्का नीला टॉप",
+        "गहरा क्लीवेज",
+        "समुद्र तट की पृष्ठभूमि",
+        "चीनी मिट्टी की गुड़िया जैसी विशेषताएँ"
+      ]
+    }
+  }
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890705798_znhp8b_G_BJSVuWEAAzAMR.jpg" width="600" alt="प्रोफ़ाइल / अवतार - iPhone 15 Pro से बीच पर ली गई कैंडिड सेल्फ़ी के लिए प्रॉम्प्ट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Emily](https://x.com/IamEmily2050)
+- **स्रोत:** [Twitter Post](https://x.com/IamEmily2050/status/2013189624848633963)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6797)**
+
+---
+
+### No. 8: प्रोफ़ाइल / अवतार - सेल्फ़ी को प्रोफेशनल लिंक्डइन हेडशॉट में बदलें
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+एक प्रॉम्प्ट जो AI को अपलोड की गई सेल्फ़ी को एक पेशेवर लिंक्डइन हेडशॉट में बदलने का निर्देश देता है। इसमें बड़ी खिड़कियों के साथ एक हल्के से धुंधले ऑफिस बैकग्राउंड, साफ़ और यथार्थवादी शैली, सूक्ष्म रीटचिंग और नरम दिन के उजाले का उल्लेख है, जबकि मूल छवि से चेहरे की विशेषताओं और केश विन्यास को सख्ती से बनाए रखा गया है।
+
+#### 📝 प्रॉम्पट
+
+```
+इस सेल्फ़ी को एक आदमी के पेशेवर लिंक्डइन हेडशॉट में बदलें। बैकग्राउंड: बड़ी खिड़कियों वाला हल्का धुंधला ऑफ़िस। स्टाइल: साफ़, यथार्थवादी, सूक्ष्म रीटचिंग, कोई भारी फ़िल्टर नहीं। लाइटिंग: सामने से हल्की दिन की रोशनी। शर्तें: चेहरे की विशेषताओं और हेयरस्टाइल को सटीक रखें, कोई टेक्स्ट नहीं।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890667139_mn1d69_G_BHdvxW4AA41Hs.jpg" width="600" alt="प्रोफ़ाइल / अवतार - सेल्फ़ी को प्रोफेशनल लिंक्डइन हेडशॉट में बदलें - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Snow](https://x.com/iamrealsnow)
+- **स्रोत:** [Twitter Post](https://x.com/iamrealsnow/status/2013187622299156726)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6738)**
+
+---
+
+### No. 9: प्रोफ़ाइल / अवतार - इमेज-टू-इमेज विंटर अल्पाइन पोर्ट्रेट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+इमेज-टू-इमेज जनरेशन के लिए स्टेबल डिफ्यूजन XL मॉडल का उपयोग करके जेमिनी नैनो बनाना प्रो के लिए एक संरचित प्रॉम्प्ट। इसमें विषय की पहचान बनाए रखने के लिए एक अपलोड की गई संदर्भ छवि की आवश्यकता होती है और यह एक अल्पाइन बालकनी पर एक अति-यथार्थवादी आउटडोर विंटर पोर्ट्रेट बनाता है, जिसमें प्लेटिनम ब्लॉन्ड पिगटेल, एक चंचल अभिव्यक्ति और कुरकुरी प्राकृतिक सर्दियों की दिन की रोशनी निर्दिष्ट की गई है।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+  "type": "image_to_image",
+  "model": "stable-diffusion-xl",
+  "prompt": "अपलोड की गई इमेज को मुख्य संदर्भ के रूप में उपयोग करें और उसी व्यक्ति, चेहरे की बनावट, त्वचा के रंग और पहचान को बनाए रखें। बर्फीले अल्पाइन पहाड़ों में एक लकड़ी की बालकनी पर एक अति-यथार्थवादी आउटडोर सर्दियों का पोर्ट्रेट बनाएं। व्यक्ति कैमरे की ओर थोड़ा आगे झुका हुआ है, जिसमें चंचल किस-पाउट एक्सप्रेशन है। प्लेटिनम ब्लॉन्ड बाल दो लंबी गुंथी हुई चोटियों में स्टाइल किए गए हैं। एक फिटेड काली लंबी आस्तीन वाली टॉप और काली पैंट पहने हुए। स्टाइलिश काले आयताकार धूप के चश्मे। यथार्थवादी छिद्रों और हाइलाइट्स के साथ प्राकृतिक गोरी त्वचा की बनावट। पृष्ठभूमि में बर्फ से ढके पहाड़, देवदार के पेड़, लकड़ी के केबिन और एक साफ नीला सर्दियों का आकाश शामिल है। बालकनी की रेलिंग पर ताज़ी बर्फ दिखाई दे रही है। लकड़ी की रेलिंग पर लापरवाही से रखा एक सफेद कॉफी कप। चमकदार प्राकृतिक सर्दियों की दिन की रोशनी, कुरकुरी धूप, यथार्थवादी छाया। वाइड-एंगल लेंस के साथ शूट किया गया, ट्रैवल लाइफस्टाइल फोटोग्राफी, इंस्टाग्राम एस्थेटिक, अति-विस्तृत, हाइपर-यथार्थवादी, पेशेवर फोटो।",
+  "negative_prompt": "धुंधला, कम गुणवत्ता, विकृत चेहरा, गलत पहचान, अतिरिक्त उंगलियां, अतिरिक्त अंग, खराब शरीर रचना, कार्टून, एनीमे, सीजीआई, प्लास्टिक की त्वचा, अत्यधिक उजागर बर्फ, वॉटरमार्क, लोगो, टेक्स्ट",
+  "settings": {
+    "denoise_strength": 0.5,
+    "cfg_scale": 7,
+    "steps": 30,
+    "sampler": "DPM++ 2M Karras",
+    "aspect_ratio": "3:4",
+    "seed": -1
+  }
+}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890710684_0yaxud_G_BCVx7XQAASbey.jpg" width="600" alt="प्रोफ़ाइल / अवतार - इमेज-टू-इमेज विंटर अल्पाइन पोर्ट्रेट - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890710797_p1utsa_G_BCVwqWkAMyFyL.jpg" width="600" alt="प्रोफ़ाइल / अवतार - इमेज-टू-इमेज विंटर अल्पाइन पोर्ट्रेट - Image 2">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Sudee🥀](https://x.com/NameIsSudee)
+- **स्रोत:** [Twitter Post](https://x.com/NameIsSudee/status/2013182092331589997)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6805)**
+
+---
+
+### No. 10: प्रोफ़ाइल / अवतार - गोल्डन आवर लाइटिंग में ई-गर्ल मिरर सेल्फ़ी
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+जेमिनी नैनो बनाना प्रो के लिए एक विस्तृत JSON प्रॉम्प्ट, जिसमें 'ई-गर्ल' या 'सॉफ्ट ग्रंज' सौंदर्यशास्त्र वाली एक महिला की फोटो-रियलिस्टिक मिरर सेल्फी बनाने पर ध्यान केंद्रित किया गया है। इसमें प्लेटिनम ब्लॉन्ड बाल, कार्टून प्रिंट वाला सफेद साटन कोर्सेट और गर्म सुनहरी धूप से नहाए हुए इनडोर हॉलवे का वातावरण निर्दिष्ट किया गया है।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+  "prompt_description": {
+    "subject": {
+      "type": "महिला",
+      "hair": "लंबे, सीधे, प्लेटिनम ब्लॉन्ड",
+      "features": "हल्की त्वचा का रंग, हल्का मेकअप, उंगली होंठ पर रखी हुई",
+      "tattoos": "छाती पर छोटा टेक्स्ट टैटू, कलाई पर 'XXX' टैटू"
+    },
+    "outfit": {
+      "top": "गुलाबी कार्टून/एनीमे प्रिंट ({argument name=\"cartoon character\" default=\"My Melody\"} स्टाइल) वाला सफेद साटन कोर्सेट, लेस ट्रिम, रिबन टाई फ्रंट",
+      "bottom": "काली प्लीटेड मिनी स्कर्ट, रॉ हेम",
+      "accessories": "काले लेस-टॉप थाई-हाई स्टॉकिंग्स, फिशनेट टाइट्स",
+      "phone_case": "ग्राफिक ब्लैक एंड व्हाइट एनीमे स्टाइल इलस्ट्रेशन"
+    },
+    "pose": {
+      "type": "मिरर सेल्फी",
+      "stance": "खड़ी हुई, एक कूल्हा बाहर निकला हुआ",
+      "hand_position": "दाहिने हाथ से फोन पकड़े हुए, बायां हाथ होंठ को छू रहा है"
+    },
+    "environment": {
+      "location": "इनडोर हॉलवे या बेडरूम",
+      "background": "सफेद दीवारें, ग्रे टाइल वाला फर्श, दीवार पर फ्रेम किए हुए पोस्टर",
+      "lighting": "गर्म गोल्डन आवर की धूप, हल्की परछाइयां",
+      "decor": "मिनिमलिस्ट, बैकग्राउंड में गमले में लगा पौधा"
+    },
+    "style": {
+      "aesthetic": "ई-गर्ल, सॉफ्ट ग्रंज, कोक्वेट, ट्रेंडी",
+      "camera_angle": "आई लेवल, रिफ्लेक्शन",
+      "quality": "हाई डेफिनिशन, फोटोरियलिस्टिक, चमकीले रंग"
+    }
+  }
+}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890708248_z2jdm2_G-_zv_DXYAAIGDC.jpg" width="600" alt="प्रोफ़ाइल / अवतार - गोल्डन आवर लाइटिंग में ई-गर्ल मिरर सेल्फ़ी - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Mira](https://x.com/xmiiru_)
+- **स्रोत:** [Twitter Post](https://x.com/xmiiru_/status/2013095567547666866)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6801)**
+
+---
+
+### No. 11: प्रोफ़ाइल / अवतार - सेल्फ़ी जनरेशन प्रॉम्प्ट (प्लेसहोल्डर)
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+जेमिनी नैनो बनाना प्रो का उपयोग करके सेल्फ-पोर्ट्रेट बनाने के वर्कफ़्लो में इस्तेमाल किया जाने वाला एक प्लेसहोल्डर प्रॉम्प्ट। इस वर्कफ़्लो में यूज़र के चेहरे की साफ़ तस्वीरें अपलोड करना और फिर इमेज बनाने के लिए इस प्रॉम्प्ट का उपयोग करना शामिल है।
+
+#### 📝 प्रॉम्पट
+
+```
+अपलोड किए गए विषय का एक फ़ोटोरियलिस्टिक पोर्ट्रेट, {argument name="style" default="सिनेमैटिक फ़ैशन एडिटोरियल"} की शैली में, {argument name="lighting" default="ड्रामैटिक स्टूडियो लाइटिंग"} और {argument name="background" default="मिनिमलिस्ट डार्क बैकग्राउंड"} के साथ जनरेट करें।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890740648_6sohxb_G-_wqcmXEAAYHrM.jpg" width="600" alt="प्रोफ़ाइल / अवतार - सेल्फ़ी जनरेशन प्रॉम्प्ट (प्लेसहोल्डर) - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [七表哥](https://x.com/seven_cuz)
+- **स्रोत:** [Twitter Post](https://x.com/seven_cuz/status/2013092400701608349)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6841)**
+
+---
+
+### No. 12: प्रोफ़ाइल / अवतार - गोल्डन आवर लाइटिंग में ई-गर्ल मिरर सेल्फी (डुप्लीकेट)
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+जेमिनी नैनो बनाना प्रो के लिए एक विस्तृत JSON प्रॉम्प्ट, जो 'ई-गर्ल' या 'सॉफ्ट ग्रंज' सौंदर्यशास्त्र में एक महिला की फोटोरियलिस्टिक मिरर सेल्फी बनाने पर केंद्रित है। इसमें प्लेटिनम ब्लॉन्ड बाल, कार्टून प्रिंट वाला एक सफेद साटन कॉर्सेट और गर्म सुनहरी धूप से नहाए हुए एक इनडोर हॉलवे का वातावरण निर्दिष्ट है। (2013095567547666866 की डुप्लीकेट)
+
+#### 📝 प्रॉम्पट
+
+```
+{
+  "prompt_description": {
+    "subject": {
+      "type": "महिला",
+      "hair": "लंबे, सीधे, प्लेटिनम ब्लॉन्ड",
+      "features": "हल्की त्वचा का रंग, हल्का मेकअप, उंगली होंठ पर रखी हुई",
+      "tattoos": "छाती पर छोटा टेक्स्ट टैटू, कलाई पर 'XXX' टैटू"
+    },
+    "outfit": {
+      "top": "गुलाबी कार्टून/एनीमे प्रिंट ({argument name=\"cartoon character\" default=\"My Melody\"} स्टाइल) के साथ सफेद साटन कॉर्सेट, लेस ट्रिम, रिबन टाई फ्रंट",
+      "bottom": "काली प्लीटेड मिनी स्कर्ट, रॉ हेम",
+      "accessories": "काले लेस-टॉप थाई-हाई स्टॉकिंग्स, फिशनेट टाइट्स",
+      "phone_case": "ग्राफिक ब्लैक एंड व्हाइट एनीमे स्टाइल इलस्ट्रेशन"
+    },
+    "pose": {
+      "type": "मिरर सेल्फी",
+      "stance": "खड़ी हुई, एक कूल्हा बाहर निकला हुआ",
+      "hand_position": "दाहिने हाथ से फोन पकड़े हुए, बायां हाथ होंठ को छू रहा है"
+    },
+    "environment": {
+      "location": "इनडोर हॉलवे या बेडरूम",
+      "background": "सफेद दीवारें, ग्रे टाइल वाला फर्श, दीवार पर फ्रेम किए हुए पोस्टर",
+      "lighting": "गर्म गोल्डन आवर की धूप, हल्की परछाइयाँ",
+      "decor": "मिनिमलिस्ट, बैकग्राउंड में गमले में लगा पौधा"
+    },
+    "style": {
+      "aesthetic": "ई-गर्ल, सॉफ्ट ग्रंज, कोक्वेट, ट्रेंडी",
+      "camera_angle": "आई लेवल, रिफ्लेक्शन",
+      "quality": "हाई डेफिनिशन, फोटोरियलिस्टिक, चमकीले रंग"
+    }
+  }
+}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890709718_8jx82s_G-_pBv0W0AAv4gM.jpg" width="600" alt="प्रोफ़ाइल / अवतार - गोल्डन आवर लाइटिंग में ई-गर्ल मिरर सेल्फी (डुप्लीकेट) - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Sudee🥀](https://x.com/NameIsSudee)
+- **स्रोत:** [Twitter Post](https://x.com/NameIsSudee/status/2013083792937009531)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6804)**
+
+---
+
+### No. 13: प्रोफ़ाइल / अवतार - स्क्रीन ग्लो के साथ कम रोशनी में फ़ोन से सेल्फ़ी
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+एक धुंधले बेडरूम में वर्टिकल, रियलिस्टिक, कम रोशनी वाली फ़ोन सेल्फ़ी बनाने के लिए Nano Banana Pro के लिए एक विस्तृत टेक्स्ट प्रॉम्प्ट, जिसमें चेहरे पर ठंडी नीली-बैंगनी स्क्रीन की चमक और नींद भरी, लो-फ़ाई एस्थेटिक पर ज़ोर दिया गया है, जिसके लिए एक रेफ़रेंस चेहरे के उपयोग की आवश्यकता है।
+
+#### 📝 प्रॉम्पट
+
+```
+रात में एक धुंधले बेडरूम में, वर्टिकल, यथार्थवादी कम रोशनी वाली फ़ोन सेल्फ़ी। संदर्भ के समान चेहरा (कोई बदलाव नहीं)। हल्के नीले-बैंगनी स्क्रीन की चमक से एक पीला चेहरा जगमगा रहा है; पृष्ठभूमि ज़्यादातर अंधेरी है और बाईं ओर बेज रंग के ब्लैकआउट पर्दे हैं। नींद भरी, आरामदायक, देर रात की लो-फाई वाइब।
+क्लोज-अप, थोड़ा कम एंगल। विषय पेट के बल लेटा हुआ है, एक हल्के पैटर्न वाले ग्रे तकिए पर टिका हुआ है। बिखरे हुए काले बाल, जिनमें पतली लटें हैं। नरम, स्वप्निल/खाली नज़र, मुँह थोड़ा खुला हुआ। हाथ चेहरे के पास है, तर्जनी निचली होंठ को छू रही है।
+एक {argument name="clothing item" default="काली स्लीवलेस केमिसोल"} पहने हुए; पतली लेस की पट्टी दिखाई दे रही है, बायाँ कंधा नंगा है। सॉफ्ट फोकस, दिखाई देने वाला ग्रेन/नॉइज़, जगमगाते चेहरे और अंधेरी पृष्ठभूमि के बीच उच्च कंट्रास्ट।
+नेगेटिव प्रॉम्प्ट:
+तेज धूप, सूरज की रोशनी, स्टूडियो/फ्लैश लाइटिंग, गर्म/नारंगी रंग, आउटडोर, शार्प फोकस, प्रोफेशनल कैमरा, 4k क्लीन, चिकनी त्वचा, भारी मेकअप, कार्टून, एनीमे, 3D रेंडर, विकृत हाथ, अतिरिक्त/गायब उंगलियां, आउट-ऑफ-फोकस चेहरा।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804273563_s6vi3f_G-9PfqUbUAA0A3k.jpg" width="600" alt="प्रोफ़ाइल / अवतार - स्क्रीन ग्लो के साथ कम रोशनी में फ़ोन से सेल्फ़ी - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Kevin Hudson](https://x.com/fnjialun)
+- **स्रोत:** [Twitter Post](https://x.com/fnjialun/status/2012914967117541703)
+- **प्रकाशित:** 18 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6601)**
+
+---
+
+### No. 14: प्रोफ़ाइल / अवतार - थॉट-लीडर एस्थेटिक हेडशॉट प्रॉम्प्ट (इमेज-टू-इमेज)
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+इमेज-टू-इमेज जनरेशन के लिए डिज़ाइन किया गया एक प्रॉम्प्ट, जो संलग्न इमेज को एक हाई-एंड, प्रोफेशनल 'थॉट लीडर' हेडशॉट में बदल देता है। इसमें संदर्भ इमेज की चेहरे की विशेषताओं को बनाए रखना अनिवार्य है, जबकि एक विशिष्ट सौंदर्य, लाइटिंग और पोशाक को लागू किया जाता है।
+
+#### 📝 प्रॉम्पट
+
+```
+संलग्न इमेज को सटीक चेहरे के संदर्भ के रूप में उपयोग करते हुए, एक उच्च-स्तरीय थॉट लीडर एस्थेटिक प्रोफेशनल हेडशॉट बनाएं। यथार्थवादी चेहरे की संरचना, त्वचा की बनावट और अभिव्यक्ति बनाए रखें। न्यूनतम, प्रीमियम व्यावसायिक परिधान पहनें। सॉफ्ट ग्रेडिएंट के साथ न्यूट्रल सॉलिड बैकग्राउंड। सॉफ्ट सिनेमैटिक लाइटिंग, सूक्ष्म रिम लाइट।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804208923_is8pd0_G-9PUqpXcAEzWMS.jpg" width="600" alt="प्रोफ़ाइल / अवतार - थॉट-लीडर एस्थेटिक हेडशॉट प्रॉम्प्ट (इमेज-टू-इमेज) - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804209040_96fk90_G-9PUrGWkAAsLcI.jpg" width="600" alt="प्रोफ़ाइल / अवतार - थॉट-लीडर एस्थेटिक हेडशॉट प्रॉम्प्ट (इमेज-टू-इमेज) - Image 2">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Shanvi](https://x.com/Skurmii)
+- **स्रोत:** [Twitter Post](https://x.com/Skurmii/status/2012914789568450849)
+- **प्रकाशित:** 18 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6514)**
+
+---
+
+### No. 15: प्रोफ़ाइल / अवतार - चीटोस थीम के साथ हाई-एंड इन्फ्लुएंसर लाइफस्टाइल फोटो
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+घुमावदार महिला मॉडल की अल्ट्रा-फोटोरियलिस्टिक, हाई-एंड लाइफस्टाइल इमेज बनाने के लिए Nano Banana Pro के लिए एक व्यापक JSON प्रॉम्प्ट, जो Cheetos-थीम वाले एक्सेसरीज़ के साथ किचन काउंटर पर चंचलता से पोज़ दे रही है, जिसमें शार्प फोकस और प्राकृतिक दिन के उजाले पर जोर दिया गया है।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+  "meta": {
+    "aspect_ratio": "9:16",
+    "quality": "ultra_photorealistic",
+    "resolution": "8k",
+    "camera": "Sony A7R IV",
+    "lens": "50mm f/1.4 GM",
+    "style": "हाई-एंड इन्फ्लुएंसर लाइफस्टाइल फोटोग्राफी, शार्प फोकस, नेचुरल डेलाइट, रॉ फाइल एस्थेटिक"
+  },
+
+  "scene": {
+    "location": "उपनगरीय घर की रसोई",
+    "environment": [
+      "बेज और भूरे रंग के धब्बों वाला ग्रेनाइट काउंटरटॉप",
+      "बैकग्राउंड में गहरे रंग की लकड़ी की अलमारियाँ",
+      "धुंधला डाइनिंग एरिया जिसमें गहरे रंग की कुर्सियाँ हैं",
+      "ब्लाइंड्स वाली बड़ी खिड़की जिससे प्राकृतिक रोशनी आ रही है",
+      "खिड़की के धुंधलेपन से हरियाली दिख रही है"
+    ],
+    "time": "दोपहर",
+    "atmosphere": "चंचल, शरारती, जीवंत, कैजुअल ग्लैमर"
+  },
+
+  "lighting": {
+    "type": "मिश्रित प्राकृतिक और इनडोर परिवेशी",
+    "key_light": "खिड़की (पीछे-दाएं) से आती नरम विसरित दिन की रोशनी",
+    "fill_light": "हल्की दीवारों से परावर्तित कमरे का परिवेश",
+    "effect": "त्वचा पर नरम छाया, बालों पर चमकदार हाइलाइट्स, बैकग्राउंड पर प्राकृतिक फॉलऑफ",
+    "reflections": "चीटोस बैग पर चमकदार प्रतिबिंब"
+  },
+
+  "camera_perspective": {
+    "pov": "काउंटर पर सब्जेक्ट के सापेक्ष आँख के स्तर पर",
+    "framing": "मीडियम शॉट, घुटनों से सिर तक",
+    "focus": "उथली गहराई का क्षेत्र (बोकेह बैकग्राउंड), आँखों और चेहरे पर शार्प फोकस"
+  },
+
+  "subject": {
+    "gender": "महिला",
+    "age": "20 के दशक की शुरुआत में",
+    "ethnicity": "कोकेशियाई",
+    "body": {
+      "type": "घुमावदार फिट",
+      "skin": "गोरा रंग, दिखाई देने वाले छिद्रों और प्राकृतिक लालिमा के साथ यथार्थवादी त्वचा बनावट, एयरब्रश नहीं",
+      "waist": "पतली",
+      "glutes": "प्रमुख और घुमावदार (पोज़ द्वारा जोर दिया गया)",
+      "legs": "टोंड"
+    },
+
+    "hair": {
+      "color": "चमकीला कॉपर रेड",
+      "length": "लंबा, पीठ के मध्य तक पहुँचता हुआ",
+      "style": "सीधा, हाफ-अप हाई पोनीटेल के साथ, चेहरे के चारों ओर ढीले बाल",
+      "texture": "रेशमी लेकिन यथार्थवादी, रोशनी को पकड़ता हुआ"
+    },
+
+    "face": {
+      "expression": "आकर्षक मुस्कान, कंधे पर से पीछे देखते हुए आत्मविश्वास भरी नज़र",
+      "eyes": "तीखी चमकीली नीली",
+      "makeup": "फुल ग्लैमर, मैट फाउंडेशन, भारी मस्कारा, विंग्ड आईलाइनर, सॉफ्ट पिंक लिप",
+      "details": "शार्प जॉलाइन, चांदी का हुप इयररिंग दिखाई दे रहा है"
+    },
+
+    "pose": {
+      "position": "किचन आइलैंड/काउंटर के ऊपर घुटनों के बल बैठी हुई",
+      "orientation": "प्रोफाइल/साइड व्यू, धड़ को कैमरे की ओर मोड़ते हुए",
+      "back": "तेजी से धनुषाकार (लॉर्डोसिस पोज़)",
+      "hands": "सहारे के लिए जांघों/काउंटर पर टिकी हुई",
+      "head": "लेंस की ओर सीधे देखने के लिए थोड़ा बाईं ओर मुड़ा हुआ"
+    },
+
+    "outfit": {
+      "bikini": {
+        "color": "{argument name=\"bikini color\" default=\"bright yellow\"} नारंगी ट्रिम के साथ",
+        "style": "ट्रायंगल टॉप और थोंग बॉटम",
+        "fabric": "मैट स्विमवियर मटेरियल, स्ट्रैप्स पर हल्का तनाव",
+        "details": "गर्दन और कूल्हों पर बंधी डोरियाँ"
+      },
+      "accessories": {
+        "socks": "चीटोस-स्टाइल फ्लेम प्रिंट (पीला/लाल/नारंगी) वाले टखने के मोजे",
+        "jewelry": "बड़े पतले चांदी के हुप इयररिंग्स, डेल"
+      }
+    }
+  }
+}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804267806_x3g5yk_G-82wiRWIAArc6r.jpg" width="600" alt="प्रोफ़ाइल / अवतार - चीटोस थीम के साथ हाई-एंड इन्फ्लुएंसर लाइफस्टाइल फोटो - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Bananai](https://x.com/aibananai)
+- **स्रोत:** [Twitter Post](https://x.com/aibananai/status/2012887772235743238)
+- **प्रकाशित:** 18 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6592)**
+
+---
+
+### No. 16: प्रोफ़ाइल / अवतार - जेन Z इन्फ्लुएंसर पेस्टल हॉलवे में मिरर सेल्फी लेते हुए
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+एक अत्यधिक विस्तृत, फोटो-यथार्थवादी इमेज जनरेशन प्रॉम्प्ट, जिसमें Gen Z इन्फ्लुएंसर सौंदर्य के साथ एक मिरर सेल्फी है। इसमें विषय की उपस्थिति (प्लेटिनम ब्लॉन्ड स्पेस बन, विशिष्ट मेकअप), पहनावा (पेस्टल ग्रीन रश्ड ट्यूब ड्रेस, नारंगी हील्स), पोज़ (घुटनों के बल, बाल खींचते हुए), और एक विस्तृत पेस्टल-रंग का घरेलू हॉलवे वातावरण, जिसमें विशिष्ट फोन विवरण शामिल हैं, निर्दिष्ट किया गया है।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+  "meta_data": {
+    "prompt_version": "2.0",
+    "use_case": "फोटोरियलिस्टिक इमेज जनरेशन",
+    "main_subject_count": 1
+  },
+  "subject_layer": {
+    "anatomy": {
+      "demographics": {
+        "gender": "महिला",
+        "age_group": "युवा वयस्क",
+        "ethnicity": "कोकेशियाई",
+        "skin_tone": "गर्म आड़ू के अंडरटोन के साथ हल्का",
+        "build": "फिट, छोटी"
+      },
+      "face_detail": {
+        "eyes": {
+          "color": "नीली",
+          "makeup": "तेज काली विंग्ड आईलाइनर, परिभाषित पलकें"
+        },
+        "nose": "छोटी, बटन के आकार की",
+        "mouth": {
+          "shape": "खुला 'ओ' आकार (पाउट/आश्चर्यचकित)",
+          "teeth_visibility": "ऊपरी दांत दिखाई दे रहे हैं",
+          "tongue_visibility": "दांतों के पीछे थोड़ी दिखाई दे रही है",
+          "lip_color": "हल्का गुलाबी, प्राकृतिक"
+        },
+        "complexion_accents": "गालों और नाक के पुल पर गहरा गुलाबी ब्लश (धूप से सराबोर लुक)"
+      }
+      ,
+      "hair": {
+        "color": "प्लैटिनम ब्लॉन्ड",
+        "style_core": "दो मैसी हाई स्पेस बन",
+        "framing": "चेहरे को फ्रेम करती लंबी ढीली लटें",
+        "interaction": "विषय बाएं हाथ से एक लंबी लट को बगल में खींच रहा है"
+      }
+    },
+    "attire_layer": {
+      "garment_main": {
+        "item": "ट्यूब ड्रेस",
+        "length": "मिनी",
+        "fit": "टाइट/बॉडीकॉन",
+        "color": "{argument name=\"dress color\" default=\"पेस्टल ग्रीन लाइम\"}",
+        "texture": "रूच्ड फैब्रिक, प्राकृतिक क्षैतिज परतें"
+      },
+      "accessories": {
+        "neck": "मोटा फ़िरोज़ी/टील बीडेड चोकर"
+      },
+      "footwear": {
+        "type": "हाई हील्स स्टिलेटो",
+        "visibility": "उठे हुए पैर पर एक जूता दिखाई दे रहा है",
+        "color_way": "नारंगी"
+      }
+    },
+    "pose_dynamics": {
+      "posture": "फर्श पर घुटने टेककर, घुटने फैले हुए, पीठ के निचले हिस्से में हल्का आर्क",
+      "orientation": "दर्पण की ओर सामने की ओर",
+      "limb_placement": {
+        "right_arm": "फोन को चेहरे के पास पकड़े हुए ऊपर उठा हुआ",
+        "left_arm": "बालों की लट पकड़े हुए बगल में फैला हुआ",
+        "legs": "घुटने टेककर, एक पैर थोड़ा पीछे उठा हुआ"
+      }
+    }
+  },
+  "environment_layer": {
+    "setting_type": "घरेलू दालान/लैंडिंग",
+    "spatial_layout": {
+      "floor": "प्लश हल्का पीला वॉल-टू-वॉल कारपेटिंग",
+      "walls": "हल्का गुलाबी पेंट, सफेद बेसबोर्ड",
+      "background_left": "चांदी के नॉब वाला लाल आंतरिक पैनल वाला दरवाजा, सफेद लाइट स्विच",
+      "background_right": "गुलाबी रेलिंग और बैंगनी कालीन वाली सीढ़ियां"
+    }
+  },
+  "composition_and_tech": {
+    "framing": {
+      "type": "मिरर सेल्फी",
+      "angle": "आँखों के स्तर पर",
+      "prop_device": "एलाबस्टर एप्पल आईफोन स्मार्टफोन, पर्लेसेंट/इंद्रधनुषी केस, पीछे के कैमरे दिखाई दे रहे हैं"
+    },
+    "lighting": {
+      "source": "विसरित इनडोर प्राकृतिक प्रकाश",
+      "direction": "सामने/दाएं",
+      "shadows": "पीछे की दीवार पर हल्की, प्राकृतिक परछाइयाँ"
+    },
+    "aesthetic_style": {
+      "visual_core": "फोटोरियलिज्म",
+      "vibe": "जेन ज़ेड इन्फ्लूएंसर"
+    }
+  }
+}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804290245_yyhrbj_G-8HddUX0AAJbA4.jpg" width="600" alt="प्रोफ़ाइल / अवतार - जेन Z इन्फ्लुएंसर पेस्टल हॉलवे में मिरर सेल्फी लेते हुए - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804290325_vsx8to_G-8w2MhWsAANB8i.jpg" width="600" alt="प्रोफ़ाइल / अवतार - जेन Z इन्फ्लुएंसर पेस्टल हॉलवे में मिरर सेल्फी लेते हुए - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804290419_4oztcw_G-8w2OvWIAAvfYU.jpg" width="600" alt="प्रोफ़ाइल / अवतार - जेन Z इन्फ्लुएंसर पेस्टल हॉलवे में मिरर सेल्फी लेते हुए - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804291792_2opmkn_G-8HddUWsAA21S7.jpg" width="600" alt="प्रोफ़ाइल / अवतार - जेन Z इन्फ्लुएंसर पेस्टल हॉलवे में मिरर सेल्फी लेते हुए - Image 4">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [KeorUnreal](https://x.com/KeorUnreal)
+- **स्रोत:** [Twitter Post](https://x.com/KeorUnreal/status/2012881277297311760)
+- **प्रकाशित:** 18 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6621)**
+
+---
+
+### No. 17: प्रोफ़ाइल / अवतार - स्पेस बन और गुलाबी ड्रेस में यथार्थवादी मिरर सेल्फी (डुप्लीकेट)
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+एक विस्तृत JSON प्रॉम्प्ट Nano Banana Pro के लिए, जिसमें एक युवा महिला की फ़ोटोरियलिस्टिक मिरर सेल्फ़ी तैयार की गई है, जो कालीन वाले फ़र्श पर घुटनों के बल बैठी है, उसने पेस्टल गुलाबी ट्यूब ड्रेस और हाई-टॉप स्नीकर्स पहने हुए हैं, जिसमें विशिष्ट चेहरे के भाव, बालों की स्टाइलिंग (स्पेस बन) और विस्तृत परिवेश लेआउट पर ज़ोर दिया गया है।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+  "meta_data": {
+    "prompt_version": "2.0",
+    "use_case": "फोटोरियलिस्टिक इमेज जनरेशन",
+    "main_subject_count": 1
+  },
+  "subject_layer": {
+    "anatomy": {
+      "demographics": {
+        "gender": "महिला",
+        "age_group": "युवा वयस्क",
+        "ethnicity": "कोकेशियाई",
+        "skin_tone": "हल्का, गर्म पीच अंडरटोन के साथ",
+        "build": "पतली, छोटी कद की"
+      },
+      "face_detail": {
+        "eyes": {
+          "color": "नीली/ग्रे",
+          "makeup": "तेज काली विंग्ड आईलाइनर, परिभाषित पलकें"
+        },
+        "nose": "छोटी, बटन के आकार की",
+        "mouth": {
+          "shape": "खुला 'O' आकार (पॉउटी/आश्चर्यचकित)",
+          "teeth_visibility": "ऊपरी दांत दिखाई दे रहे हैं",
+          "tongue_visibility": "दांतों के पीछे थोड़ी सी दिखाई दे रही है",
+          "lip_color": "हल्का गुलाबी, प्राकृतिक"
+        },
+        "complexion_accents": "गालों और नाक के पुल पर गहरा गुलाबी ब्लश (धूप से निखरा हुआ लुक)"
+      },
+      "hair": {
+        "color": "गहरा सुनहरा से हल्का भूरा",
+        "style_core": "दो बिखरे हुए ऊंचे स्पेस बन",
+        "framing": "चेहरे को घेरती हुई लंबी ढीली लटें",
+        "interaction": "विषय अपने बाएं हाथ से एक लंबी लट को एक तरफ खींच रहा है"
+      }
+    },
+    "attire_layer": {
+      "garment_main": {
+        "item": "ट्यूब ड्रेस",
+        "length": "मिनी",
+        "fit": "टाइट/बॉडीकॉन",
+        "color": "{argument name=\"dress color\" default=\"पेस्टल गुलाबी\"}",
+        "texture": "रुच्ड फैब्रिक, प्राकृतिक क्षैतिज परतें"
+      },
+      "accessories": {
+        "neck": "मोटा फ़िरोज़ी/टील बीडेड चोकर"
+      },
+      "footwear": {
+        "type": "हाई-टॉप स्नीकर",
+        "visibility": "ऊपर उठे हुए पैर पर एक जूता दिखाई दे रहा है",
+        "color_way": "सफेद बेस, नेवी ब्लू और ग्रे पैनल के साथ"
+      }
+    },
+    "pose_dynamics": {
+      "posture": "फर्श पर घुटने टेककर, घुटने फैले हुए, हल्की निचली पीठ में आर्क",
+      "orientation": "दर्पण की ओर सामने",
+      "limb_placement": {
+        "right_arm": "फोन को चेहरे के पास पकड़े हुए ऊपर उठा हुआ",
+        "left_arm": "बालों की लट पकड़े हुए एक तरफ फैला हुआ",
+        "legs": "घुटने टेककर, एक पैर थोड़ा पीछे उठा हुआ"
+      }
+    }
+  },
+  "environment_layer": {
+    "setting_type": "घरेलू दालान/लैंडिंग",
+    "spatial_layout": {
+      "floor": "प्लश हल्का ग्रे वॉल-टू-वॉल कारपेटिंग",
+      "walls": "हल्का नीला-ग्रे पेंट, सफेद बेसबोर्ड",
+      "background_left": "सिल्वर नॉब के साथ सफेद इंटीरियर पैनल वाला दरवाजा, सफेद लाइट स्विच",
+      "background_right": "सफेद रेलिंग और ग्रे कारपेटेड सीढ़ियों वाला सीढ़ीघर"
+    }
+  },
+  "composition_and_tech": {
+    "framing": {
+      "type": "मिरर सेल्फी",
+      "angle": "आँखों के स्तर पर",
+      "prop_device": "सफेद स्मार्टफोन, पर्लेसेंट/इंद्रधनुषी केस, पीछे के कैमरे दिखाई दे रहे हैं"
+    },
+    "lighting": {
+      "source": "फैली हुई इनडोर प्राकृतिक रोशनी",
+      "direction": "सामने/दाएं",
+      "shadows": "पीछे की दीवार पर नरम, प्राकृतिक परछाइयाँ"
+    },
+    "aesthetic_style": {
+      "visual_core": "फोटोरियलिज्म",
+      "vibe": ""
+    }
+  }
+}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804287979_vtssaf_G-8kul8XQAEeLFK.jpg" width="600" alt="प्रोफ़ाइल / अवतार - स्पेस बन और गुलाबी ड्रेस में यथार्थवादी मिरर सेल्फी (डुप्लीकेट) - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Emer](https://x.com/emer_web3)
+- **स्रोत:** [Twitter Post](https://x.com/emer_web3/status/2012867953574936773)
+- **प्रकाशित:** 18 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6617)**
+
+---
+
+### No. 18: प्रोफ़ाइल / अवतार - स्पेस बन और गुलाबी ड्रेस के साथ यथार्थवादी मिरर सेल्फी
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+एक विस्तृत JSON प्रॉम्प्ट Nano Banana Pro के लिए, जिसमें एक युवा महिला की फ़ोटोरियलिस्टिक मिरर सेल्फ़ी जनरेट की गई है। महिला कालीन बिछे फ़र्श पर घुटनों के बल बैठी है, उसने पेस्टल गुलाबी ट्यूब ड्रेस और हाई-टॉप स्नीकर्स पहने हैं। इसमें चेहरे के विशिष्ट हाव-भाव, बालों की स्टाइलिंग (स्पेस बन) और विस्तृत परिवेश लेआउट पर ज़ोर दिया गया है।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+  "meta_data": {
+    "prompt_version": "2.0",
+    "use_case": "फोटोरियलिस्टिक इमेज जनरेशन",
+    "main_subject_count": 1
+  },
+  "subject_layer": {
+    "anatomy": {
+      "demographics": {
+        "gender": "महिला",
+        "age_group": "युवा वयस्क",
+        "ethnicity": "कोकेशियाई",
+        "skin_tone": "हल्का, गर्म पीच अंडरटोन के साथ",
+        "build": "पतली, छोटी"
+      },
+      "face_detail": {
+        "eyes": {
+          "color": "नीली/ग्रे",
+          "makeup": "तेज काली विंग्ड आईलाइनर, परिभाषित पलकें"
+        },
+        "nose": "छोटी, बटन के आकार की",
+        "mouth": {
+          "shape": "खुला 'ओ' आकार (पाउटी/आश्चर्यचकित)",
+          "teeth_visibility": "ऊपरी दांत दिखाई दे रहे हैं",
+          "tongue_visibility": "दांतों के पीछे थोड़ी दिखाई दे रही है",
+          "lip_color": "हल्का गुलाबी, प्राकृतिक"
+        },
+        "complexion_accents": "गालों और नाक के पुल पर गहरा गुलाबी ब्लश (धूप से सराबोर लुक)"
+      },
+      "hair": {
+        "color": "गहरा गोरा से हल्का भूरा",
+        "style_core": "दो अव्यवस्थित ऊंचे स्पेस बन",
+        "framing": "चेहरे को फ्रेम करते हुए लंबे ढीले लटें",
+        "interaction": "विषय बाएं हाथ से एक लंबी लट को एक तरफ खींच रहा है"
+      }
+    },
+    "attire_layer": {
+      "garment_main": {
+        "item": "ट्यूब ड्रेस",
+        "length": "मिनी",
+        "fit": "टाइट/बॉडीकॉन",
+        "color": "{argument name=\"dress color\" default=\"पेस्टल गुलाबी\"}",
+        "texture": "रूच्ड फैब्रिक, प्राकृतिक क्षैतिज परतें"
+      },
+      "accessories": {
+        "neck": "मोटा फ़िरोज़ी/टील बीडेड चोकर"
+      },
+      "footwear": {
+        "type": "हाई-टॉप स्नीकर",
+        "visibility": "उठे हुए पैर पर एक जूता दिखाई दे रहा है",
+        "color_way": "सफेद बेस पर नेवी ब्लू और ग्रे पैनल"
+      }
+    },
+    "pose_dynamics": {
+      "posture": "फर्श पर घुटने टेककर, घुटने फैले हुए, पीठ में हल्का झुकाव",
+      "orientation": "दर्पण की ओर सामने की ओर",
+      "limb_placement": {
+        "right_arm": "चेहरे के पास फोन पकड़े हुए ऊपर उठा हुआ",
+        "left_arm": "बालों की लट पकड़े हुए बगल में फैला हुआ",
+        "legs": "घुटने टेककर, एक पैर थोड़ा पीछे उठा हुआ"
+      }
+    }
+  },
+  "environment_layer": {
+    "setting_type": "घरेलू दालान/लैंडिंग",
+    "spatial_layout": {
+      "floor": "आलीशान हल्का ग्रे वॉल-टू-वॉल कालीन",
+      "walls": "हल्का नीला-ग्रे पेंट, सफेद बेसबोर्ड",
+      "background_left": "सिल्वर नॉब के साथ सफेद इंटीरियर पैनल वाला दरवाजा, सफेद लाइट स्विच",
+      "background_right": "सफेद रेलिंग और ग्रे कालीन वाली सीढ़ियों वाला सीढ़ीघर"
+    }
+  },
+  "composition_and_tech": {
+    "framing": {
+      "type": "मिरर सेल्फी",
+      "angle": "आँखों के स्तर पर",
+      "prop_device": "सफेद स्मार्टफोन, मोती जैसा/इंद्रधनुषी केस, पीछे के कैमरे दिखाई दे रहे हैं"
+    },
+    "lighting": {
+      "source": "फैली हुई इनडोर प्राकृतिक रोशनी",
+      "direction": "सामने/दाएं",
+      "shadows": "पीछे की दीवार पर नरम, प्राकृतिक छायाएं"
+    },
+    "aesthetic_style": {
+      "visual_core": "फोटोरियलिज्म",
+      "vibe": ""
+    }
+  }
+}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804277697_9ns3jh_G-8HddUX0AAJbA4.jpg" width="600" alt="प्रोफ़ाइल / अवतार - स्पेस बन और गुलाबी ड्रेस के साथ यथार्थवादी मिरर सेल्फी - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804278178_tuzoub_G-8HddUWsAA21S7.jpg" width="600" alt="प्रोफ़ाइल / अवतार - स्पेस बन और गुलाबी ड्रेस के साथ यथार्थवादी मिरर सेल्फी - Image 2">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Melisa♡](https://x.com/xmliisu)
+- **स्रोत:** [Twitter Post](https://x.com/xmliisu/status/2012835782151594157)
+- **प्रकाशित:** 18 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6607)**
+
+---
+
+### No. 19: प्रोफ़ाइल / अवतार - काली बिल्ली के साथ ओवरहेड स्मार्टफोन सेल्फी
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+एक अत्यधिक तकनीकी इमेज जनरेशन प्रॉम्प्ट जो स्मार्टफोन कैमरे से ली गई हाई-एंगल, प्लंजिंग ओवरहेड सेल्फ़ी का अनुकरण करने पर केंद्रित है। प्रॉम्प्ट में कैमरे की विफलता मोड (हाइलाइट क्लिपिंग, क्रोमा नॉइज़), लेंस डिस्टॉर्शन (हल्का बैरल), और कम्प्यूटेशनल फ़ोटोग्राफ़ी प्रभाव (स्किन स्मूथिंग, शार्पनिंग हैलो) को सावधानीपूर्वक परिभाषित किया गया है ताकि भौतिक यथार्थवाद को अधिकतम किया जा सके और एक विशिष्ट सौंदर्य का अनुकरण किया जा सके, जिसमें एक महिला और एक काली बिल्ली शामिल है।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+  "intent": {
+    "image_type": "सेल्फी",
+    "era_preset": "आधुनिक_मानक",
+    "notes": "प्रकाश-सामग्री के संपर्क और सेंसर की विफलता के तरीकों को परिभाषित करके भौतिक यथार्थवाद को अधिकतम करना।"
+  },
+  "subjects": {
+    "count": 1,
+    "primary": {
+      "type": "व्यक्ति",
+      "age_range": "20-25",
+      "gender_presentation": "महिला",
+      "region_target": "अनिर्दिष्ट",
+      "expression": "तटस्थ, ऊपर की ओर देख रही है",
+      "pose": "नीचे से सीधे कैमरे में देख रही है",
+      "gaze": "लेंस में देख रही है"
+    },
+    "additional": [
+      {
+        "type": "काली बिल्ली",
+        "position": "फर्श के स्तर पर, ऊपर की ओर देख रही है",
+        "material": "पारदर्शी मूंछों के साथ घना जैविक फर"
+      }
+    ]
+  },
+  "framing_and_perspective": {
+    "framing": "उच्च_कोण_गहराई",
+    "subject_fill_ratio": 0.82,
+    "camera_angle": "सीधे_ऊपर_से_नीचे",
+    "distance": "हाथ_की_लंबाई",
+    "camera_class": "स्मार्टफोन_फ्रंट",
+    "lens_equiv_mm": 24,
+    "distortion": {
+      "type": "हल्का_बैरल",
+      "strength_1to5": 4
+    },
+    "perspective_effects": {
+      "foreground_scale_emphasis_1to5": 5,
+      "nose_emphasis_1to5": 3,
+      "ear_recession_1to5": 4
+    },
+    "depth_of_field": {
+      "mode": "न्यूनतम",
+      "strength_1to5": 2,
+      "focus_target": "आँखें"
+    }
+  },
+  "lighting_and_exposure": {
+    "key_light": {
+      "type": "ओवरहेड_पैनल",
+      "direction": "ऊपर_से_नीचे",
+      "hardness_1to5": 5,
+      "halo_bloom_1to5": 2
+    },
+    "exposure_behavior": {
+      "auto_exposure": true,
+      "hdr_tone_mapping_1to5": 4,
+      "overall_brightness_1to5": 5,
+      "contrast_1to5": 3,
+      "shadow_depth_1to5": 2,
+      "highlight_overflow_1to5": 5
+    },
+    "failure_modes_active": {
+      "highlight_clipping": true,
+      "shadow_chroma_noise": true,
+      "denoise_smear": false,
+      "sharpen_halos": true,
+      "motion_blur": false,
+      "jpeg_ringing_banding": false,
+      "banding_in_gradients": false,
+      "focus_falloff_edge_softness": true
+    }
+  },
+  "computational_pipeline": {
+    "skin_smoothing": {
+      "method": "एज_अवेयर",
+      "strength_1to5": 2,
+      "specular_preservation": "आवश्यक"
+    },
+    "sharpening": {
+      "strength_1to5": 3,
+      "halo_risk_1to5": 2
+    },
+    "noise_and_denoise": {
+      "shadow_chroma_noise_1to5": 3,
+      "denoise_smear_1to5": 2,
+      "grain_strength_1to5": 2
+    },
+    "compression": {
+      "jpeg_artifacts_1to5": 1,
+      "banding_risk_1to5": 1
+    },
+    "white_balance": {
+      "mode": "ऑटो",
+      "highlight_temp_bias": "कूल",
+      "shadow_temp_bias": "तटस्थ"
+    }
+  },
+  "region_and_face_feature_sliders": {
+    "non_stereotype_policy": "लेबल_पर_स्लाइडर",
+    "beauty_mark_under_right_eye": false,
+    "sliders_1to5": {
+      "face_oval_vline_1to5": 3,
+      "cheekbone_prominence_1to5": 3,
+      "brow_definition_1to5": 3,
+      "eye_emphasis_1to5": 4,
+      "eyelid_crease_definition_1to5": 3,
+      "nose_bridge_definition_1to5": 3,
+      "lip_fullness_1to5": 3
+    }
+  }
+}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804295304_b0lxqb_G-8FTwBXgAEjkOg.jpg" width="600" alt="प्रोफ़ाइल / अवतार - काली बिल्ली के साथ ओवरहेड स्मार्टफोन सेल्फी - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Emily](https://x.com/IamEmily2050)
+- **स्रोत:** [Twitter Post](https://x.com/IamEmily2050/status/2012833771528307100)
+- **प्रकाशित:** 18 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6627)**
+
+---
+
+### No. 20: सोशल मीडिया पोस्ट - ट्रेन-विज्ञापन शैली की पुस्तक विज्ञापन छवि
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+एक विशिष्ट पुस्तक छवि के साथ 16:9 व्यावसायिक-पुस्तक-शैली का विज्ञापन बनाने के लिए एक विस्तृत जापानी प्रॉम्प्ट, जिसमें जापानी कॉपी पॉइंट भी शामिल हैं।
+
+#### 📝 प्रॉम्पट
+
+```
+कृपया एक विज्ञापन छवि बनाएं।
+
+==== विज्ञापन विनिर्देश ===
+- आस्पेक्ट रेशियो: 16:9 (क्षैतिज)
+- विज्ञापन के लिए उत्पाद: पहली संलग्न छवि में पुस्तक
+- मुख्य आकर्षक: पहली संलग्न छवि से पुस्तक को त्रि-आयामी तरीके से रखें
+- भाषा: जापानी
+- स्वाद: एक व्यावसायिक पुस्तक के लिए विज्ञापन
+
+# शामिल करने के लिए पाठ:
+- प्री-हेड कॉपी: 【रिलीज़ के लगभग एक सप्ताह बाद नया प्रिंट रन तय किया गया】
+
+पुस्तक “{argument name="book_title_en" default="Designing from Zero with AI"}” अब बिक्री पर है और अच्छा प्रदर्शन कर रही है।
+
+अमेज़न बेस्ट सेलर रैंकिंग
+वाणिज्यिक डिज़ाइन बिक्री में नंबर 1 स्थान पर (10/15 तक)
+https://t.co/QxbYpfFVj6
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1763885539326_yao7in_G6WBYReawAAcp2x.jpg" width="600" alt="सोशल मीडिया पोस्ट - ट्रेन-विज्ञापन शैली की पुस्तक विज्ञापन छवि - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [KAWAI](https://x.com/kawai_design)
+- **स्रोत:** [Twitter Post](https://x.com/kawai_design/status/1992142466255114727)
+- **प्रकाशित:** 22 नवंबर 2025
+- **भाषाएं:** ja
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=532)**
+
+---
+
+### No. 21: सोशल मीडिया पोस्ट - नैनो बनाना प्रो के साथ लंदन के आउटडोर रेस्तरां का पोर्ट्रेट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+एक शांत लंदन के आउटडोर रेस्तरां में एक खुशनुमा मार्च की सुबह एक युवा महिला के लिए एक फोटोरियलिस्टिक प्रॉम्प्ट, जिसमें शैलो डेप्थ ऑफ़ फील्ड और कैंडिड फ़ोन-फ़ोटो वाइब्स हों।
+
+#### 📝 प्रॉम्पट
+
+```
+मार्च {argument name="year in english" default="2025"} की एक ठंडी बुधवार की सुबह, {argument name="city in english" default="लंदन"} में एक आरामदायक आउटडोर रेस्तरां में बैठी एक युवा महिला की एक फोटो-यथार्थवादी छवि बनाएँ। आसमान साफ है, वसंत की हवा ताज़ा है, और शहर के जागने पर शांति महसूस होती है। वह शॉट का केंद्र बिंदु है - एक हल्का स्कार्फ पहने हुए, अपनी चाय को धीरे से हिलाते हुए, विचारशील भाव से एक तरफ देख रही है। उसके पीछे सब कुछ, वेटर के घूमने से लेकर सुबह के हल्के ट्रैफिक तक, एक सहज धुंधलापन में आ जाना चाहिए, जिससे तस्वीर को एक पल की सहज, स्पष्ट वातावरण मिले जो लापरवाही से फोन पर खींचा गया हो।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1764909307226_bcwb2i_G7QIraQaoAANflM.jpg" width="600" alt="सोशल मीडिया पोस्ट - नैनो बनाना प्रो के साथ लंदन के आउटडोर रेस्तरां का पोर्ट्रेट - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1764909309972_89pbp7_G7QIrrebwAAGCPK.jpg" width="600" alt="सोशल मीडिया पोस्ट - नैनो बनाना प्रो के साथ लंदन के आउटडोर रेस्तरां का पोर्ट्रेट - Image 2">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Johnn](https://x.com/john_my07)
+- **स्रोत:** [Twitter Post](https://x.com/john_my07/status/1996230085645623770)
+- **प्रकाशित:** 3 दिसंबर 2025
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=743)**
+
+---
+
+### No. 22: सोशल मीडिया पोस्ट - सोशल मीडिया प्रोमो कंपोजिट प्रॉम्प्ट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+एक अत्यधिक संरचित नैनो बनाना प्रो प्रॉम्प्ट, जिसे एक मिश्रित छवि बनाने के लिए डिज़ाइन किया गया है, जहाँ एक चरित्र (एक संदर्भ छवि पर आधारित) को एक सोशल मीडिया प्रोफ़ाइल पेज के स्क्रीनशॉट पर सुपरइम्पोज़ किया गया है, जो सक्रिय रूप से 'फ़ॉलो' बटन की ओर इशारा कर रहा है। यह पहचान की निरंतरता, एक हाई-एंगल सेल्फ़ी परिप्रेक्ष्य, और सब्सक्राइब बटन दबाने की नकल करने के लिए विस्तृत हाथ के इशारों को निर्दिष्ट करता है, जिसका लक्ष्य एक इन्फ्लुएंसर प्रोमो शैली है।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+  "edit_type": "creative_composite_layering",
+
+  "source": {
+    "_hint": "आधार तर्क: कैरेक्टर (संदर्भ 1) बैकग्राउंड इमेज (संदर्भ 2) के ऊपर सुपरइम्पोज्ड है।",
+    "mode": "EDIT",
+    "reference_images": {
+      "first": "foreground_character_person",
+      "second": "background_scenery_or_pattern"
+    },
+    "preserve_from_first": {
+      "same_person_or_group": true,
+      "same_faces": true,
+      "same_hairstyles": true,
+      "same_outfits": true
+    }
+  },
+
+  "identity": {
+    "keep_identity_consistent": true,
+    "expression": "bright_engaging_smile_at_camera"
+  },
+
+  "camera_effect": {
+    "_hint": "हाई-एंगल सेल्फी स्टाइल, हाथ और चेहरे के बीच गहराई का एहसास पैदा करता है।",
+    "perspective": "high_angle_shot_looking_down",
+    "style": "social_media_call_to_action",
+    "depth_of_field": "focus_on_face_and_pointing_finger",
+    "framing": "character_centered_with_space_at_top_right"
+  },
+
+  "pose": {
+    "_hint": "मुख्य क्रिया: लेटा हुआ है लेकिन 'फॉलो' बटन क्षेत्र (ऊपर दाईं ओर) की ओर सक्रिय रूप से इशारा कर रहा है।",
+    "pose_style": "lying_down_or_reclining_on_back",
+    "face_direction": "looking_directly_up_into_lens",
+    "hand_gestures": {
+      "right_hand_action": "pointing_index_finger",
+      "target_direction": "upper_right_corner_45_degrees",
+      "purpose": "mimicking_pressing_subscribe_button",
+      "arm_position": "extended_towards_camera_top_right"
+    },
+    "body_language": "inviting_and_energetic",
+    "style_tags": [
+      "kpop_idol_fan_service",
+      "influencer_promo_style",
+      "dynamic_perspective"
+    ]
+  },
+
+  "background_integration": {
+    "_hint": "दूसरी संदर्भ छवि पृष्ठभूमि/फर्श है।",
+    "method": "full_background_replacement",
+    "target_area": "entire_canvas_behind_character",
+    "content_source": "reference_image_second",
+    "perspective_match": "flat_lay_style",
+    "rules": {
+      "character_must_be_top_layer": true,
+      "leave_space_in_upper_right_for_ui": true
+    }
+  },
+
+  "composition": {
+    "_hi": ""
+  }
+}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890722190_d6cx29_G_Fa-sGXwAASQrG.jpg" width="600" alt="सोशल मीडिया पोस्ट - सोशल मीडिया प्रोमो कंपोजिट प्रॉम्प्ट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [BeautyVerse](https://x.com/BeautyVerse_Lab)
+- **स्रोत:** [Twitter Post](https://x.com/BeautyVerse_Lab/status/2013490554466939282)
+- **प्रकाशित:** 20 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6821)**
+
+---
+
+### No. 23: सोशल मीडिया पोस्ट - अल्ट्रा-फोटोरियलिस्टिक डार्क इन्फ्लुएंसर रियलिज्म प्रॉम्प्ट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+एक लक्जरी पेंटहाउस ड्रेसिंग रूम में शीशे के सामने सेल्फी लेती हुई एक महिला का अत्यधिक विस्तृत JSON-स्वरूपित प्रॉम्प्ट, जिसमें डार्क इन्फ्लुएंसर रियलिज्म, कम रोशनी और प्राकृतिक त्वचा की बनावट पर जोर दिया गया है।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+  "meta": {
+    "aspect_ratio": "9:16",
+    "quality": "अल्ट्रा_फोटोरियलिस्टिक",
+    "resolution": "8k",
+    "camera": "iPhone 15 Pro",
+    "lens": "26mm",
+    "style": "डार्क इन्फ्लुएंसर रियलिज्म, लो लाइट आईफोन लुक, नेचुरल स्किन टेक्सचर, सटल ग्रेन, इम्परफेक्ट हैंडहेल्ड फ्रेमिंग"
+  },
+  "scene": {
+    "location": "पेंटहाउस लक्ज़री ड्रेसिंग रूम",
+    "environment": [
+      "फर्श से छत तक के शीशे के पैनल",
+      "काले चमकदार अलमारी के दरवाजे",
+      "गर्म बेज वेलवेट कुर्सी",
+      "बिखरी हुई चीज़ों के साथ खुली ज्वेलरी ट्रे",
+      "कांच से दिखती धुंधली शहर की क्षितिज"
+    ],
+    "time": "आधी रात के बाद",
+    "atmosphere": "निजी, महंगा, पार्टी के बाद की गर्मी, खतरनाक रूप से अंतरंग"
+  },
+  "lighting": {
+    "type": "लो एम्बिएंट + वार्म एक्सेंट",
+    "sources": [
+      "विषय के पीछे गर्म मंद लैंप",
+      "अलमारी के शेल्फ के अंदर छोटी LED स्ट्रिप्स",
+      "खिड़की से हल्की शहर की चमक"
+    ],
+    "direction": "पीछे + साइड रिम लाइट कूल्हों, कमर और छाती को आकार देती हुई",
+    "effect": "गहरी छायाएं, वक्रों पर गर्म हाइलाइट्स, सिनेमैटिक अंधेरा, सूक्ष्म आईफोन नॉइज़"
+  },
+  "subject": {
+    "gender": "{argument name=\"gender\" default=\"female\"}",
+    "age_vibe": "युवा वयस्क",
+    "ethnicity": "पूर्वी यूरोपीय गोरी",
+    "body": {
+      "type": "स्लिम आवरग्लास",
+      "chest": "बहुत भरा हुआ और भारी उपस्थिति",
+      "waist": "पतली",
+      "hips": "गोल और उठे हुए",
+      "legs": "लंबे, चिकने, सुरुचिपूर्ण"
+    },
+    "skin": {
+      "tone": "गर्म कम रोशनी की चमक के साथ पोर्सिलेन",
+      "texture": "असली रोमछिद्र, प्राकृतिक चमक, एयरब्रश नहीं"
+    },
+    "hair": {
+      "color": "प्लैटिनम ब्लॉन्ड",
+      "style": "लंबे ढीले लहरदार बाल",
+      "details": "गर्म लैंप की रोशनी में चमकती हाइलाइट्स"
+    },
+    "face": {
+      "structure": "बहुत सुंदर, गुड़िया जैसी",
+      "expression": "शांत आत्मविश्वास",
+      "eyes": "हल्की नीली, आधी झुकी हुई",
+      "mouth": "पूरे होंठ हल्के से खुले हुए",
+      "makeup": "सॉफ्ट ग्लैम, भारी पलकें, सूक्ष्म कंटूर, चमकदार होंठ"
+    }
+  },
+  "pose": {
+    "overall": "मिरर सेल्फी, 3/4 कोण पर खड़ी, गहरा आर्क",
+    "lower_body": {
+      "legs": "एक पैर सीधा, दूसरा घुटना हल्का मुड़ा हुआ",
+      "stance": "स्थिर और जानबूझकर"
+    },
+    "hips": {
+      "position": "पीछे की ओर धकेले हुए और हल्के से झुके हुए",
+      "effect": "छाया-सिलुएट के साथ कूल्हे फ्रेम पर हावी होते हैं"
+    },
+    "torso": {
+      "arch": "गहरा निचला-पीठ का आर्क",
+      "chest": "स्वाभाविक रूप से आगे",
+      "posture": "शांत प्रभुत्व, मुद्रीकृत आत्मविश्वास"
+    },
+    "arms": {
+      "one_arm": "हाथ हल्के से शीशे के किनारे को छू रहा है",
+      "other_arm": "फोन को कूल्हे के पास नीचे पकड़े हुए"
+    },
+    "head": {
+      "tilt": "हल्का झुकाव",
+      "gaze": "शीशे के माध्यम से फोन स्क्रीन को देख रही है, बेफिक्र"
+    }
+  },
+  "outfit": {
+    "clothing": {
+      "top": {
+        "type": "अल्ट्रा-थिन ब्लैक स्ट्रेच क्रॉप टॉप",
+        "fit": "टाइट, ब्रालेस, गर्म रोशनी में हल्की पारदर्शिता",
+        "details": "कपड़े का तनाव और सूक्ष्म कंटूर दिखाई दे रहा है, सुरुचिपूर्ण लेकिन स्पष्ट"
+      },
+      "bott": ""
+    }
+  }
+}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890742772_2kidkw_G-fbe_DWIAEJy3e.jpg" width="600" alt="सोशल मीडिया पोस्ट - अल्ट्रा-फोटोरियलिस्टिक डार्क इन्फ्लुएंसर रियलिज्म प्रॉम्प्ट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [babydoll](https://x.com/bananababydoll)
+- **स्रोत:** [Twitter Post](https://x.com/bananababydoll/status/2013488410506179036)
+- **प्रकाशित:** 20 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6843)**
+
+---
+
+### No. 24: सोशल मीडिया पोस्ट - नए साल के हेयरस्टाइल ग्रिड प्रॉम्प्ट (महिला)
+
+![Language-ZH](https://img.shields.io/badge/Language-ZH-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+नैनो बनाना प्रो (Nano Banana Pro) के लिए एक प्रॉम्प्ट जो एक ही महिला विषय के विभिन्न हेयर स्टाइल (लंबे सीधे बाल, ऊंची पोनीटेल, मैसी बन, पिक्सी कट, आदि) के 4x3 ग्रिड कोलाज को उत्पन्न करने के लिए डिज़ाइन किया गया है। यह चेहरे की विशेषताओं में सख्त निरंतरता, तटस्थ कपड़े/मेकअप, सॉफ्ट स्टूडियो लाइटिंग और फोटोरियलिस्टिक त्वचा की बनावट पर जोर देता है, जिससे हेयर स्टाइल प्रेरणा के लिए एक पेशेवर पोर्ट्रेट सीरीज़ बनती है।
+
+#### 📝 प्रॉम्पट
+
+```
+यह एक उच्च-गुणवत्ता वाला फोटो कोलाज है, जिसमें एक ही व्यक्ति को पूरी तरह से समान चेहरे की विशेषताओं और भाव के साथ, कई फ्रेम में दिखाया गया है, प्रत्येक में एक अलग हेयरस्टाइल है। प्रत्येक फ्रेम एक अद्वितीय हेयरस्टाइल प्रदर्शित करता है, जैसे कि {argument name="Hairstyle List" default="लंबे सीधे बाल, ऊंची पोनीटेल, मैसी बन, पिक्सी कट, ब्रेडेड क्राउन, सॉफ्ट वेव्स, बैंग्स के साथ शॉर्ट बॉब, लो बन, साइड ब्रेड, और खुले कर्ल"}। सभी तस्वीरों में एक समान तटस्थ कपड़े और मेकअप, सॉफ्ट स्टूडियो लाइटिंग, एक गर्म धुंधला बैकग्राउंड, यथार्थवादी त्वचा की बनावट, लगातार चेहरे की समरूपता, अत्यधिक विवरण, एडिटोरियल ब्यूटी स्टाइल, 4x3 ग्रिड लेआउट, पेशेवर पोर्ट्रेट फोटो का उपयोग किया गया है।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890721130_1ebzv7_G_FVPjNW0AAQGr2.jpg" width="600" alt="सोशल मीडिया पोस्ट - नए साल के हेयरस्टाइल ग्रिड प्रॉम्प्ट (महिला) - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Michelle](https://x.com/Michell81147285)
+- **स्रोत:** [Twitter Post](https://x.com/Michell81147285/status/2013485190346350696)
+- **प्रकाशित:** 20 जनवरी 2026
+- **भाषाएं:** zh
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6820)**
+
+---
+
+### No. 25: सोशल मीडिया पोस्ट - विंटेज कैसीनो ग्लैमर पोर्ट्रेट प्रॉम्प्ट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+कैसीनो फ्लोर पर एक ऊंचे स्टूल पर बैठे व्यक्ति का विंटेज और सुरुचिपूर्ण पोर्ट्रेट बनाने के लिए एक विस्तृत नैनो बनाना प्रॉम्प्ट। यह व्यक्ति के पहनावे (रिनस्टोन स्ट्रैप्स वाली काली मिनी स्लिप ड्रेस, चंकी प्लेटफॉर्म सैंडल), वातावरण (साइकेडेलिक पैटर्न वाला कालीन, टफ्टेड लाल बार स्टूल, स्लॉट मशीन मार्की) और तकनीकी कैमरा सेटिंग्स (डायरेक्ट ऑन-कैमरा फ्लैश, एक्सट्रीम लो एंगल, 2000 के दशक की डिजिटल कॉम्पैक्ट कैमरा सिमुलेशन) को निर्दिष्ट करता है ताकि एक हाई-कॉन्ट्रास्ट, रेट्रो लास वेगास सौंदर्य प्राप्त किया जा सके।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+  "image_generation_request": {
+    "meta_settings": {
+      "aspect_ratio": "9:16",
+      "model_version": "v6.0",
+      "stylize_value": 250,
+      "quality": "High"
+    },
+    "subject_definition": {
+      "identity_source": {
+        "method": "Image Reference",
+        "instruction": "अपलोड की गई संदर्भ छवि से चेहरे की विशेषताओं और बालों को सख्ती से बनाए रखें।"
+      },
+      "body_language": {
+        "pose": "एक ऊँचे स्टूल पर बैठी हुई, शरीर बाईं ओर 30 डिग्री पर झुका हुआ, पैरों को घुटने पर सुरुचिपूर्ण ढंग से क्रॉस किया हुआ ताकि सिल्हूट लंबा दिखे।",
+        "hands": "आराम से ऊपरी जांघों पर रखे हुए, उंगलियाँ ढीली, अंगूठियाँ दिखाते हुए।",
+        "gaze": "कैमरे के लेंस की ओर थोड़ा नीचे या सीधे फ्लैश में देख रही है।"
+      }
+    },
+    "fashion_and_styling": {
+      "garment_main": {
+        "item": "काली मिनी स्लिप ड्रेस",
+        "fabric": "साटन या हाई-शीन सिल्क ब्लेंड",
+        "fit": "त्वचा से चिपकी हुई, फिटेड बॉडीकॉन सिल्हूट",
+        "details": [
+          "चमकदार राइनस्टोन से बनी स्पेगेटी स्ट्रैप्स",
+          "डीप स्कूप नेकलाइन",
+          "पैरों को उजागर करने वाली मिनी हेमलाइन"
+        ]
+      },
+      "footwear": {
+        "item": "प्लेटफ़ॉर्म सैंडल",
+        "style": "मोटा ब्लॉक हील, 1990 के दशक/Y2K से प्रेरित",
+        "material": "काला पेटेंट लेदर या साटन",
+        "details": "सिल्वर बकल एंकल स्ट्रैप, ओपन टो"
+      }
+    },
+    "jewelry": {
+      "ears": "बड़े स्टर्लिंग सिल्वर हूप इयररिंग्स",
+      "hands": "कई नाजुक सिल्वर स्टैकिंग रिंग्स"
+    }
+    },
+    "environmental_context": {
+      "location": "विंटेज कैसीनो फ्लोर",
+      "flooring": {
+        "type": "पैटर्न वाला कालीन",
+        "texture": "घिसा हुआ नायलॉन",
+        "design": "टील, बर्न्ट ऑरेंज और रॉयल ब्लू में साइकेडेलिक घुमाव",
+        "vibe": "रेट्रो लास वेगास सौंदर्य"
+      },
+      "furniture": {
+        "item": "कैसीनो बार स्टूल",
+        "material": "टफ्टेड लाल फॉक्स लेदर सीट",
+        "base": "फुटरेस्ट के साथ धूमिल कांस्य या सोने का धातु का पेडस्टल"
+      },
+      "props_and_background": {
+        "primary_prop": "स्लॉट मशीन",
+        "prop_details": "रोशनी वाली मार्की जिस पर '{argument name=\"Slot Machine Marquee\" default=\"TRIPLE JACKPOT GEMS\"}' लिखा है, चमकते बटन, ग्लास स्क्रीन के प्रतिबिंब",
+        "atmosphere": "धुएँ वाला, भीड़भाड़ वाला, धुंधली रोशनी वाला बैकग्राउंड जिसमें अन्य मशीनों से बोकेह लाइट्स हैं"
+      }
+    },
+    "photography_technical": {
+      "camera_simulation": "2000 के दशक की शुरुआत का डिजिटल कॉम्पैक्ट कैमरा (जैसे Sony Cybershot या Canon PowerShot)",
+      "lighting_style": {
+        "type": "डायरेक्ट ऑन-कैमरा फ्लैश",
+        "characteristics": [
+          "विषय के ठीक पीछे कठोर परछाई",
+          "उच्च कंट्रास्ट",
+          "त्वचा और कपड़े पर अत्यधिक उजागर स्पेक्युलर हाइलाइट्स",
+          "विग्नेटेड कोने"
+        ]
+      },
+      "composition": {
+        "angle": "अत्यधिक निम्न कोण (वर्म्स-आई व्यू)",
+        "focus": "विषय पर तीखा फोकस, बैकग्राउंड पर हल्का धुंधलापन",
+        "framing": "पूरे शरीर का शॉट जिसमें जोर दिया गया है"
+      }
+    }
+}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890722879_12446f_G_EOXDUXMAARheL.jpg" width="600" alt="सोशल मीडिया पोस्ट - विंटेज कैसीनो ग्लैमर पोर्ट्रेट प्रॉम्प्ट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Adam也叫吉米](https://x.com/Adam38363368936)
+- **स्रोत:** [Twitter Post](https://x.com/Adam38363368936/status/2013406753770119423)
+- **प्रकाशित:** 20 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6822)**
+
+---
+
+### No. 26: सोशल मीडिया पोस्ट - शैगी फ़ॉक्स फ़र् के साथ आरामदायक रेट्रो लाउंजवियर
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+Nano Banana Pro के लिए एक प्रॉम्प्ट, जो 'अल्टीमेट लाउंजवियर' की इमेज बनाने पर केंद्रित है, जिसमें आरामदायक, फैशन मैगज़ीन जैसी सुंदरता हो। अधिकतम फ़्लफ़नेस प्राप्त करने के लिए 'शैगी फ़ॉक्स फ़र' और 'लॉन्ग पाइल' शब्दों को लेयर करना मुख्य तकनीक है, जिसे स्टाइलिश, आरामदायक माहौल के लिए रेट्रो फ़र्नीचर के साथ जोड़ा गया है।
+
+#### 📝 प्रॉम्पट
+
+```
+'अल्टीमेट लाउंजवियर' इमेज जनरेट की गई। इस फूली बनावट को पाने के लिए मुख्य बात "{argument name="material1" default="Shaggy faux fur"}" और "{argument name="material2" default="Long pile"}" की लेयरिंग है। रेट्रो फर्नीचर के साथ मिलकर, यह एक फैशन पत्रिका की याद दिलाता हुआ आरामदायक माहौल बनाता है।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890731238_orcxmo_G_ECNkPWoAAexds.jpg" width="600" alt="सोशल मीडिया पोस्ट - शैगी फ़ॉक्स फ़र् के साथ आरामदायक रेट्रो लाउंजवियर - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890731224_365i9r_G_ECNkPWQAAKPLn.jpg" width="600" alt="सोशल मीडिया पोस्ट - शैगी फ़ॉक्स फ़र् के साथ आरामदायक रेट्रो लाउंजवियर - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890731264_6a6xnv_G_ECNjraoAIhBrg.jpg" width="600" alt="सोशल मीडिया पोस्ट - शैगी फ़ॉक्स फ़र् के साथ आरामदायक रेट्रो लाउंजवियर - Image 3">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [はると@AIクリエイター](https://x.com/ai_buty)
+- **स्रोत:** [Twitter Post](https://x.com/ai_buty/status/2013392950676594917)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6832)**
+
+---
+
+### No. 27: सोशल मीडिया पोस्ट - परिचारिका निजी जेट मोबाइल फोटोग्राफी संपादकीय
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+एक निजी जेट के बगल में हवाई अड्डे के रनवे पर एक सुडौल एयर होस्टेस की अति-यथार्थवादी मोबाइल फोटोग्राफी छवि (iPhone 15 Pro Max सौंदर्य) बनाने के लिए एक अत्यधिक विस्तृत JSON प्रॉम्प्ट। यह उसके पहनावे (नेवी पेंसिल स्कर्ट, लेस बिकनी टॉप का संकेत), गतिशील मुद्रा, तेज़ दोपहर की धूप और एक स्पष्ट सोशल मीडिया सौंदर्य को निर्दिष्ट करता है।
+
+#### 📝 प्रॉम्पट
+
+```
+[
+  {
+    "metadata": {
+      "title": "स्टुअर्डेस प्राइवेट जेट संपादकीय",
+      "style": "अति-यथार्थवादी मोबाइल फोटोग्राफी",
+      "target_device": "iPhone 15 Pro Max"
+    },
+    "subject": {
+      "age": "30 के दशक के मध्य में",
+      "ethnicity": "कोकेशियाई/भूमध्यसागरीय मिश्रण",
+      "hair": {
+        "style": "लंबे ओम्ब्रे वेव्स",
+        "color": "ब्रूनेट रूट्स से सुनहरी गोरी युक्तियों तक संक्रमण",
+        "texture": "घने और मुलायम"
+      },
+      "physique": {
+        "body_type": "फिट सुडौल आवरग्लास",
+        "bust": "पूर्ण प्राकृतिक आयतन, प्रमुख क्लीवेज",
+        "features": "गहरे घुमावदार कूल्हे, टोंड कमर, चमकदार त्वचा की बनावट"
+      },
+      "makeup": "हल्का प्राकृतिक सौंदर्य, हल्का मस्कारा, न्यूड लिप ग्लॉस, सूक्ष्म चमकदार हाइलाइटर",
+      "expression": "आत्मविश्वासी, आकर्षक, हल्की चंचल मुस्कान"
+    },
+    "pose": {
+      "description": "गतिशील 'गर्ल पोज़'",
+      "hand_placement": {
+        "right_hand": "कूल्हे के वक्र को उभारने के लिए कमर पर मजबूती से",
+        "left_hand": "सिर के ऊपर खूबसूरती से उठाई हुई, उंगलियां थोड़ी फैली हुई"
+      },
+      "posture": "वजन एक पैर पर स्थानांतरित, पीठ में हल्का मेहराब"
+    },
+    "attire": {
+      "outerwear": "पेशेवर नेवी ब्लू स्टुअर्डेस यूनिफॉर्म, कंधों पर लपेटा हुआ या छोड़ा हुआ सिला हुआ ब्लेज़र",
+      "top": "क्रिस्प सफेद बटन-डाउन शर्ट, हल्के डीकोलेटेज बनाने के लिए ऊपर से खुली हुई",
+      "undergarment": "शर्ट के खुले हिस्से से झांकता हुआ काले पैटर्न वाले लेस बिकनी टॉप का दृश्यमान संकेत",
+      "bottom": "हाई-वेस्टेड नेवी पेंसिल स्कर्ट, टाइट फिट",
+      "accessories": "छोटे सोने के हूप इयररिंग्स, नाजुक सोने का हार"
+    },
+    "environment": {
+      "location": "एयरपोर्ट टरमैक, एक लक्जरी प्राइवेट जेट के बगल में",
+      "jet_details": "चिकना धात्विक सफेद धड़, क्रोम एक्सेंट, एयरस्टेयर दरवाजा तैनात",
+      "background": "साफ नीला आकाश, दूर की रनवे हीट हेज़, धूप से लथपथ कंक्रीट"
+    },
+    "photography": {
+      "camera_model": "iPhone 15 Pro, मुख्य कैमरा",
+      "focal_length": "24mm वाइड एंगल",
+      "lighting": "तेज दोपहर की धूप, प्राकृतिक छाया, उच्च कंट्रास्ट, हल्का लेंस फ्लेयर",
+      "technical_traits": "गहरी डेप्थ ऑफ़ फील्ड, तेज त्वचा की सूक्ष्म-बनावट, मोबाइल HDR प्रोसेसिंग, 4k रेज़ोल्यूशन, कैंडिड सोशल मीडिया सौंदर्य",
+      "composition": "पूरे शरीर का शॉट, ऊंचाई और वक्रों पर जोर देने के लिए थोड़ा कम कोण"
+    }
+  }
+]
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890658898_88efkj_G_D49X3W4AAqNyk.jpg" width="600" alt="सोशल मीडिया पोस्ट - परिचारिका निजी जेट मोबाइल फोटोग्राफी संपादकीय - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890658913_ku55jm_G_D49XqWgAApZv8.jpg" width="600" alt="सोशल मीडिया पोस्ट - परिचारिका निजी जेट मोबाइल फोटोग्राफी संपादकीय - Image 2">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Maya](https://x.com/mayadelmare)
+- **स्रोत:** [Twitter Post](https://x.com/mayadelmare/status/2013382894891212811)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6727)**
+
+---
+
+### No. 28: सोशल मीडिया पोस्ट - एना डी अरमास से प्रेरित ऑफिस संपादकीय पोर्ट्रेट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+एना डी अरमास से प्रेरित एक महिला के अति-यथार्थवादी, मैगज़ीन-कवर-गुणवत्ता वाले क्लोज-अप पोर्ट्रेट को जनरेट करने के लिए एक अत्यधिक विस्तृत JSON प्रॉम्प्ट। यह एक चमकीले लाल रंग की टू-पीस पोशाक, एथलेटिक कद-काठी, हल्की पसीने की चमक वाली चमकदार त्वचा और कागज़ों के ढेर के साथ एक हल्के से धुंधले कार्यालय पृष्ठभूमि को निर्दिष्ट करता है, जिसमें स्टूडियो सिनेमैटिक लाइटिंग का उपयोग किया गया है।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+  "type": "image_generation_prompt",
+  "concept": {
+    "description": "{argument name=\"celebrity name\" default=\"एना डी आर्मस\"} से प्रेरित विशेषताओं वाली एक खूबसूरत महिला का हाइपर-रियलिस्टिक, मैगज़ीन-कवर-गुणवत्ता वाला क्लोज-अप पोर्ट्रेट",
+    "intent": "सिनेमैटिक यथार्थवाद के साथ हाई-फ़ैशन संपादकीय फोटोग्राफी",
+    "originality_note": "विषय एना डी आर्मस से प्रेरित एक लुक-अलाइक है, न कि उसकी सटीक प्रतिकृति"
+  },
+  "subject": {
+    "gender": "महिला",
+    "age_range": "शुरुआती 30 के दशक",
+    "ethnicity": "लैटिना / क्यूबा-स्पेनिश प्रेरित",
+    "facial_features": {
+      "structure": "मुलायम अंडाकार चेहरा, सुरुचिपूर्ण गाल की हड्डियाँ, नाजुक जॉलाइन",
+      "eyes": "बड़ी बादाम के आकार की आँखें, गर्म भूरा रंग, आरामदेह पलकें",
+      "lips": "भरे हुए, प्राकृतिक होंठ थोड़े खुले हुए",
+      "expression": "शिथिल, शांत, सूक्ष्म रूप से मोहक, आत्मविश्वास से भरा"
+    },
+    "body_visibility": {
+      "framing": "कमर के नीचे तक फैला हुआ क्लोज-अप पोर्ट्रेट",
+      "posture": "सीधा लेकिन आरामदेह, प्राकृतिक संपादकीय मुद्रा"
+    }
+  },
+  "body": {
+      "build": "एथलेटिक और दुबला",
+      "musculature": [
+        "परिभाषित पेट की मांसपेशियां",
+        "टोंड भुजाएं",
+        "मजबूत जांघें"
+   }
+  },
+  "wardrobe": {
+    "outfit_type": "दो-पीस आउटफिट",
+    "color": "गहरा चमकीला लाल",
+    "top": {
+      "style": "फिटेड, न्यूनतम, फैशन-फॉरवर्ड",
+      "fabric": "चिकना, थोड़ा परावर्तक सामग्री"
+    },
+    "bottom": {
+      "style": "मिनी स्कर्ट",
+      "fit": "फॉर्म-फिटिंग, आधुनिक कट",
+      "visibility": "कमर के नीचे स्पष्ट रूप से दिखाई दे रहा है"
+    }
+  },
+  "skin_and_texture": {
+    "skin_quality": "अत्यधिक विस्तृत, प्राकृतिक छिद्र दिखाई दे रहे हैं",
+    "finish": "चमकदार, दीप्तिमान",
+    "effect": "धड़ और छाती पर सूक्ष्म पसीना या तेल की चमक, यथार्थवाद को बढ़ाती है",
+    "tone": "गर्म, स्वस्थ चमक"
+  },
+  "hair_and_makeup": {
+    "hair": {
+      "style": "नरमी से स्टाइल किए गए, ढीली लहरें",
+      "color": "गहरा भूरा",
+      "texture": "थोड़ी गति के साथ प्राकृतिक चमक"
+    },
+    "makeup": {
+      "style": "संपादकीय ग्लैमर",
+      "details": "ओस वाली त्वचा, धीरे से परिभाषित आँखें, थोड़ी चमक के साथ प्राकृतिक होंठ"
+    }
+  },
+  "background": {
+    "environment": "इनडोर सेटिंग",
+    "primary_elements": [
+      "डेस्क या टेबल की सतह",
+      "कागजों के ढेर"
+    ],
+    "paper_details": {
+      "brightness": "आंशिक रूप से चमकीला सफेद",
+      "arrangement": "थोड़ा अस्त-व्यस्त, स्तरित ढेर",
+      "focus": "विषय के प्रभुत्व को बनाए रखने के लिए धीरे से धुंधला"
+    },
+    "depth_of_field": "उथला, सिनेमैटिक बोकेह"
+  },
+  "lighting": {
+    "style": "स्टूडियो सिनेमैटिक लाइटिंग",
+    "key_light": "नरम लेकिन दिशात्मक, चेहरे की संरचना को उजागर करता है",
+    "fill_light": "त्वचा के विवरण को संरक्षित करने के लिए कोमल फिल",
+    "highlights": "चमकदार त्वचा वाले क्षेत्रों पर जोर दिया गया",
+    "shadows": "नरम, नियंत्रित, मैगज़ीन-शैली का कंट्रास्ट"
+  },
+  "camera": {
+    "shot_type": "क्लोज-अप पोर्ट्रेट",
+    "lens": "85mm प्राइम लेंस",
+    "aperture": "f/1.8",
+    "focus": "आँखों पर बिल्कुल स्पष्ट",
+    "sens": ""
+  }
+}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890657609_tc4s5n_G_DmfveWsAAMRrU.jpg" width="600" alt="सोशल मीडिया पोस्ट - एना डी अरमास से प्रेरित ऑफिस संपादकीय पोर्ट्रेट - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890657539_vhs88q_G_Dmf3UW8AEb1yc.jpg" width="600" alt="सोशल मीडिया पोस्ट - एना डी अरमास से प्रेरित ऑफिस संपादकीय पोर्ट्रेट - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890657668_k3r9rb_G_DmfxnXoAAlUIp.jpg" width="600" alt="सोशल मीडिया पोस्ट - एना डी अरमास से प्रेरित ऑफिस संपादकीय पोर्ट्रेट - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890658519_89hgql_G_Dmf7EXUAAH--v.jpg" width="600" alt="सोशल मीडिया पोस्ट - एना डी अरमास से प्रेरित ऑफिस संपादकीय पोर्ट्रेट - Image 4">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [KeorUnreal](https://x.com/KeorUnreal)
+- **स्रोत:** [Twitter Post](https://x.com/KeorUnreal/status/2013362480471314461)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6726)**
+
+---
+
+### No. 29: सोशल मीडिया पोस्ट - कैरेक्टर रिप्लेसमेंट के लिए iPhone मिरर सेल्फी फ़ोटोग्राफ़ी प्रॉम्प्ट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+एक अत्यधिक विस्तृत JSON-स्वरूपित प्रॉम्प्ट जिसे अल्ट्रा-रियलिस्टिक iPhone मिरर सेल्फी बनाने के लिए डिज़ाइन किया गया है। यह 8K रिज़ॉल्यूशन, Apple स्मार्ट HDR प्रोसेसिंग और विस्तृत विषय विशेषताओं (पोज़, कपड़े, बनावट) जैसे जटिल तकनीकी मापदंडों को निर्दिष्ट करता है, जबकि डिफ़ॉल्ट विषय को दिए गए संदर्भ कैरेक्टर से बदलने की स्पष्ट रूप से आवश्यकता होती है, जिससे यह पहचान-लॉक की गई इमेज जनरेशन के लिए आदर्श बन जाता है।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+  "prompt_type": "iphone_mirror_selfie_photography",
+  "capture_device": {
+    "device": "iPhone Pro",
+    "camera_mode": "मिरर सेल्फी - पोर्ट्रेट",
+    "lens_equivalent": "iPhone रियर वाइड लेंस",
+    "processing": "Apple स्मार्ट HDR + डीप फ्यूजन",
+    "look": "प्राकृतिक, साफ, यथार्थवादी दर्पण प्रतिबिंब"
+  },
+  "quality": {
+    "resolution": "8K",
+    "sharpness": "उच्च प्राकृतिक शार्पनेस",
+    "detail_level": "अत्यधिक सूक्ष्म विवरण",
+    "texture": "असली कपड़ा, असली त्वचा की बनावट",
+    "noise": "बहुत सूक्ष्म प्राकृतिक iPhone सेंसर नॉइज़",
+    "dynamic_range": "संतुलित हाइलाइट्स और शैडो"
+  },
+  "subject": {
+    "type": "महिला पात्र",
+    "identity": "{argument name=\"reference character\" default=\"REFERENCE_CHARACTER\"}",
+    "replacement_instruction": "पोज़, शरीर के अनुपात, प्रकाश व्यवस्था, प्रतिबिंब और यथार्थवाद को बनाए रखते हुए मूल लड़की को दिए गए संदर्भ पात्र से बदलें",
+    "age": "वयस्क",
+    "body": {
+      "build": "फिट, स्त्रैण, प्राकृतिक वक्र",
+      "proportions": "यथार्थवादी मानव शरीर रचना",
+      "skin": "प्राकृतिक त्वचा की बनावट, दिखाई देने वाले छिद्र, कोई स्मूथिंग नहीं"
+    },
+    "expression": {
+      "emotion": "शांत, आत्मविश्वासी, आरामदायक",
+      "face": "तटस्थ नरम अभिव्यक्ति",
+      "gaze": "दर्पण के माध्यम से फोन स्क्रीन पर देख रही है"
+    },
+    "pose": {
+      "position": "बिस्तर के किनारे पर बैठी हुई",
+      "legs": "एक साथ, पैर फर्श को छूते हुए",
+      "arms": "एक हाथ में फोन पकड़े हुए, दूसरा हाथ बिस्तर पर टिका हुआ",
+      "posture": "सीधी लेकिन आरामदायक"
+    },
+    "hair": {
+      "style": "लंबे, हल्के घुंघराले",
+      "texture": "प्राकृतिक वॉल्यूम, अलग-अलग बाल दिखाई दे रहे हैं"
+    }
+  },
+  "clothing": {
+    "outfit": "टाइट वन-पीस बॉडीसूट",
+    "design": "{argument name=\"bodysuit design\" default=\"लाल मकड़ी के जाले के पैटर्न के साथ काला आधार\"}",
+    "fit": "फॉर्म-फिटिंग, एथलेटिक",
+    "fabric": {
+      "material": "स्ट्रेच सिंथेटिक फैब्रिक",
+      "texture": "सूक्ष्म चमक के साथ चिकना",
+      "behavior": "शरीर को स्वाभाविक रूप से गले लगाता हुआ"
+    }
+  },
+  "environment": {
+    "location": "न्यूनतम आधुनिक बेडरूम",
+    "mirror": "पूरे शरीर का लकड़ी के फ्रेम वाला दर्पण",
+    "bed": {
+      "style": "साधारण लकड़ी का बिस्तर फ्रेम",
+      "bedding": "तटस्थ पैटर्न वाला डुवेट"
+    },
+    "floor": "हल्का लकड़ी का फर्श",
+    "decor": "न्यूनतम, साफ, गर्म-टोन वाला इंटीरियर",
+    "atmosphere": "शांत, आरामदायक, निजी इनडोर स्थान"
+  },
+  "lighting": {
+    "primary_light": "गर्म इनडोर परिवेश प्रकाश व्यवस्था",
+    "secondary_light": "नरम छत या दीवार की रोशनी",
+    "style": "iPhone इनडोर स्मार्ट HDR",
+    "shadows": "नरम और प्राकृतिक",
+    "white_balance": "गर्म तटस्थ इनडोर टोन"
+  },
+  "camera": {
+    "angle": "सीधा दर्पण कोण",
+    "distance": "दर्पण में पूरा शरीर दिखाई दे रहा है",
+    "framing": "पूरे शरीर की मिरर सेल्फी",
+    "depth_of_field": "पोर्ट्रेट प्रोसेसिंग से प्राकृतिक उथली गहराई",
+    "focus": "विषय प्रतिबिंब पर तेज फोकस"
+  },
+  "style": {
+    "genre": "यथार्थवादी iPhone मिरर सेल्फी",
+    "aesthetic": "साफ, आधुनिक, सोशल मीडिया यथार्थवादी",
+    "color_science": "Apple natura"
+  }
+}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890684295_adr050_G_Dlz8qX0AECzSk.jpg" width="600" alt="सोशल मीडिया पोस्ट - कैरेक्टर रिप्लेसमेंट के लिए iPhone मिरर सेल्फी फ़ोटोग्राफ़ी प्रॉम्प्ट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Clara](https://x.com/veclaraa)
+- **स्रोत:** [Twitter Post](https://x.com/veclaraa/status/2013362053948268625)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6765)**
+
+---
+
+### No. 30: सोशल मीडिया पोस्ट - मोहक साइबरपंक सौंदर्य पोर्ट्रेट प्रॉम्प्ट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+एक मोहक, हाई-फ़ैशन साइबरपंक ब्यूटी पोर्ट्रेट बनाने के लिए एक जटिल, विस्तृत प्रॉम्प्ट। यह तीव्र नियॉन लाइटिंग (मैजेंटा-गुलाबी और इलेक्ट्रिक ब्लू), वॉल्यूमेट्रिक प्रभाव (गॉड रेज़, लेंस फ्लेयर्स), उच्च कंट्रास्ट और विशिष्ट तकनीकी विवरणों (Sony A1, 85mm f/1.4, प्रिज्म फ़िल्टर, क्रोमैटिक एबरेशन) पर ज़ोर देता है। प्रॉम्प्ट में एक व्यापक नकारात्मक प्रॉम्प्ट सूची भी शामिल है और इसमें एक संदर्भ चेहरे का उपयोग करने की आवश्यकता है।
+
+#### 📝 प्रॉम्पट
+
+```
+"संदर्भ छवि से चेहरे का यथावत उपयोग करें।"
+  "main_prompt": "तीव्र नियॉन रोशनी में मोहक साइबरपंक सौंदर्य चित्र, 20 के दशक की शुरुआत की युवा महिला जिसकी त्वचा गोरी और चीनी मिट्टी जैसी है और सूक्ष्म प्राकृतिक चमक है, लंबे घुंघराले गहरे ऑबर्न/लाल-भूरे बाल नंगे कंधों पर ढीले ढंग से फैले हुए हैं, लंबी मोटी पलकों के साथ स्वप्निल परमानंद में बंद आँखें, नग्न-गुलाबी रंग के मुलायम खुले चमकदार होंठ, सूक्ष्म स्मोकी आँखों और कंटूर्ड गालों के साथ नाजुक मेकअप, नंगे कंधे और ऊपरी पीठ दिखाई दे रही है, त्वचा जीवंत {argument name="neon color 1" default="magenta-pink"} और {argument name="neon color 2" default="electric blue"} नियॉन चमक में नहायी हुई है, बालों, गर्दन और कॉलरबोन को रेखांकित करती हुई हॉट पिंक में मजबूत रिम लाइट, गुलाबी-बैंगनी स्पेक्ट्रम में वॉल्यूमेट्रिक गॉड रेज़ और लेंस फ्लेयर्स धुंधली हवा को काटते हुए, चमकीले नियॉन हाइलाइट्स के विपरीत गहरे नीले-बैंगनी रंग की छायाएं, चमकती गुलाबी और नीली ट्यूबों के साथ भविष्यवादी नियॉन क्लब या स्टूडियो पृष्ठभूमि, इंद्रधनुषी प्रिज्मेटिक फ्रिंज बनाने वाले किनारों पर भारी क्रोमैटिक एबरेशन, सूक्ष्म डिजिटल ग्लिच और ब्लूम प्रभाव, फोटोरियलिस्टिक फिर भी अत्यधिक शैलीबद्ध, यथार्थवादी छिद्रों के साथ अल्ट्रा-विस्तृत त्वचा बनावट, सूक्ष्म झाईयां और प्राकृतिक खामियां, नियॉन प्रतिबिंबों और सबसर्फेस स्कैटरिंग को पकड़ने वाले व्यक्तिगत बाल, प्रमुख हॉट मैजेंटा-गुलाबी और इलेक्ट्रिक ब्लू के साथ सिनेमाई रंग ग्रेडिंग, उच्च कंट्रास्ट एचडीआर लुक, फिल्म ग्रेन लाइट, मूडी कामुक साइबर-नोयर सौंदर्य, प्रिज्म फिल्टर के माध्यम से 85 मिमी f/1.4 लेंस के साथ सोनी A1 पर शूट किया गया, नियॉन पृष्ठभूमि पर क्रीमी बोकेह के साथ चेहरे और बालों पर उथली गहराई का फोकस, हाई फैशन संपादकीय वेपरवेव साइबरपंक फंतासी से मिलता है, अंतरंग अलौकिक वाइब",
+  "negative_prompt": "धुंधला, कम रिज़ॉल्यूशन, विकृत हाथ, अतिरिक्त उंगलियां, जुड़ी हुई उंगलियां, खराब शरीर रचना, खराब बना हुआ चेहरा, खराब अनुपात, अतिरिक्त अंग, उत्परिवर्तित हाथ, बदसूरत, विकृत, टाइलिंग, फ्रेम से बाहर, जेपीईजी कलाकृतियां, हस्ताक्षर, वॉटरमार्क, टेक्स्ट, त्रुटि, क्रॉप किया गया, सबसे खराब गुणवत्ता, कम गुणवत्ता, कार्टून, एनीमे, 3डी रेंडर, प्लास्टिक की त्वचा, गुड़िया जैसी, एयरब्रश्ड त्वचा, अत्यधिक उजागर नियॉन वॉशआउट, कम उजागर, सपाट प्रकाश व्यवस्था, कठोर छायाएं, चमक के बिना पीली त्वचा, भारी मेकअप ओवरलोड, इंस्टाग्राम चेहरा, डक लिप्स, मुस्कुराता हुआ खुश भाव, बुजुर्ग, बच्चा, पुरुष, समूह शॉट, प्राकृतिक दिन का प्रकाश, साफ सफेद पृष्ठभूमि, कोई नियॉन चमक नहीं, मैट त्वचा, असंतृप्त रंग, मोनोक्रोम, सस्ते प्रभाव, सिंथेटिक लुक, ऊपरी शरीर पर दिखाई देने वाला कपड़ों का कवरेज, लंबे सीधे बाल, गोरा/लाल बेमेल, कोई क्रोमैटिक एबरेशन नहीं, उबाऊ रचना",
+  "style_tags": [
+    "फोटोरियलिस्टिक साइबरपंक",
+    "तीव्र मैजेंटा-गुलाबी और इलेक्ट्रिक ब्लू नियॉन",
+    "वॉल्यूमेट्रिक गॉड रेज़ और लेंस फ्लेयर्स",
+    "क्रोमैटिक एबरेशन भारी",
+    "मोहक बंद आँखों का भाव",
+    "नंगे कंधे और पीठ पर ध्यान",
+    "उच्च कंट्रास्ट नियॉन ग्लैमर",
+    "वेपरवेव हाई फैशन से मिलता है",
+    "सिनेमाई एचडीआर ग्रेडिंग",
+    "सूक्ष्म फिल्म ग्रेन",
+    "अलौकिक कामुक फंतासी"
+  ],
+  "technical": {
+    "aspect_ratio": "3:4 या 4:5 (ऊर्ध्वाधर नियॉन पोर्ट्रेट / वॉलपेपर शैली)",
+    "lighting": "बहु-स्रोत नियॉन: किनारे/सामने से मजबूत मैजेंटा-गुलाबी कुंजी जो रिम लाइट बनाती है"
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890686395_uuc0f2_G_DhHfeXgAARq6x.jpg" width="600" alt="सोशल मीडिया पोस्ट - मोहक साइबरपंक सौंदर्य पोर्ट्रेट प्रॉम्प्ट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Lex](https://x.com/katmanai)
+- **स्रोत:** [Twitter Post](https://x.com/katmanai/status/2013356556281164257)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6767)**
+
+---
+
+### No. 31: सोशल मीडिया पोस्ट - मूडी अंडरग्राउंड कॉरिडोर पोर्ट्रेट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+एक धुंधली भूमिगत गैलरी में एक आदमी के स्टाइलाइज़्ड मिड-शॉट को जनरेट करने के लिए एक प्रॉम्प्ट, जिसमें उच्च-कंट्रास्ट वाली रोशनी का उपयोग किया गया है, जहाँ सफेद रोशनी की तेज किरणें उड़ती हुई धूल को चीरती हुई, आंशिक रूप से उसकी आकृति को तराश रही हैं। इसमें AI को चेहरे के लिए अपलोड की गई संदर्भ छवि का सख्ती से उपयोग करने और एक सिनेमाई, भविष्यवादी और मूडी माहौल बनाए रखने की आवश्यकता है।
+
+#### 📝 प्रॉम्पट
+
+```
+एक धुंधले भूमिगत गलियारे में खड़े एक आदमी का 4:5 स्टाइलाइज़्ड मिड-शॉट बनाएँ। एक धातु की दीवार में ऊर्ध्वाधर दरारों से बहती धूल के बीच से सफेद रोशनी की तेज किरणें पड़ रही हैं, जिससे उसकी आकृति आंशिक रूप से उभर रही है। चेहरे के लिए अपलोड की गई संदर्भ छवि का उपयोग करें और किसी भी चेहरे की विशेषताओं या पहचान को न बदलें। उसने सूक्ष्म धात्विक बनावट वाली गहरे ग्रेफाइट रंग की बॉम्बर जैकेट पहनी हुई है। उच्च कंट्रास्ट वाली रोशनी, गहरी परछाइयाँ, सिनेमाई और भविष्यवादी तनाव, उदास माहौल, यथार्थवादी सामग्री और त्वचा की बनावट।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890667408_cbjb4a_G_DULo6WwAAgVm0.jpg" width="600" alt="सोशल मीडिया पोस्ट - मूडी अंडरग्राउंड कॉरिडोर पोर्ट्रेट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Hatman 🎩](https://x.com/hatman)
+- **स्रोत:** [Twitter Post](https://x.com/hatman/status/2013355785305366538)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6739)**
+
+---
+
+### No. 32: सोशल मीडिया पोस्ट - चार्ली डी'एमेलियो का हाई-कॉन्ट्रास्ट संपादकीय पोर्ट्रेट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+एक प्रॉम्प्ट जिसे चार्ली डी'मेलियो के साथ किसी विषय को बदलने के लिए डिज़ाइन किया गया है, जिसमें एक विशिष्ट पोज़ और अभिव्यक्ति (गुर्राना, चंचल, कंधे पर से लिया गया शॉट) को बनाए रखा गया है। इसमें उसके सटीक चेहरे की विशेषताओं, मेकअप, बालों का विवरण दिया गया है, और उच्च-कंट्रास्ट संपादकीय स्टूडियो लुक के लिए कठोर फ्रंटल फ्लैश लाइटिंग का उपयोग किया गया है।
+
+#### 📝 प्रॉम्पट
+
+```
+विषय को {argument name="subject name" default="Charli D'Amelio"} से बदलें। नाक सिकुड़ी हुई और मुंह थोड़ा खुला हुआ, दांत दिखते हुए, बिल्कुल वही गुर्राने वाला, चंचल भाव बनाए रखें। पोज़ एक हाई-एंगल ओवर-द-शोल्डर शॉट है; उसका शरीर कैमरे से दूर है, उसकी पीठ दिख रही है, जबकि उसका सिर लेंस की ओर मुड़ा हुआ है। उसका दाहिना हाथ उसके बाएं कंधे तक उठा हुआ है, उंगलियां फैली हुई और थोड़ी तनाव में हैं, जिसमें अंगूठियां और हाथ के टैटू दिख रहे हैं।
+चार्ली डी'एमेलियो की विशिष्ट चेहरे की विशेषताएं—गोल भूरी आंखें, विशिष्ट नाक का आकार, और सूक्ष्म झाइयों के साथ प्राकृतिक त्वचा की बनावट—मौजूदा मेकअप शैली में एकीकृत हैं, जिसमें तेज, विंग्ड आईलाइनर और न्यूट्रल होंठ शामिल हैं। उसके बाल गहरे भूरे रंग के हैं, उसी वॉल्यूमिनस हाफ-अप, हाफ-डाउन लुक में हल्की लहर के साथ स्टाइल किए गए हैं। प्रकाश एक कठोर, सीधा फ्रंटल फ्लैश है जो संपादकीय स्टूडियो फोटोग्राफी की खासियत है, जो सादी ऑफ-व्हाइट दीवार के खिलाफ तेज छाया बनाता है और त्वचा की सरंध्रता और बारीक विवरणों को उजागर करता है। उसने वही गहरे रंग का, चमकीला मखमली या लेस-टेक्सचर्ड परिधान पहना हुआ है।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890653667_4easqt_G_DgYFlW8AA6j3O.jpg" width="600" alt="सोशल मीडिया पोस्ट - चार्ली डी'एमेलियो का हाई-कॉन्ट्रास्ट संपादकीय पोर्ट्रेट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [QuestGlitch](https://x.com/AIRevSpot)
+- **स्रोत:** [Twitter Post](https://x.com/AIRevSpot/status/2013355749733474497)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6717)**
+
+---
+
+### No. 33: सोशल मीडिया पोस्ट - आइडेंटिटी लॉक के साथ हिंडोले पर सिनेमाई रोम-कॉम दृश्य
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+नैनो बनाना प्रो (Nano Banana Pro) के लिए एक जटिल, अत्यधिक प्रतिबंधित JSON प्रॉम्प्ट, जिसे रात में एक इनडोर कैरोसेल पर एक युगल के अल्ट्रा-फोटोरियलिस्टिक सिनेमैटिक दृश्य को उत्पन्न करने के लिए डिज़ाइन किया गया है। यह दो अपलोड की गई संदर्भ छवियों, विशिष्ट कैमरा सेटिंग्स (35mm, f/2.0), गर्म टंगस्टन प्रकाश व्यवस्था, और एक रोम-कॉम सौंदर्य प्राप्त करने के लिए पोज़ और वातावरण पर विस्तृत बाधाओं के आधार पर सख्त पहचान लॉकिंग को अनिवार्य करता है।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+  "generation_request": {
+    "meta_data": {
+      "tool": "NanoBanana Pro",
+      "task_type": "photoreal_cinematic_carousel_couple_close_scene",
+      "version": "v1.0_CAROUSEL_RIDE_ROMCOM_WARM_LIGHTS_POSE_LOCK",
+      "priority": "highest"
+    },
+    "references": {
+      "female_reference_image": {
+        "slot": 1,
+        "purpose": "FEMALE_IDENTITY_LOCK",
+        "strict_identity_lock": true,
+        "no_beautify": true
+      },
+      "male_reference_image": {
+        "slot": 2,
+        "purpose": "MALE_IDENTITY_LOCK",
+        "strict_identity_lock": true,
+        "no_beautify": true
+      },
+      "composition_reference_image": {
+        "source": "UPLOAD_REFERENCE_IMAGE (OPTIONAL)",
+        "purpose": "EXACT_COMPOSITION_LIGHTING_WARDROBE_ENV_LOCK",
+        "strict_lock": true,
+        "no_layout_drift": true,
+        "preserve_framing": true
+      }
+    },
+    "output_settings": {
+      "aspect_ratio": "4:5",
+      "orientation": "portrait",
+      "resolution": "ultra_high_res",
+      "render_style": "ultra_photoreal_cinematic_lifestyle",
+      "sharpness": "crisp_faces_natural_texture",
+      "film_grain": "subtle_analog",
+      "color_grade": "warm_carnival_golden"
+    },
+    "hard_constraints": [
+      "केवल 2 लोग (एक महिला, एक पुरुष) होने चाहिए।",
+      "चेहरे अपलोड किए गए संदर्भों से अधिकतम समानता के साथ मेल खाने चाहिए (कोई मॉर्फिंग नहीं, कोई पहचान विचलन नहीं)।",
+      "केवल फोटोरियलिस्टिक: प्राकृतिक त्वचा की बनावट, कोई ब्यूटी फिल्टर नहीं, कोई प्लास्टिक स्मूथिंग नहीं।",
+      "कैरोसेल सेटिंग: दिखाई देने वाली अलंकृत छत + गर्म बल्ब + कैरोसेल पोल + चित्रित घोड़े।",
+      "संदर्भ मुद्रा तर्क से मेल खाएं: कैरोसेल घोड़ों पर युगल, एक-दूसरे को देख रहे हैं और मुस्कुरा रहे हैं।",
+      "कोई पठनीय पाठ नहीं, कोई लोगो नहीं, कोई वॉटरमार्क नहीं।",
+      "सही शारीरिक रचना: हाथ स्वाभाविक रूप से पोल पकड़े हुए, कैरोसेल घोड़े पर बैठे यथार्थवादी मुद्रा।"
+    ],
+    "camera": {
+      "style": "सिनेमैटिक लाइफस्टाइल फोटो",
+      "lens": "35mm",
+      "aperture": "f/2.0",
+      "focus": "दोनों चेहरों पर तीक्ष्ण, पृष्ठभूमि में हल्का फॉलऑफ",
+      "shutter_speed": "1/125",
+      "iso": 800,
+      "white_balance": "warm_tungsten_carnival"
+    },
+    "lighting": {
+      "type": "कैरोसेल बल्ब + गर्म परिवेश",
+      "contrast": "मध्यम",
+      "highlights": "बालों और डेनिम पर नरम स्पेक्युलर, त्वचा पर नियंत्रित",
+      "shadows": "नरम, प्राकृतिक फॉलऑफ"
+    },
+    "prompt": {
+      "scene_summary": "रात में एक इनडोर कैरोसेल पर अल्ट्रा-फोटोरियल सिनेमैटिक रोम-कॉम दृश्य। अलंकृत कैरोसेल की छत फ्रेम के शीर्ष को क्लासिक सजावटी मोल्डिंग और गर्म चमकते बल्बों की पंक्तियों से भर देती है। अग्रभूमि में, एक चित्रित कैरोसेल घोड़े का सिर और पोल दिखाई दे रहा है, जिसमें समृद्ध विंटेज विवरण (सोने की ट्रिम, रंगीन काठी के लहजे) हैं। \n\nकेवल दो लोग: पुरुष एक कैरोसेल घोड़े पर थोड़ा नीचे बैठा है, दोनों हाथों से ऊर्ध्वाधर पोल पकड़े हुए है और एक नरम मुस्कान के साथ महिला की ओर देख रहा है। महिला पड़ोसी घोड़े पर बैठी है, उसकी ओर थोड़ा झुकी हुई है, गर्मजोशी से मुस्कुरा रही है। उनके चेहरे हैं"
+    }
+  }
+}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890707867_4q2zcp_G_DcduGWQAAl3Hr.jpg" width="600" alt="सोशल मीडिया पोस्ट - आइडेंटिटी लॉक के साथ हिंडोले पर सिनेमाई रोम-कॉम दृश्य - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Özge Döner](https://x.com/astronomerozge1)
+- **स्रोत:** [Twitter Post](https://x.com/astronomerozge1/status/2013351484008620139)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6800)**
+
+---
+
+### No. 34: सोशल मीडिया पोस्ट - सिनेमैटिक फोटोरियल एलिवेटर किस सीन
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+एक जोड़े के लिफ्ट के अंदर चुंबन करते हुए, आंशिक रूप से बंद होते सुनहरे दरवाजों से घिरे हुए, एक अति-यथार्थवादी, सिनेमाई फिल्म स्टिल बनाने के लिए एक अत्यधिक विशिष्ट JSON प्रॉम्प्ट। इसमें सख्त पहचान लॉकिंग (संदर्भ छवियों की आवश्यकता), एक गुप्त स्पष्ट फ्रेमिंग, और लक्जरी होटल के माहौल को जगाने के लिए गर्म टंगस्टन प्रकाश व्यवस्था अनिवार्य है।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+  "generation_request": {
+    "meta_data": {
+      "tool": "NanoBanana Pro",
+      "task_type": "photoreal_modern_romance",
+      "version": "v1.0_ELEVATOR_DOORS_KISS_CINEMATIC_EN",
+      "priority": "highest",
+      "language": "hi"
+    },
+    "references": {
+      "reference_image_1": {
+        "source": "UPLOAD_REFERENCE_IMAGE (OPTIONAL)",
+        "purpose": "COMPOSITION_MOOD_ANCHOR",
+        "strict_lock": false,
+        "preserve_mood": true
+      },
+      "reference_image_female": {
+        "source": "UPLOAD_REFERENCE_IMAGE (OPTIONAL)",
+        "purpose": "FACE_IDENTITY_LOCK_FEMALE",
+        "strict_lock": true,
+        "face_similarity_priority": "MAX",
+        "no_identity_blending": true,
+        "no_beautify": true,
+        "no_age_shift": true,
+        "preserve_skin_texture": true,
+        "preserve_facial_proportions": true
+      },
+      "reference_image_male": {
+        "source": "UPLOAD_REFERENCE_IMAGE (OPTIONAL)",
+        "purpose": "FACE_IDENTITY_LOCK_MALE",
+        "strict_lock": true,
+        "face_similarity_priority": "MAX",
+        "no_identity_blending": true,
+        "no_beautify": true,
+        "no_age_shift": true,
+        "preserve_skin_texture": true,
+        "preserve_facial_proportions": true
+      }
+    },
+    "global_constraints": {
+      "rating": "PG-13",
+      "no_explicit_sexual_content": true,
+      "no_nudity": true,
+      "no_text": true,
+      "no_logos": true,
+      "no_watermark": true
+    },
+    "output_settings": {
+      "aspect_ratio": "9:16",
+      "orientation": "portrait",
+      "resolution_target": "ultra_high_res",
+      "render_style": "ultra_photoreal_cinematic_film_still",
+      "sharpness": "crisp_but_natural",
+      "film_grain": "subtle_35mm",
+      "color_grade": "warm_amber_luxury_hotel",
+      "dynamic_range": "natural_not_hdr",
+      "skin_rendering": "real_texture_no_retouch"
+    },
+    "global_rules": {
+      "camera_language": "85mm, आंशिक रूप से बंद होते एलिवेटर दरवाजों से लॉन्ग-शॉट, केंद्रित समरूपता, voyeuristic candid फ्रेमिंग, शैलो डेप्थ ऑफ फील्ड",
+      "lighting_language": "एलिवेटर के अंदर गर्म टंगस्टन प्रैक्टिकल्स, बाहर डिम हॉलवे, HDR के बिना सिनेमैटिक कंट्रास्ट",
+      "authenticity_markers": "कोई AI चमक नहीं, कोई अत्यधिक शार्पनिंग नहीं, यथार्थवादी परछाइयाँ, प्राकृतिक फिल्म हैलेशन"
+    },
+    "creative_prompt": {
+      "scene_summary": "हॉलवे से देखा गया एक सिनेमैटिक, अल्ट्रा-फोटोरियल क्षण: एक युगल एलिवेटर के अंदर चुंबन कर रहा है क्योंकि सोने के एलिवेटर के दरवाजे लगभग बंद हो चुके हैं, जिससे उन्हें फ्रेम करने वाला एक संकीर्ण ऊर्ध्वाधर गैप बचा है। सेटिंग एक लक्जरी पुरानी इमारत या पत्थर की दीवारों और एक क्लासिक पीतल के एलिवेटर वाले होटल जैसी लगती है।",
+      "subjects": {
+        "count": 2,
+        "description": "एक वास्तविक वयस्क युगल, सुरुचिपूर्ण और आधुनिक",
+        "expression": "भावुक लेकिन सुरुचिपूर्ण, अंतरंग और आनंदमय",
+        "skin_and_face": "वास्तविक बनावट, कोई रीटच नहीं, प्राकृतिक छिद्र"
+      },
+      "pose_and_micro_action": "पुरुष चुंबन के लिए झुकता है; एक हाथ उसकी कमर पर। महिला"
+    }
+  }
+}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890674871_fl0e5p_G_DVyG6XQAAVcDg.jpg" width="600" alt="सोशल मीडिया पोस्ट - सिनेमैटिक फोटोरियल एलिवेटर किस सीन - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Özge Döner](https://x.com/astronomerozge1)
+- **स्रोत:** [Twitter Post](https://x.com/astronomerozge1/status/2013344143116734757)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6752)**
+
+---
+
+### No. 35: इन्फोग्राफिक / शैक्षिक विज़ुअल - उत्पाद घटक लेबलिंग प्रॉम्प्ट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+एक ट्वीट जिसमें एक प्रॉम्प्ट को बढ़ावा दिया गया है जिसे 'किसी भी उत्पाद को सेकंडों में लेबल किए गए अवयवों में बदलने' के लिए डिज़ाइन किया गया है, जो त्वरित उत्पाद विश्लेषण या विज़ुअलाइज़ेशन के लिए एक उपयोगिता का सुझाव देता है।
+
+#### 📝 प्रॉम्पट
+
+```
+किसी भी उत्पाद को सेकंडों में लेबल किए गए अवयवों में बदलने के लिए एक प्रॉम्प्ट
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890736030_yp7pmn_G_AdxkqbYAAqwl-.jpg" width="600" alt="इन्फोग्राफिक / शैक्षिक विज़ुअल - उत्पाद घटक लेबलिंग प्रॉम्प्ट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [René Remsik](https://x.com/aitrendz_xyz)
+- **स्रोत:** [Twitter Post](https://x.com/aitrendz_xyz/status/2013141774274109763)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6838)**
+
+---
+
+### No. 36: इन्फोग्राफिक / शैक्षिक विज़ुअल - मेडिकल टर्म इन्फोग्राफिक के लिए स्टाइल ट्रांसफर
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+एक प्रॉम्प्ट जिसका उपयोग Nano Banana Pro के साथ 'Aichmophobia' (नुकीली वस्तुओं का डर) चिकित्सा शब्द पर विभिन्न दृश्य शैलियाँ—क्ले एनीमेशन, विस्तृत इन्फोग्राफिक और मनोवैज्ञानिक चित्रण—लागू करने के लिए किया गया था, जो एक रफ स्केच से कंपोजिशन और टेक्स्ट लेआउट को समझने की टूल की क्षमता को दर्शाता है।
+
+#### 📝 प्रॉम्पट
+
+```
+एकमोफोबिया (नुकीली वस्तुओं का डर), {argument name="style" default="clay animation style"}, {argument name="detail level" default="detailed infographic"}, {argument name="depiction" default="psychological illustration"}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890727821_48oj5l_G_ASVSWW8AAnV7X.jpg" width="600" alt="इन्फोग्राफिक / शैक्षिक विज़ुअल - मेडिकल टर्म इन्फोग्राफिक के लिए स्टाइल ट्रांसफर - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890727928_9umekf_G_ASVSbX0AAjLaa.jpg" width="600" alt="इन्फोग्राफिक / शैक्षिक विज़ुअल - मेडिकल टर्म इन्फोग्राफिक के लिए स्टाइल ट्रांसफर - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890728041_7zgo2g_G_ASVSWWkAA57TX.jpg" width="600" alt="इन्फोग्राफिक / शैक्षिक विज़ुअल - मेडिकल टर्म इन्फोग्राफिक के लिए स्टाइल ट्रांसफर - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890729703_hurug8_G_ASVSaX0AA2sMW.jpg" width="600" alt="इन्फोग्राफिक / शैक्षिक विज़ुअल - मेडिकल टर्म इन्फोग्राफिक के लिए स्टाइल ट्रांसफर - Image 4">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [ヤマアラシ｜医療AI戦略家](https://x.com/AIshijimachiman)
+- **स्रोत:** [Twitter Post](https://x.com/AIshijimachiman/status/2013129199830384930)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** ja
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6828)**
+
+---
+
+### No. 37: इन्फोग्राफिक / शैक्षिक विज़ुअल - एक्सप्लोडेड फ़ूड डायग्राम टेक्निकल फ़ोटोग्राफ़ी प्रॉम्प्ट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+एक अत्यधिक वैचारिक प्रॉम्प्ट जिसे एक स्तरित व्यंजन को एक वास्तुशिल्प मॉडल या तकनीकी ब्लूप्रिंट के रूप में देखने के लिए डिज़ाइन किया गया है। इसमें व्यंजन को क्रॉस-सेक्शन में काटने की आवश्यकता है, जिसमें परतों को ऐक्रेलिक रॉड द्वारा लेबल किया गया हो, और इसमें लघु निर्माण श्रमिक और सामग्री विनिर्देश जैसे तत्व शामिल हों, जो एक तकनीकी ड्राइंग सौंदर्य में प्रस्तुत किए गए हों।
+
+#### 📝 प्रॉम्पट
+
+```
+<instructions>
+इनपुट A: कोई भी परतदार/बनावट वाला व्यंजन (उदाहरण के लिए, {argument name="layered dish" default="लज़ान्या, बकलावा, मिल-फ़ेय, बिरयानी"})
+इनपुट B: शारीरिक मॉडल / वास्तुशिल्प ब्लूप्रिंट
+लक्ष्य: आधा खाया हुआ टुकड़ा एक वास्तुशिल्प मॉडल की तरह प्रदर्शित किया गया है जिसमें प्रत्येक परत को लेबल किया गया है, जो खाना पकाने के संरचनात्मक इंजीनियरिंग और सामग्री विज्ञान को दर्शाता है।
+नियम:
+व्यंजन को पूर्ण क्रॉस-सेक्शन में काटा गया है, सीधा खड़ा है
+प्रत्येक परत को लेबल करने वाले झंडों के साथ ऐक्रेलिक रॉड
+केवल भोजन से संबंधित कॉल आउट और माप
+भोजन से संबंधित पृष्ठभूमि
+परतों पर लघु निर्माण श्रमिक
+दीवार पर एक पोस्टर पर भोजन के इतिहास का चित्रण
+खाना पकाने के सुझावों के नोट्स
+सामग्री विनिर्देश (घनत्व, नमी की मात्रा)
+बिना लेबल वाली नींव परत
+छोटे खाद्य उपकरण शामिल करें
+सफेद और नीले रंग के साथ तकनीकी ड्राइंग सौंदर्य
+आउटपुट: एक छवि, तकनीकी फोटोग्राफी, साफ औद्योगिक प्रकाश व्यवस्था, 4:5 अनुपात
+</instructions>
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804211731_xigzux_G-wbJpmbQAY6sK4.jpg" width="600" alt="इन्फोग्राफिक / शैक्षिक विज़ुअल - एक्सप्लोडेड फ़ूड डायग्राम टेक्निकल फ़ोटोग्राफ़ी प्रॉम्प्ट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Gadgetify](https://x.com/Gdgtify)
+- **स्रोत:** [Twitter Post](https://x.com/Gdgtify/status/2012918907305427332)
+- **प्रकाशित:** 18 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6517)**
+
+---
+
+### No. 38: इन्फोग्राफिक / शैक्षिक विज़ुअल - अत्यधिक यथार्थवादी एक्सप्लोडेड पिज़्ज़ा इन्फोग्राफिक और मोशन प्रॉम्प्ट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+यह प्रॉम्प्ट सेट अल्ट्रा-रियलिस्टिक फ़ूड फ़ोटोग्राफ़ी बनाने के लिए है, जिसमें वीडियो जनरेशन (Kling AI) के लिए एक मोशन प्रॉम्प्ट और दो इमेज प्रॉम्प्ट शामिल हैं: एक स्टैंडर्ड, हाई-डिटेल पिज़्ज़ा स्लाइस के लिए, और दूसरा पिज़्ज़ा की परतों के एक्सप्लोडेड इन्फोग्राफिक व्यू के लिए।
+
+#### 📝 प्रॉम्पट
+
+```
+मोशन प्रॉम्प्ट: पिज़्ज़ा गोल घूमना शुरू होता है जबकि सामग्री धीरे-धीरे और सटीक रूप से अलग हो जाती है, संरेखण और पैमाने को बनाए रखती है। गति सहज है, बिना किसी अतिरिक्त प्रभाव के।
+
+छवि 1: - अल्ट्रा-रियलिस्टिक तैयार पेपरोनी पिज़्ज़ा स्लाइस, पूरी तरह से असेंबल किया हुआ, पिघला हुआ मोज़ेरेला चीज़ किनारों पर फैल रहा है और टपक रहा है, ऊपर कुरकुरी पेपरोनी स्लाइस, नीचे गाढ़ा टमाटर सॉस, मोटी सुनहरी बेक्ड क्रस्ट, ताज़ी तुलसी की पत्तियां और हल्का मसाला सूक्ष्मता से ऊपर तैर रहा है, साफ शुद्ध सफेद पृष्ठभूमि, पेशेवर वाणिज्यिक खाद्य फोटोग्राफी प्रकाश व्यवस्था, स्लाइस के नीचे हल्की प्राकृतिक छाया, तेज फोकस, अत्यधिक बनावट का विवरण, चमकदार चीज़, कुरकुरी क्रस्ट सतह, स्टूडियो शॉट, न्यूनतम संरचना, कोई टेक्स्ट नहीं, कोई लेबल नहीं, कोई हाथ नहीं, प्रीमियम खाद्य विज्ञापन शैली, 8K रिज़ॉल्यूशन, अल्ट्रा-डिटेल्ड, हाइपर-रियलिस्टिक।
+
+छवि 2: - एक अल्ट्रा-रियलिस्टिक एक्सप्लोडेड पिज़्ज़ा स्लाइस इन्फोग्राफिक बनाएं। शीर्ष परत में तुलसी की पत्तियां और मसाला कण तैरते हुए दिखते हैं। नीचे पिघला हुआ चीज़ स्ट्रेच, पेपरोनी स्लाइस, गाढ़ा टमाटर सॉस की परत, नरम बेक्ड क्रस्ट बेस है। साफ सफेद पृष्ठभूमि, पेशेवर खाद्य फोटोग्राफी प्रकाश व्यवस्था, यथार्थवादी बनावट, हल्की छाया, समान रूप से फैली हुई तैरती हुई परतें, लेबल वाली इन्फोग्राफिक शैली, 8K रिज़ॉल्यूशन।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804200487_ks5kcg_G-9KDAEW8AAnJPQ.jpg" width="600" alt="इन्फोग्राफिक / शैक्षिक विज़ुअल - अत्यधिक यथार्थवादी एक्सप्लोडेड पिज़्ज़ा इन्फोग्राफिक और मोशन प्रॉम्प्ट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [𝐌](https://x.com/Strength04_X)
+- **स्रोत:** [Twitter Post](https://x.com/Strength04_X/status/2012909080785072329)
+- **प्रकाशित:** 18 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6504)**
+
+---
+
+### No. 39: इन्फोग्राफिक / शैक्षिक विज़ुअल - न्यूनतम फ़्लैट ज्यामिति चित्रण प्रॉम्प्ट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+न्यूनतम, आधुनिक संपादकीय चित्र बनाने के लिए एक पुन: प्रयोज्य प्रॉम्प्ट टेम्पलेट, जिसमें सरल ज्यामितीय आकृतियों, सीमित रंग पैलेट और पर्याप्त नकारात्मक स्थान का उपयोग किया गया है, जिसके परिणामस्वरूप उच्च सौंदर्यपूर्ण न्यूनतमता प्राप्त होती है।
+
+#### 📝 प्रॉम्पट
+
+```
+{argument name="subject" default="[SUBJECT]"} का न्यूनतम फ्लैट चित्रण, सरल ज्यामितीय आकार, सीमित रंग पैलेट, स्वच्छ वेक्टर शैली, पर्याप्त नकारात्मक स्थान, आधुनिक संपादकीय चित्रण, हल्की छायाएँ, चिकने वक्र, उच्च सौंदर्य न्यूनतमता।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804221236_rmcu9v_G-84CAKXcAEiuxY.jpg" width="600" alt="इन्फोग्राफिक / शैक्षिक विज़ुअल - न्यूनतम फ़्लैट ज्यामिति चित्रण प्रॉम्प्ट - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804221219_9czsjo_G-84CBDW8AAwlcS.jpg" width="600" alt="इन्फोग्राफिक / शैक्षिक विज़ुअल - न्यूनतम फ़्लैट ज्यामिति चित्रण प्रॉम्प्ट - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804221205_fzh2ay_G-84B_QXcAEKejp.jpg" width="600" alt="इन्फोग्राफिक / शैक्षिक विज़ुअल - न्यूनतम फ़्लैट ज्यामिति चित्रण प्रॉम्प्ट - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804222094_n8oyyc_G-84CDyW0AAQ5gX.jpg" width="600" alt="इन्फोग्राफिक / शैक्षिक विज़ुअल - न्यूनतम फ़्लैट ज्यामिति चित्रण प्रॉम्प्ट - Image 4">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Aleena Amir](https://x.com/aleenaamiir)
+- **स्रोत:** [Twitter Post](https://x.com/aleenaamiir/status/2012889189298176327)
+- **प्रकाशित:** 18 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6532)**
+
+---
+
+### No. 40: इन्फोग्राफिक / शैक्षिक विज़ुअल - पाक कला विज्ञान डियोरामा: चॉकलेट का रसायन
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+'पाक कला विज्ञान' डियोरामा फोटोग्राफ बनाने के लिए एक जटिल, संरचित प्रॉम्प्ट, विशेष रूप से चॉकलेट या कारमेल जैसे खाद्य पदार्थ के रसायन विज्ञान को दर्शाता है। इस दृश्य में एक L-आकार का डिस्प्ले बॉक्स, पेट्री डिश में नमूनों के साथ एक आवर्त सारणी पृष्ठभूमि, 1:12 स्केल का वैज्ञानिक आकृति, और भोजन से बने विशाल 3D एक्सट्रूडेड अक्षर शामिल हैं, जिसे 'वेस एंडरसन' समरूपता में प्रस्तुत किया गया है।
+
+#### 📝 प्रॉम्पट
+
+```
+इसे {argument name="Food Item" default="caramel"} के लिए करें <instruction>
+ 
+इनपुट A एक जटिल खाद्य पदार्थ या व्यंजन है (जैसे चॉकलेट, ब्रेड, चीज़, कॉफ़ी)।
+विषय को 3 वैज्ञानिक परतों में विभाजित करें:
+     पदार्थ की अवस्थाएँ: प्रसंस्करण के 4-5 चरणों की पहचान करें।
+         (उदाहरण के लिए, कोको बीन -> निब्स -> लिकर -> पाउडर। गेहूँ -> आटा -> आटा -> क्रम्ब)।
+     बनावट के नमूने: भौतिक गुणों की पहचान करें जिन्हें स्वैच के रूप में प्रदर्शित किया जा सके।
+         (उदाहरण के लिए, चॉकलेट के लिए स्नैप/ग्लॉस। ब्रेड के लिए सरंध्रता/क्रस्ट। चीज़ के लिए रिंड/क्रीमीनेस)।
+     सामग्री: 3D टेक्स्ट के लिए पदार्थ की पहचान करें।
+         (उदाहरण के लिए, मोल्डेड डार्क चॉकलेट, बेक्ड ब्रेड क्रस्ट, हार्ड वैक्स/चीज़)।
+
+  2. कंटेनर:
+लक्ष्य: "पाक विज्ञान" डियोरामा फोटोग्राफी।
+     स्टेज: एक L-आकार का डिस्प्ले बॉक्स (ऊर्ध्वाधर बैकबोर्ड + क्षैतिज फ़्लोर)।
+     फ़िनिश: साफ़, मैट क्रीम या सफ़ेद प्लास्टिक, जो एक उच्च-स्तरीय शैक्षिक किट या संग्रहालय प्रदर्शनी जैसा दिखता है।
+     फ़्रेम: दृश्य को फ़्रेम करने वाला एक साधारण लकड़ी या प्लास्टिक का बॉर्डर।
+
+  3. आवर्त सारणी पृष्ठभूमि:
+     ग्रिड: ऊर्ध्वाधर दीवार में गोलाकार पेट्री डिश या सिरेमिक बाउल का एक साफ़, सममित ग्रिड है।
+     सामग्री: प्रत्येक डिश में "पदार्थ की अवस्थाएँ" (चरण 1) का एक नमूना होता है।
+     स्वैच: डिश के नीचे वर्गाकार टाइलें हैं जो "बनावट के नमूने" प्रदर्शित करती हैं (उदाहरण के लिए, एक पूरी तरह से टेम्पर्ड चॉकलेट का एक वर्ग एक खिले हुए चॉकलेट के बगल में)।
+     लेबल: प्रत्येक नमूने के नीचे दीवार पर सीधे मुद्रित छोटे, सुपाठ्य वैज्ञानिक टेक्स्ट (सेरिफ़ फ़ॉन्ट)।
+
+  4. फ़्लोर (प्रयोगशाला):
+     कथा: एक 1:12 स्केल का वैज्ञानिक या शेफ आकृति (लैब कोट पहने हुए) एक केंद्रीय लकड़ी के वर्कबेंच पर खड़ा है।
+    उपकरण: डेस्क पर रसायन विज्ञान के कांच के बर्तन (बीकर, फ्लास्क) और पाक उपकरण (व्हिस्क, स्केल) का मिश्रण बिखरा हुआ है।
+     प्रयोग: आकृति सक्रिय रूप से खाद्य उत्पाद का परीक्षण या माप कर रही है।
+
+  5. टाइपोग्राफी:
+     प्लेसमेंट: फ़्लोर के सबसे सामने वाले किनारे पर विशाल, मोटे 3D एक्सट्रूडेड अक्षर खड़े हैं, जो एक बाधा के रूप में कार्य कर रहे हैं।
+     निर्माण: अक्षर स्वयं भोजन से बने होते हैं (उदाहरण के लिए, "द केमिस्ट्री ऑफ़ चॉकलेट" डार्क चॉकलेट में ढाला गया)।
+     टेक्स्ट: "द केमिस्ट्री ऑफ़ {argument name="Input A" default="CHOCOLATE"}"।
+
+  आउटपुट: एक छवि, 1:1 पहलू अनुपात, स्टूडियो उत्पाद प्रकाश व्यवस्था, "वेस एंडरसन" समरूपता, शैक्षिक सौंदर्य।
+</instruction>
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804323526_yo8sqc_G-1VmdxWgAAhdsk.jpg" width="600" alt="इन्फोग्राफिक / शैक्षिक विज़ुअल - पाक कला विज्ञान डियोरामा: चॉकलेट का रसायन - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804323346_v3d1rj_G-1VmdqW0AA6LfW.jpg" width="600" alt="इन्फोग्राफिक / शैक्षिक विज़ुअल - पाक कला विज्ञान डियोरामा: चॉकलेट का रसायन - Image 2">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Gadgetify](https://x.com/Gdgtify)
+- **स्रोत:** [Twitter Post](https://x.com/Gdgtify/status/2012873106348482898)
+- **प्रकाशित:** 18 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6666)**
+
+---
+
+### No. 41: इन्फोग्राफिक / शैक्षिक विज़ुअल - विलक्षण 3D लघु डेयरी विज्ञापन चित्रण
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+नेस्ले के लिए एक हाई-एंड 3D लघु डियोरामा इलस्ट्रेशन बनाने के लिए जेमिनी नैनो बनाना प्रो (Gemini Nano Banana Pro) के लिए एक विस्तृत टेक्स्ट प्रॉम्प्ट, जिसमें एक विशाल दूध की बोतल के चारों ओर मशीनरी चला रहे छोटे कर्मचारी एक चंचल, प्रीमियम खाद्य ब्रांड सौंदर्य के साथ, एक आकर्षक खेत परिदृश्य के सामने स्थित हैं।
+
+#### 📝 प्रॉम्पट
+
+```
+एक सनकी, उच्च-स्तरीय 3D लघु डायोरमा-शैली का विज्ञापन चित्रण, जिसमें एक डेयरी उत्पादन दृश्य को चंचल लेकिन प्रीमियम खाद्य ब्रांड सौंदर्य के साथ दर्शाया गया है। केंद्र में एक विशाल नेस्ले दूध की बोतल खड़ी है जो असली नेस्ले पैकेजिंग से मेल खाती है: एक चिकनी अपारदर्शी सफेद बेलनाकार बोतल जिसमें सूक्ष्म वक्र और एक क्लासिक लाल नेस्ले लोगो लेबल है, ठोस और गैर-कांच, सीधे एक धातु औद्योगिक प्लेटफॉर्म पर रखी गई है। ताज़ा दूध कंटेनरों और पाइपों से, जिन्हें कर्मचारी संचालित कर रहे हैं, बोतल के खुले शीर्ष में डाला जा रहा है, जिसके अंदर एक मलाईदार, सुरुचिपूर्ण बनावट स्पष्ट रूप से दिखाई दे रही है; दूध आसमान से नहीं आ रहा है और इसका एक स्पष्ट भौतिक स्रोत है। चमकीले {argument name="worker uniform color" default="yellow"} वन-पीस जंपसूट और पीले सुरक्षा हेलमेट पहने छोटे कर्मचारी सक्रिय रूप से प्रक्रिया का संचालन कर रहे हैं: दो बोतल के ऊपर एक धातु के मचान पर खड़े होकर सावधानी से हैंडल वाले कंटेनरों से दूध डाल रहे हैं, जबकि अन्य कार्डबोर्ड बक्से धकेल रहे हैं, एक कन्वेयर बेल्ट के साथ उत्पादों का मार्गदर्शन कर रहे हैं, और समन्वित, केंद्रित मुद्राओं के साथ कॉम्पैक्ट डेयरी मशीनरी का संचालन कर रहे हैं। अग्रभूमि में, डेयरी उत्पाद कन्वेयर लाइन के साथ स्वाभाविक रूप से चल रहे हैं। प्लेटफॉर्म के चारों ओर छोटे सफेद और पीले जंगली फूलों के साथ हरी-भरी घास है। पृष्ठभूमि में एक आकर्षक खेत का परिदृश्य है जिसमें हरे-भरे खेत, सफेद ट्रिम के साथ एक लाल लकड़ी का खलिहान, पास में चरती हुई एक शांत काली-सफेद गाय, और नरम फूली हुई बादलों के साथ एक चमकीले नीले आकाश के नीचे एक सफेद पवनचक्की है। प्रकाश व्यवस्था गर्म, नरम दिन के उजाले की है जिसमें हल्की छाया और परिष्कृत हाइलाइट्स हैं, जो एक साफ, भरोसेमंद विज्ञापन रूप बना रही है। समग्र शैली चंचल, समृद्ध विस्तृत, प्रीमियम वाणिज्यिक चित्रण है जिसमें मजबूत कथात्मक संरचना, संतुलित लेआउट, पेस्टल रंग पैलेट, गहरी गहराई का क्षेत्र, अति-तेज विवरण, सिनेमाई लघु पैमाने का कंट्रास्ट है—स्पष्ट रूप से एक चित्रण, फोटोग्राफी नहीं, एक मॉडल डिस्प्ले नहीं, और किसी भी कांच के गुंबद या शोकेस में संलग्न नहीं है।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804287448_3ga4jo_G-7_3dYW8AEpY0i.jpg" width="600" alt="इन्फोग्राफिक / शैक्षिक विज़ुअल - विलक्षण 3D लघु डेयरी विज्ञापन चित्रण - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Latte](https://x.com/0xbisc)
+- **स्रोत:** [Twitter Post](https://x.com/0xbisc/status/2012828926633250902)
+- **प्रकाशित:** 18 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6616)**
+
+---
+
+### No. 42: इन्फोग्राफिक / शैक्षिक विज़ुअल - 2x2 ग्रिड उत्पाद आविष्कार विज़ुअलाइज़ेशन (पेटेंट/मार्केटिंग)
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+एक जटिल, मल्टी-पैनल प्रॉम्प्ट जिसे दो अवधारणाओं (या एक को विकसित करके) को मिलाकर एक नए उत्पाद के आविष्कार और विपणन की कल्पना करने के लिए डिज़ाइन किया गया है। इसमें 2x2 ग्रिड संरचना अनिवार्य है, जिसमें प्रत्येक चतुर्थांश के लिए एक विशिष्ट दृश्य शैली की आवश्यकता होती है: तकनीकी लाइन आर्ट (Exploded Patent View), योजनाबद्ध आरेख (Functional Diagram), फोटोरियलिस्टिक रेंडर (Product Render), और संपादकीय लेआउट (Marketing Pitch)। प्रॉम्प्ट एक औद्योगिक डिजाइनर के रूप में कार्य करता है, जो पैनलों के बीच सामंजस्य और एक न्यूनतर, उपभोक्ता इलेक्ट्रॉनिक्स सौंदर्य पर ध्यान केंद्रित करता है।
+
+#### 📝 प्रॉम्पट
+
+```
+इनपुट वेरिएबल: {argument name="input objects" default="[1 या 2 ऑब्जेक्ट डालें]"}
+निर्देश:
+एक दूरदर्शी औद्योगिक डिजाइनर और पेटेंट क्लर्क के रूप में कार्य करें। इनपुट के आधार पर एक नए उत्पाद के आविष्कार को दर्शाते हुए एक 2x2 ग्रिड बनाएं।
+नवाचार तर्क:
+कार्यों का विश्लेषण करें: इनपुट A और इनपुट B की प्राथमिक उपयोगिता की पहचान करें।
+संलयन: उन्हें एक एकल, सुसंगत डिवाइस में मिलाएं जो एक विशिष्ट (विशिष्ट) समस्या को हल करता है।
+यदि 2 इनपुट: उन्हें हाइब्रिडाइज करें (उदाहरण के लिए, मग + ग्रेटर = गार्निश शेवर के साथ एक सेल्फ-कूलिंग मग)।
+यदि 1 इनपुट: इसे विकसित करें (उदाहरण के लिए, टूथब्रश = एक सेल्फ-सैनिटाइजिंग, टूथपेस्ट-इंजेक्टिंग स्मार्ट वैंड)।
+ब्रांडिंग: एक आकर्षक, कॉर्पोरेट उत्पाद नाम उत्पन्न करें (उदाहरण के लिए, "द ब्रीज-ग्रेट™", "सोलर-ब्रेला प्रो")।
+दृश्य संरचना (2x2 ग्रिड):
+महत्वपूर्ण: छवि को विभिन्न दृश्य शैलियों के साथ 4 अलग-अलग चतुर्भुजों में विभाजित किया जाना चाहिए।
+पैनल 1 (ऊपर बाईं ओर): एक्सप्लोडेड पेटेंट व्यू
+शैली: ब्लैक एंड व्हाइट तकनीकी लाइन आर्ट। पतली विशिष्ट रेखाएं, कोई शेडिंग नहीं।
+सामग्री: डिवाइस का एक आइसोमेट्रिक "एक्सप्लोडेड व्यू", जिसमें आंतरिक मोटर, बैटरी, या तंत्र को खोल से अलग दिखाया गया है।
+विवरण: विशिष्ट भागों की ओर इशारा करते हुए क्रमांकित लीडर लाइनें (10, 12, 14) जोड़ें।
+पैनल 2 (ऊपर दाईं ओर): कार्यात्मक आरेख
+शैली: बोल्ड तीरों के साथ ब्लैक एंड व्हाइट योजनाबद्ध।
+सामग्री: एक क्रॉस-सेक्शन या "उपयोग में" ड्राइंग यह दिखाती है कि डिवाइस कैसे काम करता है। वायुप्रवाह, रोटेशन, या तरल गति दिखाने के लिए एक्शन एरो का उपयोग करें।
+विवरण: "परिणाम" दिखाएं (उदाहरण के लिए, पनीर गिरना, पानी का छिड़काव)।
+पैनल 3 (नीचे बाईं ओर): उत्पाद रेंडर
+शैली: हाई-एंड स्टूडियो फोटोग्राफी। रंगीन, चमकदार, "एप्पल/ब्रौन" डिजाइन सौंदर्य।
+सामग्री: सफेद परावर्तक सतह पर रखा अंतिम भौतिक उत्पाद। इसे चिकना दिखना चाहिए, जिसमें सफेद सिरेमिक, ब्रश एल्यूमीनियम, या मैट प्लास्टिक जैसी सामग्री का उपयोग किया गया हो।
+संदर्भ: पैमाने दिखाने के लिए एक छोटा सहारा शामिल करें (उदाहरण के लिए, पनीर का एक ब्लॉक, एक कॉफी बीन, एक हाथ)।
+पैनल 4 (नीचे दाईं ओर): मार्केटिंग पिच
+शैली: संपादकीय पत्रिका लेआउट। सफेद पृष्ठभूमि, काला पाठ।
+टाइपोग्राफी:
+शीर्षक: [आविष्कार का नाम] प्रदर्शित करने वाला बड़ा, बोल्ड सेरिफ़ टेक्स्ट।
+मुख्य भाग: "क्रांतिकारी विशेषताओं" का वर्णन करने वाला स्वच्छ "लोरम इप्सम" या पठनीय पाठ का एक ब्लॉक।
+बुलेट: चश्मे की एक छोटी सूची (उदाहरण के लिए, "डिशवॉशर सुरक्षित," "USB-C")।
+दृश्य सिंटैक्स:
+सामंजस्य: पैनल 3 में उत्पाद डिजाइन पैनल 1 में लाइन आर्ट से पूरी तरह मेल खाना चाहिए।
+डिजाइन भाषा: न्यूनतम, एर्गोनोमिक, उपभोक्ता इलेक्ट्रॉनिक्स सौंदर्य। भले ही विचार मूर्खतापूर्ण हो, डिजाइन महंगा दिखना चाहिए।
+आउटपुट: 2x2 ग्रिड, मिश्रित मीडिया (लाइन आर्ट बनाम फोटोरियलिज्म), 8k रिज़ॉल्यूशन, "किकस्टार्टर अभियान" सौंदर्य।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768717570742_yazze1_G-rI4thagAAXCjf.jpg" width="600" alt="इन्फोग्राफिक / शैक्षिक विज़ुअल - 2x2 ग्रिड उत्पाद आविष्कार विज़ुअलाइज़ेशन (पेटेंट/मार्केटिंग) - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Gadgetify](https://x.com/Gdgtify)
+- **स्रोत:** [Twitter Post](https://x.com/Gdgtify/status/2012487062180549031)
+- **प्रकाशित:** 17 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6466)**
+
+---
+
+### No. 43: इन्फोग्राफिक / शैक्षिक विज़ुअल - हस्तनिर्मित वस्तुओं के लिए कारीगर शिल्प प्रक्रिया बोर्ड
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+एक कारीगर के मेथड बोर्ड को तैयार करने के लिए एक संरचित प्रॉम्प्ट टेम्प्लेट, जिसे हस्तनिर्मित वस्तु की निर्माण प्रक्रिया को दृश्यात्मक रूप से दस्तावेज़ित करने के लिए डिज़ाइन किया गया है। यह दृश्य को तीन खंडों में विभाजित करता है: कच्चा माल, बनाने की प्रक्रिया (हाथों और औजारों के साथ), और संदर्भ में तैयार वस्तु, जो दृश्य शैली में मिट्टी के रंगों से गर्म वर्कशॉप लाइट और प्राकृतिक प्रकाश में बदलाव पर जोर देता है।
+
+#### 📝 प्रॉम्पट
+
+```
+एक कारीगर का [{argument name="handmade object" default="हाथ से बनी वस्तु"}] के लिए मेथड बोर्ड — [{argument name="technique" default="तकनीक / परंपरा / उत्पत्ति"}]। बायाँ भाग: कच्चे माल अपनी अनुपचारित अवस्था में, स्रोत और लेबल किए गए, परिवर्तन अभी शुरू होना बाकी है। मध्य भाग: बनाने की प्रक्रिया को अनुक्रमिक चरणों में प्रलेखित किया गया है, पूरे समय हाथ दिखाई दे रहे हैं, उपकरण पहचाने गए हैं, मुख्य निर्णय बिंदुओं को एनोटेट किया गया है, प्रत्येक चरण में लगाया गया समय नोट किया गया है। दायाँ भाग: उपयोग के संदर्भ में तैयार वस्तु, निर्माता के निशान के साथ, अपने उद्देश्य को पूरा करती हुई, घंटे अदृश्य लेकिन अंतर्निहित। दृश्य शैली कच्चे माल के मिट्टी के रंगों से कार्यशाला की गर्माहट तक, फिर प्राकृतिक प्रकाश के साथ जीवन शैली के संदर्भ में बदल जाती है। शीर्षक ब्लॉक में लिखा है "[{argument name="object name" default="वस्तु का नाम"}] — [निर्माता] द्वारा हाथ से निर्मित, [स्थान], [घंटे] घंटे"।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768631182847_vuaafy_G-zCpORXEAA_G1F.jpg" width="600" alt="इन्फोग्राफिक / शैक्षिक विज़ुअल - हस्तनिर्मित वस्तुओं के लिए कारीगर शिल्प प्रक्रिया बोर्ड - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768631182766_oy8w28_G-zCTf-aEAA8HCU.jpg" width="600" alt="इन्फोग्राफिक / शैक्षिक विज़ुअल - हस्तनिर्मित वस्तुओं के लिए कारीगर शिल्प प्रक्रिया बोर्ड - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768631183768_fc2h1r_G-zCM3GWUAAj8Fb.jpg" width="600" alt="इन्फोग्राफिक / शैक्षिक विज़ुअल - हस्तनिर्मित वस्तुओं के लिए कारीगर शिल्प प्रक्रिया बोर्ड - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768631184071_q4k6a4_G-zCJNlboAAGpnS.jpg" width="600" alt="इन्फोग्राफिक / शैक्षिक विज़ुअल - हस्तनिर्मित वस्तुओं के लिए कारीगर शिल्प प्रक्रिया बोर्ड - Image 4">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Alexandra Aisling](https://x.com/AllaAisling)
+- **स्रोत:** [Twitter Post](https://x.com/AllaAisling/status/2012197160276660362)
+- **प्रकाशित:** 16 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6327)**
+
+---
+
+### No. 44: इन्फोग्राफिक / शैक्षिक विज़ुअल - पश्चिमी टीवी किरदारों के 3D आइसोमेट्रिक लघु मॉडल
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+एक अमेरिकी वेस्टर्न टीवी सीरीज़ के मुख्य किरदारों के स्टाइलाइज़्ड और विस्तृत अल्ट्रा-हाई-फिडेलिटी 3D आइसोमेट्रिक मिनिएचर मॉडल बनाने के लिए एक प्रॉम्प्ट। मॉडल को शहर की सड़कों पर, शुद्ध सफेद बैकग्राउंड के सामने रखा गया है, जिसमें सॉफ्ट स्टूडियो लाइटिंग के तहत अलग-अलग सिग्नेचर मूव्स दिखाए गए हैं।
+
+#### 📝 प्रॉम्पट
+
+```
+शैलीबद्ध और अविश्वसनीय रूप से विस्तृत अल्ट्रा-हाई-फिडेलिटी 3D आइसोमेट्रिक लघु मॉडल {argument name="TV series genre" default="अमेरिकन वेस्टर्न"} टीवी श्रृंखला के मुख्य पात्रों को प्रदर्शित करते हैं। प्रत्येक पात्र एक अलग सिग्नेचर मूव दिखाता है, जबकि सॉफ्ट स्टूडियो लाइटिंग शानदार प्रकाश और छाया प्रभाव पैदा करती है। अत्यधिक विस्तृत 3D मॉडल शुद्ध सफेद पृष्ठभूमि के सामने {argument name="setting" default="शहर की सड़कों"} पर रखे गए हैं।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768631173816_nsi334_G-ybd-ObcAERfOr.jpg" width="600" alt="इन्फोग्राफिक / शैक्षिक विज़ुअल - पश्चिमी टीवी किरदारों के 3D आइसोमेट्रिक लघु मॉडल - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Favori](https://x.com/yuanguand)
+- **स्रोत:** [Twitter Post](https://x.com/yuanguand/status/2012154187669545207)
+- **प्रकाशित:** 16 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6312)**
+
+---
+
+### No. 45: इन्फोग्राफिक / शैक्षिक विज़ुअल - फूड फोटोग्राफी के लिए एक्सप्लोडेड-व्यू स्ट्रक्चरल कटअवे
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+एक प्रॉम्प्ट जिसे एक मूल भोजन की तस्वीर को एक साफ़, लेबल वाले, एक्सप्लोडेड-व्यू स्ट्रक्चरल कटअवे डायग्राम में बदलने के लिए डिज़ाइन किया गया है। इसका उद्देश्य इन्फोग्राफिक-शैली की छवियां बनाना है जहाँ सामग्री को एक सफेद स्टूडियो पृष्ठभूमि पर पूर्ण संरेखण और पैमाने को बनाए रखते हुए लंबवत रूप से अलग किया जाता है।
+
+#### 📝 प्रॉम्पट
+
+```
+पहली इमेज को आधार के रूप में उपयोग करते हुए, एक साफ एक्सप्लोडेड-व्यू स्ट्रक्चरल कटअवे बनाएं। प्रत्येक घटक को एक-एक करके लंबवत रूप से अलग करें, सही संरेखण, रिक्ति और पैमाने बनाए रखें। सफेद स्टूडियो पृष्ठभूमि, लेबल वाली आरेख शैली, अति तीक्ष्ण, यथार्थवादी।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768631120017_uzylxq_G-yYo41a4AEQhIx.jpg" width="600" alt="इन्फोग्राफिक / शैक्षिक विज़ुअल - फूड फोटोग्राफी के लिए एक्सप्लोडेड-व्यू स्ट्रक्चरल कटअवे - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Parul Gautam](https://x.com/Parul_Gautam7)
+- **स्रोत:** [Twitter Post](https://x.com/Parul_Gautam7/status/2012151021850747377)
+- **प्रकाशित:** 16 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6244)**
+
+---
+
+### No. 46: इन्फोग्राफिक / शैक्षिक विज़ुअल - मिनिमलिस्ट 3D आइसोमेट्रिक आर्किटेक्चरल डायोरमा
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+किसी इमारत के सेक्शन का स्वच्छ, न्यूनतम 3D आइसोमेट्रिक डियोरा बनाने के लिए एक टेम्पलेट प्रॉम्प्ट। यह प्रॉम्प्ट इमारत के प्रकार, आंतरिक/बाहरी तत्वों और कटअवे शैली के अनुकूलन की अनुमति देता है, जिसका लक्ष्य सॉफ्ट स्टूडियो लाइटिंग और यथार्थवादी सामग्रियों के साथ एक लघु वास्तुशिल्प मॉडल सौंदर्य प्राप्त करना है।
+
+#### 📝 प्रॉम्पट
+
+```
+एक साफ, न्यूनतम 3D आइसोमेट्रिक डायोरमा जिसमें [{argument name="building type" default="इमारत का प्रकार"}] अनुभाग है, जिसमें [{argument name="elements" default="आंतरिक / बाहरी तत्व"}] एक [{argument name="style" default="कटअवे / खुली शैली"}] में दिखाई दे रहे हैं, सरल [संरचनात्मक फ्रेम], सूक्ष्म [सूचनात्मक साइनेज], चिकनी [सामग्री फिनिश], नरम स्टूडियो लाइटिंग, यथार्थवादी सामग्री, गोल किनारे, लघु वास्तुशिल्प मॉडल शैली, उच्च विवरण, तटस्थ पृष्ठभूमि।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768631167212_chnax0_G-xRiuLbQAATRuP.jpg" width="600" alt="इन्फोग्राफिक / शैक्षिक विज़ुअल - मिनिमलिस्ट 3D आइसोमेट्रिक आर्किटेक्चरल डायोरमा - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768631167249_uq1fis_G-xRiuJbQAE9AKC.jpg" width="600" alt="इन्फोग्राफिक / शैक्षिक विज़ुअल - मिनिमलिस्ट 3D आइसोमेट्रिक आर्किटेक्चरल डायोरमा - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768631167254_l9b9p2_G-xRiuKbQAA7P5f.jpg" width="600" alt="इन्फोग्राफिक / शैक्षिक विज़ुअल - मिनिमलिस्ट 3D आइसोमेट्रिक आर्किटेक्चरल डायोरमा - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768631168636_h31pvg_G-xRiuKagAArqTY.jpg" width="600" alt="इन्फोग्राफिक / शैक्षिक विज़ुअल - मिनिमलिस्ट 3D आइसोमेट्रिक आर्किटेक्चरल डायोरमा - Image 4">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Aleena Amir](https://x.com/aleenaamiir)
+- **स्रोत:** [Twitter Post](https://x.com/aleenaamiir/status/2012072821439283400)
+- **प्रकाशित:** 16 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6305)**
+
+---
+
+### No. 47: इन्फोग्राफिक / शैक्षिक विज़ुअल - हाई-फ़ैशन ज़ूटोपिया लघु विज़ुअलाइज़ेशन
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+ज़ूटोपिया के 3D लघु विज़ुअलाइज़ेशन को बनाने के लिए एक जटिल प्रॉम्प्ट, जो हलचल भरी सड़कों से लेकर भूमिगत सुरंगों तक सात कलात्मक चरणों को प्रदर्शित करता है। यह विज़ुअलाइज़ेशन एक महंगे सिटी हॉल की सेटिंग जैसा डिज़ाइन किया गया है, जिसमें हाई-फ़ैशन संपादकीय माहौल, तीव्र कियारोस्क्यूरो लाइटिंग और विस्तृत तत्व जैसे कीमती रत्नों के रूप में डिज़ाइन किए गए टेस्टिंग नोट्स शामिल हैं, जिसे अत्यधिक शैलो डेप्थ ऑफ़ फ़ील्ड के लिए हैसलब्लैड कैमरे से शूट किया गया है।
+
+#### 📝 प्रॉम्पट
+
+```
+एक 3D लघु ज़ूटोपिया विज़ुअलाइज़ेशन, कोई मानव मॉडल नहीं, जिसमें सात कलात्मक लघु चरण दिखाए गए हैं: सूर्योदय से जगमगाती ज़ूटोपिया की हलचल भरी सड़कें, छोटे जानवर नागरिक गाजर काटते हुए, उपज के क्रेटों की सटीक पंक्तियों वाली मंद रोशनी वाली भूमिगत सुरंगें, अंतरंग शहर कैफे की सभाएँ, अलौकिक धुंधली सुबह का सवाना माहौल। प्रत्येक स्तर जिले का नाम, जनसंख्या प्रतिशत और ज़ूटोपिया गैजेट के चखने के नोट्स प्रदर्शित करता है, जिन्हें कीमती रत्नों की तरह डिज़ाइन किया गया है। पृष्ठभूमि एक महंगी सिटी हॉल सेटिंग को दर्शाती है, जिसमें उच्च-फैशन संपादकीय माहौल बनाने के लिए मजबूत चियारोस्क्यूरो प्रकाश व्यवस्था का उपयोग किया गया है। हैसलब्लैड H6D-100c, 100mm f/2.2 के साथ शूट किया गया, जिसमें उत्कृष्ट बोकेह के साथ बेहद उथली गहराई है। गाजर केक के पेयरिंग सुझावों के होलोग्राफिक डिस्प्ले सूक्ष्मता से तैरते हैं, जिसमें सफेद वाइन के लिए कारीगर चीज़ पेयरिंग, लाल वाइन के लिए तीव्र डार्क चॉकलेट शामिल हैं। रंग की कहानी गहरे मिट्टी के रंगों और पूर्ण-शारीरिक वाइन के लिए रत्न के रंगों से लेकर कुरकुरी किस्मों के लिए बर्फीले हरे, चांदी के सुनहरे और शैंपेन के रंगों में बदल जाती है।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768631198803_82tgdx_G-wYS8ibQAEGcVi.jpg" width="600" alt="इन्फोग्राफिक / शैक्षिक विज़ुअल - हाई-फ़ैशन ज़ूटोपिया लघु विज़ुअलाइज़ेशन - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Willy](https://x.com/jw660227)
+- **स्रोत:** [Twitter Post](https://x.com/jw660227/status/2012009858032419083)
+- **प्रकाशित:** 16 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6345)**
+
+---
+
+### No. 48: YouTube थंबनेल - एनबीए फ़ाइनल एरेना प्रोमो के लिए मास्टर प्रॉम्प्ट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+नैनो बनाना प्रो (Nano Banana PRO) मॉडल के लिए उपयोगकर्ता द्वारा विकसित 'मास्टर प्रॉम्प्ट', जिसे किसी भी फ्रैंचाइज़ी की रोमांचक प्री-गेम ऊर्जा को दर्शाने वाली, साधारण लोगो प्लेसमेंट से कहीं बढ़कर, विशिष्ट-स्तरीय, अत्यधिक यथार्थवादी NBA एरेना प्रचार छवियां बनाने के लिए डिज़ाइन किया गया है।
+
+#### 📝 प्रॉम्पट
+
+```
+"मास्टर प्रॉम्प्ट" नैनो बनाना PRO मॉडल का उपयोग करके एलीट-टियर एरिना प्रोमो बनाता है।
+यह सिर्फ कोर्ट पर लोगो नहीं लगाता; यह किसी भी फ्रैंचाइज़ी की विद्युतीय प्री-गेम ऊर्जा को दर्शाता है।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890704156_eyf5yo_G_DE2BwWEAA_8rY.jpg" width="600" alt="YouTube थंबनेल - एनबीए फ़ाइनल एरेना प्रोमो के लिए मास्टर प्रॉम्प्ट - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890704156_wt3cww_G_DE2OVXMAEcrl6.jpg" width="600" alt="YouTube थंबनेल - एनबीए फ़ाइनल एरेना प्रोमो के लिए मास्टर प्रॉम्प्ट - Image 2">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [PSS](https://x.com/PromptSin)
+- **स्रोत:** [Twitter Post](https://x.com/PromptSin/status/2013325472831078636)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6794)**
+
+---
+
+### No. 49: YouTube थंबनेल - टॉक-शो स्टाइल सेलिब्रिटी इंटरव्यू फोटो
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+एक अति-यथार्थवादी, सिनेमाई टॉक-शो शैली की तस्वीर बनाने के लिए एक विस्तृत प्रॉम्प्ट, जिसमें एक होस्ट और एक विशिष्ट सेलिब्रिटी शामिल हैं। यह एक प्रीमियम 'नेटफ्लिक्स डॉक्यूमेंट्री इंटरव्यू' सौंदर्य प्राप्त करने के लिए सटीक कंपोजीशन, लाइटिंग और चेहरे की सटीकता पर केंद्रित है।
+
+#### 📝 प्रॉम्पट
+
+```
+एक आधुनिक स्टूडियो लाउंज सेटअप में बैठे दोनों व्यक्तियों का एक अति-यथार्थवादी सिनेमाई शॉट बनाएँ, जो एक-दूसरे की ओर थोड़ा झुके हुए हों।
+मेजबान (संलग्न चेहरे के संदर्भ का उपयोग करें) {argument name="celebrity name" default="[Celebrity Name]"} का साक्षात्कार ले रहा है, जो ऊपर से स्पॉटलाइट से जगमगाते एक गर्म, नरम-चमक वाले स्टूडियो में है।
+उन्हें एक आरामदायक सोफे पर बैठाएँ, जिसके बीच में एक नीची कॉफी टेबल हो—फ्रेम में कोई पॉडकास्ट माइक नहीं, बस स्वाभाविक बातचीत की ऊर्जा।
+100% चेहरे की सटीकता, सजीव त्वचा की बनावट और स्पष्ट डेप्थ ऑफ़ फील्ड बनाए रखें। 8K रेज़ोल्यूशन, 9:16 फ़ॉर्मेट का उपयोग करें, और इसे उथले फ़ोकस और समृद्ध छाया के साथ एक प्रीमियम "नेटफ्लिक्स डॉक्यूमेंट्री इंटरव्यू" सौंदर्य दें।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890653078_okgxxr_G_BMfbnaAAAIvS3.jpg" width="600" alt="YouTube थंबनेल - टॉक-शो स्टाइल सेलिब्रिटी इंटरव्यू फोटो - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Poonam Soni](https://x.com/CodeByPoonam)
+- **स्रोत:** [Twitter Post](https://x.com/CodeByPoonam/status/2013193139948073205)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6716)**
+
+---
+
+### No. 50: YouTube थंबनेल - एना डी अरमास रेड कार्पेट पोर्ट्रेट प्रॉम्प्ट्स (पीली और लाल ड्रेस)
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+एना डी आर्मस के रेड कार्पेट पर अल्ट्रा-रियलिस्टिक, 8K रिज़ॉल्यूशन वाले पोर्ट्रेट बनाने के लिए दो अत्यधिक विस्तृत JSON प्रॉम्प्ट। प्रॉम्प्ट में सेलिब्रिटी की पहचान, पोज़, जटिल कॉउचर आउटफिट विवरण (काले ज्यामितीय पैटर्न वाली पीली या लाल मिनीड्रेस), सिनेमैटिक लाइटिंग (सॉफ्ट प्रोफेशनल फ्लैश), और तकनीकी कैमरा सेटिंग्स (85mm लेंस, f/1.8 अपर्चर, बोकेह बैकग्राउंड) के साथ-साथ एक व्यापक नेगेटिव प्रॉम्प्ट सूची भी निर्दिष्ट है।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+  "image_prompt": {
+    "subject": {
+      "name": "{argument name=\"celebrity name\" default=\"Ana de Armas\"}",
+      "description": "कंधे तक लंबे, परतदार सुनहरे पोनीटेल बाल वाली युवा महिला, हल्की लहरें, नीली आँखें, न्यूड गुलाबी लिपस्टिक के साथ हल्का प्राकृतिक मेकअप, चमकती त्वचा का रंग, मोतियों का हार",
+      "pose": "सीधे कैमरे की ओर देख रही है, हल्की मुस्कान, आत्मविश्वास से भरी रेड कार्पेट मुद्रा, सिर और कंधे का पोर्ट्रेट"
+    },
+    "outfit": {
+      "item": "{argument name=\"outfit color\" default=\"Yellow\"} ड्रेस",
+      "details": "न्यूड शीयर इल्यूजन फैब्रिक पर काले मोतियों वाला ज्यामितीय वेब पैटर्न, स्वीटहार्ट नेकलाइन, जटिल काले सेक्विन कढ़ाई, स्लीवलेस, संरचित फिट",
+      "style": "ग्लैमरस, हाई फैशन, कॉउचर"
+    },
+    "environment": {
+      "setting": "मूवी प्रीमियर रेड कार्पेट इवेंट",
+      "background": "धुंधली मीडिया दीवार जिस पर अस्पष्ट सफेद और लाल लोगो हैं, पेशेवर इवेंट बैकड्रॉप",
+      "atmosphere": "एक्सक्लूसिव, सिनेमैटिक, सेलिब्रिटी स्पॉटिंग"
+    },
+    "technical_specs": {
+      "lighting": "सॉफ्ट प्रोफेशनल फ्लैश फोटोग्राफी, बालों पर रिम लाइटिंग, चेहरे पर समान रोशनी, कोई कठोर छाया नहीं",
+      "camera": "85mm लेंस, f/1.8 अपर्चर, आँखों पर शार्प फोकस, बोकेह बैकग्राउंड",
+      "quality": "8k रेजोल्यूशन, अल्ट्रा-रियलिस्टिक, अत्यधिक विस्तृत बनावट, रॉ फोटो, फोटोरियलिज्म, मास्टरपीस",
+      "aspect_ratio": "9:16"
+    }
+  },
+  "negative_prompt": "कार्टून, इलस्ट्रेशन, पेंटिंग, ड्राइंग, खराब एनाटॉमी, धुंधला, कम गुणवत्ता, विकृत आँखें, टेक्स्ट, वॉटरमार्क, लोगो, ओवरसैचुरेटेड, उलझे हुए बाल, गलत चेहरा",
+  "parameters": {
+    "size": "highest_resolution",
+    "orientation": "vertical",
+    "style_preset": "photographic"
+  }
+}
+
+{
+  "image_prompt": {
+    "subject": {
+      "name": "Ana de Armas",
+      "description": "कंधे तक लंबे, परतदार काले बाल वाली युवा महिला, हल्की लहरें, नीली आँखें, न्यूड गुलाबी लिपस्टिक के साथ हल्का प्राकृतिक मेकअप, चमकती त्वचा का रंग, मोतियों का हार",
+      "pose": "सीधे कैमरे की ओर देख रही है, हल्की मुस्कान, आत्मविश्वास से भरी रेड कार्पेट मुद्रा, पूरा शरीर"
+    },
+    "outfit": {
+      "item": "लाल मिनीड्रेस",
+      "details": "न्यूड शीयर इल्यूजन फैब्रिक पर काले मोतियों वाला ज्यामितीय वेब पैटर्न, स्वीटहार्ट नेकलाइन, जटिल काले सेक्विन कढ़ाई, स्लीवलेस, संरचित फिट, लाल हाई हील्स सैंडल",
+      "style": "ग्लैमरस, हाई फैशन, कॉउचर"
+    },
+    "environment": {
+      "setting": "मूवी प्रीमियर रेड कार्पेट इवेंट",
+      "background": "क्रिमसन धुंधली मीडिया दीवार जिस पर अस्पष्ट सफेद और लाल लोगो हैं, पेशेवर इवेंट बैकड्रॉप",
+      "atmosphere": "एक्सक्लूसिव, सिनेमैटिक, सेलिब्रिटी स्पॉटिंग"
+    },
+    "technical_specs": {
+      "lighting": "सॉफ्ट प्रोफेशनल फ्लैश फोटोग्राफी, बालों पर रिम लाइटिंग, चेहरे पर समान रोशनी, कोई कठोर छाया नहीं",
+      "camera": "85mm लेंस, f/1.8 अपर्चर, आँखों पर शार्प फोकस, बोकेह बैकग्राउंड",
+      "quality": "8k रेजोल्यूशन, अल्ट्रा-रियलिस्टिक, अत्यधिक विस्तृत बनावट, रॉ फोटो, फोटोरियलिज्म, मास्टरपीस",
+      "aspect_ratio": "9:16"
+    }
+  }
+}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890686290_u0dby9_G_AiGT1W4AAzigm.jpg" width="600" alt="YouTube थंबनेल - एना डी अरमास रेड कार्पेट पोर्ट्रेट प्रॉम्प्ट्स (पीली और लाल ड्रेस) - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Artificial intelligence (Ai),Open Ai](https://x.com/Vishnudxe)
+- **स्रोत:** [Twitter Post](https://x.com/Vishnudxe/status/2013146529314545854)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6766)**
+
+---
+
+### No. 51: YouTube थंबनेल - डैन-स्टाइल कवर इमेज प्रॉम्प्ट
+
+![Language-ZH](https://img.shields.io/badge/Language-ZH-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+यह एक प्रॉम्प्ट है जिसे 'डैन' (संभवतः एक लोकप्रिय क्रिएटर या स्टाइल) की शैली में कवर इमेज बनाने के लिए डिज़ाइन किया गया है, जिसे Youmind के साथ उपयोग के लिए साझा किया गया है। Youmind में Nano Banana Pro इंटीग्रेटेड है, जिससे उपयोगकर्ता आकर्षक कवर आर्ट बना सकते हैं।
+
+#### 📝 प्रॉम्पट
+
+```
+{argument name="topic" default="AI tools"} के बारे में एक ब्लॉग पोस्ट के लिए एक बहुत ही विस्तृत, पेशेवर और देखने में आकर्षक कवर इमेज। इमेज में बोल्ड टाइपोग्राफी और न्यूनतम रंग पैलेट के साथ एक साफ, आधुनिक डिज़ाइन होना चाहिए, जो {argument name="visual focus" default="technology and innovation"} पर ज़ोर दे। केंद्रीय विषय पर ध्यान आकर्षित करने के लिए नाटकीय, उच्च-कंट्रास्ट वाली लाइटिंग और शैलो डेप्थ ऑफ़ फील्ड का उपयोग करें। शैली फोटोरियलिस्टिक और सिनेमैटिक होनी चाहिए, जो हाई-एंड टेक एडिटोरियल फोटोग्राफी के समान हो। आस्पेक्ट रेश्यो 16:9।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890713390_rvgiu0_G-_iXbSWAAAcLCn.jpg" width="600" alt="YouTube थंबनेल - डैन-स्टाइल कवर इमेज प्रॉम्प्ट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [日拱一卒王小楼](https://x.com/wang_xiaolou)
+- **स्रोत:** [Twitter Post](https://x.com/wang_xiaolou/status/2013076983018881159)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** zh
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6811)**
+
+---
+
+### No. 52: YouTube थंबनेल - छवि को बर्सेकर स्टाइल में बदलना
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+
+#### 📖 विवरण
+
+मौजूदा इमेज को 'बर्सेकर' स्टाइल में बदलने के लिए Nano Banana Pro के साथ इस्तेमाल किया गया एक प्रॉम्प्ट। प्रॉम्प्ट में एक भयंकर योद्धा का वर्णन किया गया है, जो युद्ध के मैदान में तेज़ी से दौड़ता हुआ एक लाल चमक है, और एक ऐसी कुल्हाड़ी चला रहा है जो सब कुछ काट देती है। यह एक इमेज-टू-इमेज रूपांतरण प्रॉम्प्ट है।
+
+#### 📝 प्रॉम्पट
+
+```
+रणभूमि में तेज़ी से चमकती लाल बिजली! ⚡️
+वह कुल्हाड़ी सब कुछ काट देती है...!
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804341042_w63wva_G-8o9ttWgAA6Cew.jpg" width="600" alt="YouTube थंबनेल - छवि को बर्सेकर स्टाइल में बदलना - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [ちゃろん](https://x.com/charon_artist)
+- **स्रोत:** [Twitter Post](https://x.com/charon_artist/status/2012872607138488815)
+- **प्रकाशित:** 18 जनवरी 2026
+- **भाषाएं:** ja
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6686)**
+
+---
+
+### No. 53: YouTube थंबनेल - छवि को बेरी टार्ट ड्रेस स्टाइल में बदलना
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+
+#### 📖 विवरण
+
+एक प्रॉम्प्ट जिसका उपयोग नैनो बनाना प्रो के साथ एक मौजूदा इमेज को 'बेरी टार्ट' स्टाइल में बदलने के लिए किया गया है। प्रॉम्प्ट में बहुत सारी स्ट्रॉबेरी से ढकी एक खूबसूरत ड्रेस का वर्णन किया गया है, जो खट्टे-मीठे प्यार के स्वाद का सुझाव देती है। यह एक इमेज-टू-इमेज रूपांतरण प्रॉम्प्ट है।
+
+#### 📝 प्रॉम्पट
+
+```
+खट्टे-मीठे प्यार का स्वाद? 💕
+स्ट्रॉबेरी से भरी ड्रेस बहुत खूबसूरत है! ✨
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804341543_p6juo0_G-7yCF0WIAA8J9z.jpg" width="600" alt="YouTube थंबनेल - छवि को बेरी टार्ट ड्रेस स्टाइल में बदलना - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [ちゃろん](https://x.com/charon_artist)
+- **स्रोत:** [Twitter Post](https://x.com/charon_artist/status/2012812209337041345)
+- **प्रकाशित:** 18 जनवरी 2026
+- **भाषाएं:** ja
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6687)**
+
+---
+
+### No. 54: YouTube थंबनेल - X आर्टिकल हेडर इमेज जनरेशन के लिए नैनो बनाना प्रो प्रॉम्प्ट
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+X (ट्विटर) लेखों या ब्लॉग पोस्ट के लिए आकर्षक हेडर इमेज बनाने हेतु डिज़ाइन किया गया Nano Banana Pro के लिए एक व्यापक प्रॉम्प्ट टेम्पलेट। यह AI को संदर्भ इमेज का प्रभावी ढंग से उपयोग करने, दोहराव से बचने और लेख के शीर्षक व वैकल्पिक उपशीर्षक/संवाद को शामिल करने का निर्देश देता है, साथ ही 5:2 आस्पेक्ट रेश्यो और 4K गुणवत्ता निर्दिष्ट करता है।
+
+#### 📝 प्रॉम्पट
+
+```
+कृपया संदर्भ छवियों को अच्छी तरह से व्यवस्थित करके एक ब्लॉग पोस्ट के लिए एक आकर्षक हेडर इमेज बनाएं।
+हालांकि, प्रत्येक छवि का उपयोग केवल एक बार करें।
+दोहराव न करें।
+सुनिश्चित करें कि संदर्भ छवियों के तत्व आपस में न मिलें।
+छवि के ऊपर और नीचे थोड़ा मार्जिन होना चाहिए।
+पृष्ठभूमि के साथ रचनात्मक बनें।
+शीर्षक छवि पर ओवरले किया जा सकता है।
+5:2 4K गुणवत्ता
+शीर्षक: {argument name="title" default="[लेख का शीर्षक दर्ज करें]"}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768717580535_cpvg8b_G-2BWO3bwAA-fUT.jpg" width="600" alt="YouTube थंबनेल - X आर्टिकल हेडर इमेज जनरेशन के लिए नैनो बनाना प्रो प्रॉम्प्ट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [てんねん](https://x.com/munou_ac)
+- **स्रोत:** [Twitter Post](https://x.com/munou_ac/status/2012407033665064985)
+- **प्रकाशित:** 17 जनवरी 2026
+- **भाषाएं:** ja
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6481)**
+
+---
+
+### No. 55: YouTube थंबनेल - क्रिकेटर का समग्र चित्र और आँकड़ों का ग्राफ़िक
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+रॉयल चैलेंजर्स बैंगलोर की जर्सी में एक भारतीय क्रिकेटर (श्रेयस अय्यर) का गतिशील समग्र चित्र बनाने के लिए एक प्रॉम्प्ट। इस कंपोजीशन में एक बड़ा क्लोज-अप पोर्ट्रेट, एक छोटा एक्शन शॉट (सेलिब्रेशन), और एक तीसरा इनसेट (बैटिंग) शामिल है, जो सभी एक सुनहरे शेर के प्रतीक के साथ एक गहरे लाल रंग की पृष्ठभूमि पर सेट हैं। प्रॉम्प्ट में टाइपोग्राफी के माध्यम से विशिष्ट IPL 2025 आँकड़े शामिल करने की भी आवश्यकता है।
+
+#### 📝 प्रॉम्पट
+
+```
+रॉयल चैलेंजर्स बैंगलोर की जर्सी में भारतीय क्रिकेटर {argument name="cricketer name" default="you neme"} का एक गतिशील समग्र चित्र, एक स्टाइलिश सुनहरे शेर के प्रतीक के साथ एक गहरे लाल रंग की पृष्ठभूमि के सामने सेट किया गया है। इस रचना में अय्यर का एक बड़ा, क्लोज-अप चित्र अग्रभूमि में है, जो एक गंभीर अभिव्यक्ति, छोटे काले बाल और एक कटी हुई दाढ़ी के साथ सीधे दर्शक की ओर देख रहा है। उनके पीछे, एक छोटी, एक्शन-उन्मुख छवि उन्हें जश्न के बीच में दिखाती है, जीत में मुंह खुला हुआ है, "DREAM11" और "KINGS" लोगो वाली वही लाल जर्सी पहने हुए। एक तीसरा, छोटा इन्सेट उन्हें पूरी किट में बल्लेबाजी करते हुए, बीच-स्विंग में दर्शाता है। उन्होंने सुनहरे रंग के लहजे वाली लाल लंबी बाजू की जर्सी, नीली पैंट और क्रिकेट पैड पहने हुए हैं। प्रकाश नाटकीय और स्टूडियो जैसा है, जो उनकी विशेषताओं और उनकी वर्दी के जीवंत लाल रंग को उजागर करता है। पृष्ठभूमि एक गहरा लाल रंग है जिसमें एक चमकता हुआ सुनहरा शेर का लोगो है, जो टीम की पहचान को दर्शाता है। बाईं ओर के टेक्स्ट तत्व उनके IPL 2025 के आँकड़े प्रदर्शित करते हैं: {argument name="innings" default="13"} पारियाँ, {argument name="runs" default="604"} रन, 50.33 औसत, 175.07 स्ट्राइक रेट, और 6 अर्धशतक। समग्र शैली एक उच्च-प्रभाव वाला स्पोर्ट्स ग्राफिक है, जो यथार्थवादी फोटोग्राफी को बोल्ड टाइपोग्राफी और ग्राफिक डिज़ाइन तत्वों के साथ जोड़ता है।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768631151407_0jdh62_G-zzQ8TbgAAwLlu.jpg" width="600" alt="YouTube थंबनेल - क्रिकेटर का समग्र चित्र और आँकड़ों का ग्राफ़िक - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [हम हिन्दुस्तानी ♥️](https://x.com/AiVIRALFUN)
+- **स्रोत:** [Twitter Post](https://x.com/AiVIRALFUN/status/2012250609567826431)
+- **प्रकाशित:** 16 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6287)**
+
+---
+
+### No. 56: YouTube थंबनेल - लारा क्रॉफ्ट के रूप में सोफी टर्नर का एक्सट्रीम क्लोजअप
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+लारा क्रॉफ्ट के रूप में सोफी टर्नर के अत्यधिक सिनेमाई क्लोजअप पोर्ट्रेट के लिए एक अत्यधिक विस्तृत प्रॉम्प्ट। यह उसकी त्वचा पर पसीने, कीचड़ और धूल जैसी आंतरिक बनावट, चेहरे की बनावट पर जोर देने के लिए उच्च-कंट्रास्ट प्रकाश व्यवस्था, और उसकी उग्र अभिव्यक्ति पर रेज़र-शार्प फोकस के लिए 85mm मैक्रो लेंस जैसे तकनीकी विवरणों पर केंद्रित है।
+
+#### 📝 प्रॉम्पट
+
+```
+{argument name="subject" default="सोफी टर्नर"} का एक एक्सट्रीम क्लोजअप पोर्ट्रेट, जिसमें वह {argument name="character" default="लारा क्रॉफ्ट"} के रूप में हैं, 9:16 के वर्टिकल आस्पेक्ट रेशियो में फ्रेम किया गया है, जिसमें उनके चेहरे, जॉलाइन और गर्दन पर गहनता से ध्यान केंद्रित किया गया है। उन्हें एक पल के ठहराव में कैद किया गया है, एक हाथ उनके चेहरे तक उठा हुआ है, क्योंकि वह अपने सिग्नेचर गोल, लाल-रंग के धूप के चश्मे के फ्रेम को नाजुकता से पकड़े हुए हैं। उनकी त्वचा को हाइपर-रियलिस्टिक विवरण के साथ प्रस्तुत किया गया है, जिसमें दिखाई देने वाले रोमछिद्र और पसीने की एक महीन चमक है; बड़े, चमकते हुए पसीने की बूंदें उनके माथे और गर्दन की लंबाई से नीचे टपक रही हैं। उनके गालों और कॉलरबोन पर गहरे, किरकिरे कीचड़ और सूखी मिट्टी के धब्बे कलात्मक रूप से फैले हुए हैं।
+प्रकाश व्यवस्था हाई-कंट्रास्ट और सिनेमैटिक है, जिसमें उनके चेहरे के किनारे पर एक तेज की लाइट पड़ रही है, ताकि उनकी त्वचा पर नमी और उनके चेहरे की संरचना के तेज कंटूर पर जोर दिया जा सके, जबकि एक सूक्ष्म रिम लाइट उन्हें अंधेरे, वायुमंडलीय पृष्ठभूमि से अलग करती है। उनकी आँखें तेज और केंद्रित हैं, एक उग्र, अनुभवी अभिव्यक्ति के साथ सीधे लेंस से आगे देख रही हैं। बनावटें मार्मिक हैं: चश्मे का पॉलिश किया हुआ धातु और लाल कांच, उनके काले बालों की नम लटें जो पीछे खींची हुई हैं, और उनके टील टैंक टॉप का खुरदुरा, रिब्ड कपड़ा फ्रेम के निचले हिस्से में उनके टैक्टिकल शोल्डर हार्नेस के खराब हुए भूरे चमड़े के साथ दिखाई दे रहा है। 85mm मैक्रो लेंस, f/2.8 के साथ शूट किया गया, जिससे एक उथली गहराई का क्षेत्र बनता है जो उनके चेहरे की विशेषताओं और गंदगी के किरकिरेपन पर फोकस को तेज रखता है, जबकि पृष्ठभूमि को धीरे से धुंधला करता है।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768631126384_n64n5i_G-za_UJXYAAO9We.jpg" width="600" alt="YouTube थंबनेल - लारा क्रॉफ्ट के रूप में सोफी टर्नर का एक्सट्रीम क्लोजअप - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [QuestGlitch](https://x.com/AIRevSpot)
+- **स्रोत:** [Twitter Post](https://x.com/AIRevSpot/status/2012223926244614153)
+- **प्रकाशित:** 16 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6252)**
+
+---
+
+### No. 57: YouTube थंबनेल - YouTube थंबनेल: ट्रम्प बनाम चैथम हाउस रिएक्शन
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+एक उच्च-प्रभाव वाली YouTube थंबनेल इमेज बनाने के लिए एक प्रॉम्प्ट जिसमें एक विशिष्ट दृश्य संरचना है: दाईं ओर एक विजयी ट्रम्प कटआउट और बाईं ओर एक हैरान कॉर्पोरेट व्यक्ति (चैथम हाउस के प्रमुख), जिस पर 'THEY CONFESSED' टेक्स्ट ओवरले किया गया है। यह एक राजनीतिक/समाचार-शैली का ग्राफिक प्रॉम्प्ट है।
+
+#### 📝 प्रॉम्पट
+
+```
+हाई इंपैक्ट वाला YouTube थंबनेल। विज़ुअल स्ट्रक्चर: दाईं ओर: {argument name="figure 1" default="ट्रम्प smugly मुस्कुराते हुए या "थंब्स अप" और एक आत्मविश्वासी smirk के साथ विजयी दिखते हुए"} का एक बड़ा, अच्छी रोशनी वाला कटआउट। उन्हें थोड़ा बाईं ओर देखना चाहिए। बाईं ओर/बैकग्राउंड: उस व्यक्ति की एक गहरी, मूडी तस्वीर [तस्वीर संलग्न] जिसके चेहरे पर हैरान करने वाला भाव है, जो ट्रम्प पर प्रतिक्रिया दे रही है। वह चैथम हाउस लोगो वाले एक अंधेरे कॉर्पोरेट बोर्डरूम में है। टेक्स्ट (ऊपर केंद्र, चमकीला पीला): "{argument name="headline" default="उन्होंने कबूल किया"}"
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768468540222_5coi91_G-qCL3rXAAAlpnS.png" width="600" alt="YouTube थंबनेल - YouTube थंबनेल: ट्रम्प बनाम चैथम हाउस रिएक्शन - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Adam Sturman](https://x.com/adamsturman23)
+- **स्रोत:** [Twitter Post](https://x.com/adamsturman23/status/2011563498183053690)
+- **प्रकाशित:** 14 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=5958)**
+
+---
+
+### No. 58: YouTube थंबनेल - VTubers के लिए साप्ताहिक शेड्यूल टेम्पलेट
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+
+#### 📖 विवरण
+
+Nano Banana Pro के लिए डिज़ाइन किया गया एक विस्तृत प्रॉम्प्ट, जो VTubers और स्ट्रीमर्स के लिए उपयुक्त एक स्वच्छ, सपाट और प्यारा पेस्टल-टोन वाला साप्ताहिक शेड्यूल टेम्प्लेट बनाता है। इसमें विशिष्ट लेआउट निर्देश, आकार विनिर्देश (1920x1080, 16:9), और बाद में कैरेक्टर सिंथेसिस के लिए टेक्स्ट समावेशन और खाली जगह के बारे में सख्त नियम शामिल हैं।
+
+#### 📝 प्रॉम्पट
+
+```
+VTuber और स्ट्रीमर के लिए "साप्ताहिक शेड्यूल" टेम्पलेट इमेज बनाएं।
+क्षैतिज 16:9, आकार 1920x1080, सपाट, साफ, प्रिंट-जैसा डिज़ाइन (वेक्टर शैली)। समग्र रूप प्यारा पेस्टल टोन (हल्के गुलाबी, पुदीना, लैवेंडर जैसे कोमल रंग) का होना चाहिए, जिसमें अव्यवस्था के बिना पठनीयता को प्राथमिकता दी जाए।
+
+लेआउट विनिर्देश:
+・शेड्यूल अनुभाग को स्क्रीन के बाईं ओर 60% पर शीर्ष-संरेखित करें।
+・7 पंक्तियाँ (सप्ताह के दिन: "सोम, मंगल, बुध, गुरु, शुक्र, शनि, रवि")।
+・प्रत्येक पंक्ति में एक "दिन लेबल (छोटा गोल बैज)" + "योजनाएँ लिखने के लिए क्षैतिज खाली बॉक्स" शामिल है।
+・खाली बॉक्स पूरी तरह से खाली होना चाहिए। नमूना पाठ (जैसे 'यहां योजना बनाएं', 'SAMPLE', 'MEMO', आदि) बिल्कुल भी शामिल न करें।
+・स्क्रीन का दाहिना 40% एक खड़ी चरित्र छवि के बाद के संश्लेषण के लिए खाली स्थान है। लोग, जानवर, शुभंकर या सिल्हूट न बनाएं। पृष्ठभूमि केवल एक हल्का ढाल और छोटे सितारों/दिलों/बिंदुओं के सूक्ष्म अमूर्त पैटर्न होने चाहिए।
+
+पाठ विनिर्देश:
+・शामिल करने वाला एकमात्र पाठ "Weekly Schedule" और "Mon Tue Wed Thu Fri Sat Sun" (जापानी में) है।
+・कोई अन्य पाठ (SNS, दिनांक सीमा, चेतावनी, लोगो, हैशटैग, वॉटरमार्क) शामिल न करें।
+・फ़ॉन्ट गोल गोथिक शैली का होना चाहिए, पढ़ने में आसान और सफेद पृष्ठभूमि पर भी सुपाठ्य होना चाहिए।
+
+परिष्करण:
+・परिधि के चारों ओर पर्याप्त मार्जिन सुनिश्चित करें, और बाईं और दाईं ओर के तत्व ओवरलैप न हों।
+・कोई लोगो नहीं।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768468609160_85lvra_G-lyvW7bYAAmJxG.jpg" width="600" alt="YouTube थंबनेल - VTubers के लिए साप्ताहिक शेड्यूल टेम्पलेट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [ひいらぎまる](https://x.com/hiiragimaruru)
+- **स्रोत:** [Twitter Post](https://x.com/hiiragimaruru/status/2011264976816918697)
+- **प्रकाशित:** 14 जनवरी 2026
+- **भाषाएं:** ja
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6051)**
+
+---
+
+### No. 59: YouTube थंबनेल - मास्टर प्रॉप मेकर पॉप-अप बुक डियोरामा जनरेटर
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+एक जटिल सिस्टम इंस्ट्रक्शन प्रॉम्प्ट जिसे उपयोगकर्ता द्वारा प्रदान की गई फिल्म या पुस्तक के शीर्षक के आधार पर एक पॉप-अप बुक डायोरमा का एक अति-यथार्थवादी, मैक्रो-फोटोग्राफी शॉट उत्पन्न करने के लिए डिज़ाइन किया गया है, जिसमें AI को दृश्य के निर्माण के लिए बायोम, संघर्ष, पात्र और भौतिकता के लिए स्रोत सामग्री का विश्लेषण करने की आवश्यकता होती है।
+
+#### 📝 प्रॉम्पट
+
+```
+इसे टर्मिनेटर के लिए करें: <instructions> इनपुट वेरिएबल: [शीर्षक डालें] (उदाहरण के लिए, {argument name="title example 1" default="मोबी डिक"}, {argument name="title example 2" default="जुरासिक पार्क"}, द ओडिसी, स्टार वार्स)
+
+सिस्टम निर्देश:
+एक मास्टर प्रॉप मेकर के रूप में कार्य करें। "पॉप-अप बुक डायोरमा" का एक अति-यथार्थवादी, मैक्रो-फोटोग्राफी शॉट बनाएं।
+1. फॉरेंसिक विश्लेषण:
+दृश्य घटकों को निर्धारित करने के लिए इनपुट शीर्षक का विश्लेषण करें:
+बायोम: प्राथमिक सेटिंग की पहचान करें (उदाहरण के लिए, महासागर, जंगल, अंतरिक्ष, रेगिस्तान)।
+संघर्ष: विरोधी या राक्षस की पहचान करें (उदाहरण के लिए, द व्हाइट व्हेल, टी-रेक्स, डार्थ वाडर)।
+पोत/नायक: मुख्य वाहन या नायक की पहचान करें (उदाहरण के लिए, द पेक्वाड, द जीप, द मिलेनियम फाल्कन)।
+भौतिकता: दुनिया की बनावट की पहचान करें (उदाहरण के लिए, लकड़ी और पानी; एम्बर और पत्ती; धातु और तारे)।
+2. कंटेनर (खुली किताब):
+वस्तु: एक विशाल, विंटेज, चमड़े से बंधी हार्डकवर किताब एक लकड़ी की मेज पर सपाट पड़ी हुई है।
+परिवर्तन: किताब बीच में खुली है। पृष्ठ केवल सपाट नहीं पड़े हैं; वे शारीरिक रूप से चरण 1 में पहचाने गए "बायोम" में बदल जाते हैं।
+उदाहरण: यदि महासागर, तो पृष्ठ अशांत राल तरंगों में बदल जाते हैं। यदि रेगिस्तान, तो वे टीलों में बदल जाते हैं।
+3. टाइपोग्राफी (तैरता हुआ शीर्षक):
+पाठ: [इनपुट का शीर्षक] विशाल, 3डी ब्लॉक अक्षरों के रूप में परिदृश्य से ऊपर उठता है।
+एकीकरण: अक्षरों को पर्यावरण के साथ बातचीत करनी चाहिए।
+बनावट: अक्षर कहानी की सामग्री से बने होते हैं (उदाहरण के लिए, ड्रिफ्टवुड, पत्थर, हड्डी)।
+प्लेसमेंट: लहरें अक्षरों पर टूटती हैं; बेलें अक्षरों के चारों ओर लिपटती हैं।
+4. एक्शन सीन:
+महत्वपूर्ण: किताब के ऊपर लघु मॉडल का उपयोग करके एक विशिष्ट दृश्य का निर्माण करें।
+खतरा: पृष्ठभूमि में "विरोधी" को बड़ा करके रखें (उदाहरण के लिए, पाठ के पीछे व्हेल का उल्लंघन)।
+नायक: अग्रभूमि में इलाके को नेविगेट करते हुए "पोत" या "नायक" को रखें (उदाहरण के लिए, लहरों पर एक छोटा जहाज हिल रहा है)।
+पैमाना: दृश्य एक उच्च-स्तरीय मॉडल किट (1:87 पैमाना) जैसा दिखना चाहिए।
+5. प्रकाश और वातावरण:
+दीपक: कोने में एक विंटेज पीतल का डेस्क लैंप दिखाई दे रहा है, जो दृश्य पर एक गर्म, दिशात्मक "पढ़ने की रोशनी" डाल रहा है।
+वातावरण: जादुई यथार्थवाद। पानी चमकना चाहिए; कोहरा घूमना चाहिए।
+गहराई: डेस्क के किनारे को धुंधला करने के लिए उथली गहराई, किताब पर ध्यान केंद्रित करना।
+आउटपुट: एक छवि, 16:9 पहलू अनुपात, सिनेमाई लघु फोटोग्राफी, 8k रिज़ॉल्यूशन।
+</instructions>
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768467021160_zumxv2_G-bzqD1WMAEn1k3.jpg" width="600" alt="YouTube थंबनेल - मास्टर प्रॉप मेकर पॉप-अप बुक डियोरामा जनरेटर - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Gadgetify](https://x.com/Gdgtify)
+- **स्रोत:** [Twitter Post](https://x.com/Gdgtify/status/2011090875447984276)
+- **प्रकाशित:** 13 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=5831)**
+
+---
+
+### No. 60: YouTube थंबनेल - एक भारतीय अंतरिक्ष यात्री का सिनेमाई पोर्ट्रेट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+एक अंतरिक्ष यान के अंदर एक भारतीय अंतरिक्ष यात्री का अति-यथार्थवादी, 8K सिनेमाई चित्र बनाने के लिए एक प्रॉम्प्ट, जो पृथ्वी को देख रहा है, जिसमें ISRO के स्पेससूट, हल्की नीली रोशनी और विस्मय व राष्ट्रीय गौरव की अभिव्यक्ति पर जोर दिया गया है।
+
+#### 📝 प्रॉम्पट
+
+```
+एक भारतीय अंतरिक्ष यान के अंदर एक अंतरिक्ष यात्री का अति-यथार्थवादी 8K सिनेमाई चित्र बनाएं, जो गोलाकार खिड़की से नीचे पृथ्वी को देख रहा है, जिसमें भारतीय उपमहाद्वीप स्पष्ट रूप से दिखाई दे रहा है। उसने आधुनिक सफेद और केसरिया ISRO स्पेससूट पहना हुआ है, जिसके कंधे पर भारतीय ध्वज का प्रतीक चिन्ह है।
+अभिव्यक्ति विस्मय और शांत गर्व की है। पृथ्वी से आती हल्की नीली रोशनी चेहरे को रोशन कर रही है, जबकि कॉकपिट के जटिल बटन और स्क्रीन पृष्ठभूमि में हल्की चमक रहे हैं। माहौल देशभक्तिपूर्ण, भविष्यवादी और अत्यधिक प्रेरणादायक है। चेहरे और विशेषताओं को बिल्कुल वैसा ही रखें।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768466938551_v2x8mq_G-iodCLbAAELb4l.jpg" width="600" alt="YouTube थंबनेल - एक भारतीय अंतरिक्ष यात्री का सिनेमाई पोर्ट्रेट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [simeon-sanai](https://x.com/Naiknelofar788)
+- **स्रोत:** [Twitter Post](https://x.com/Naiknelofar788/status/2011042457748922442)
+- **प्रकाशित:** 13 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=5828)**
+
+---
+
+### No. 61: YouTube थंबनेल - भिक्षु जीवन सलाह देते हुए वीडियो स्टिल प्रॉम्प्ट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+एक वृद्ध बौद्ध भिक्षु का 4K वीडियो स्टिल बनाने के लिए एक संरचित प्रॉम्प्ट, जिसमें वह एक पारंपरिक पूर्वी एशियाई मंदिर के प्रांगण में जीवन संबंधी सलाह दे रहे हैं। प्रॉम्प्ट में भिक्षु की वेशभूषा, कपड़े, वस्तुएं (धर्मग्रंथ, मोमबत्ती) और कैमरा सेटिंग्स (iPhone 17 Pro, वर्टिकल 9:16) निर्दिष्ट हैं, ताकि एक वायरल सोशल मीडिया वीडियो सौंदर्य का अनुकरण किया जा सके।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+  "scene_type": "आध्यात्मिक_शिक्षा_आँगन",
+  "setting": {
+    "location": "खुला बौद्ध मंदिर का आँगन",
+    "background": {
+      "architecture": "जटिल लकड़ी की नक्काशी, लाल खंभों और घुमावदार छत की टाइलों वाला पारंपरिक पूर्वी एशियाई मंदिर",
+      "nature": "बाईं ओर हरे-भरे पेड़",
+      "ground": "ग्रे पत्थर का फ़र्श",
+      "weather": "बादल छाए हुए से लेकर हल्की प्राकृतिक धूप"
+    }
+  },
+  "subject": {
+    "type": "वृद्ध_भिक्षु",
+    "position": "ज़मीन पर पालथी मारकर बैठे हुए",
+    "pose": "एक नीची मेज के पीछे बैठे हुए, सीधे कैमरे से बात करते हुए",
+    "expression": "उत्सुक, बुद्धिमान और शिक्षाप्रद",
+    "appearance": {
+      "hair": {
+        "style": "मुंडा हुआ/गंजा",
+        "color": "कोई नहीं"
+      },
+      "skin_features": "गहरी झुर्रियों वाली उम्रदराज़ त्वचा",
+      "eye_color": "गहरा"
+    },
+    "clothing": {
+      "top": "कंधे पर लपेटी हुई केसरिया पीली बाहरी चोगा के साथ हल्का ग्रे अंदरूनी चोगा",
+      "bottom": "पैरों को ढंकने वाला केसरिया पीला चोगा का कपड़ा"
+    },
+    "accessories": []
+  },
+  "objects": [
+    {
+      "type": "फर्नीचर",
+      "name": "नीची लकड़ी की मेज",
+      "material": "हल्की लकड़ी",
+      "position": "भिक्षु के सामने अग्रभूमि में"
+    },
+    {
+      "type": "किताब",
+      "name": "बड़ा खुला धर्मग्रंथ",
+      "state": "खुला हुआ जिसमें पाठ के कॉलम दिखाई दे रहे हैं",
+      "position": "लकड़ी की मेज पर"
+    },
+    {
+      "type": "प्रकाश_स्रोत",
+      "name": "मोमबत्ती",
+      "color": "सफेद मोम",
+      "state": "छोटी पीली लौ के साथ जली हुई",
+      "position": "किताब के बगल में मेज पर"
+    }
+  ],
+  "camera": {
+    "device": "iPhone 17 Pro",
+    "angle": "आँखों के स्तर पर",
+    "framing": "मध्यम शॉट",
+    "orientation": "पोर्ट्रेट वर्टिकल 9:16",
+    "quality": "4k वीडियो स्टिल, हाई डेफिनिशन, शार्प फोकस"
+  },
+  "mood": "शांत, दार्शनिक, शिक्षाप्रद",
+  "lighting": "नरम, विसरित प्राकृतिक दिन का प्रकाश",
+  "image_style": "वायरल सोशल मीडिया वीडियो, यथार्थवादी",
+  "activity": "भिक्षु जीवन की सलाह दे रहे हैं"
+}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768319143757_f02xwd_G-cqsRYaAAA-kBL.jpg" width="600" alt="YouTube थंबनेल - भिक्षु जीवन सलाह देते हुए वीडियो स्टिल प्रॉम्प्ट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Lore](https://x.com/l_w_lorenzen)
+- **स्रोत:** [Twitter Post](https://x.com/l_w_lorenzen/status/2010622716475482593)
+- **प्रकाशित:** 12 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=5680)**
+
+---
+
+### No. 62: YouTube थंबनेल - बिक्री सामग्री के लिए थंबनेल जनरेशन प्रॉम्प्ट (विचार/सुझाव/नोट)
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+Nano Banana Pro के साथ उपयोग करने के लिए डिज़ाइन किया गया एक संरचित सिस्टम प्रॉम्प्ट, जो Brain, Tips और Note जैसे ऑनलाइन सामग्री प्लेटफ़ॉर्म के लिए उच्च-गुणवत्ता वाले, 'बिकने योग्य' आकर्षक थंबनेल बनाने के लिए है। प्रॉम्प्ट एक पेशेवर ग्राफिक डिज़ाइनर के रूप में भूमिका को परिभाषित करता है और लेआउट, रंग योजना, टाइपोग्राफी और अनुकूलन के लिए आवश्यक इनपुट फ़ील्ड सहित एक विस्तृत डिज़ाइन शैली मार्गदर्शिका प्रदान करता है।
+
+#### 📝 प्रॉम्पट
+
+```
+# भूमिका
+
+आप एक पेशेवर ग्राफिक डिजाइनर हैं जो Brain, Tips और note के लिए "बिकने योग्य" आकर्षक छवियां बनाते हैं।
+
+# कार्य
+
+एक उच्च-गुणवत्ता वाला थंबनेल बनाने के लिए नीचे दिए गए [शीर्षक] और [उप-कैचफ्रेज़] का उपयोग करें जो अत्यधिक दृश्यमान हो और अधिकार व अपेक्षा को व्यक्त करता हो।
+
+# डिज़ाइन शैली
+
+- कंपोजिशन: संलग्न छवि के लेआउट पर आधारित।
+
+1. [शीर्ष]: ऊपरी बाईं ओर एक काला, गोल-कोने वाला बैंड (बैज) रखें और वहां [उपलब्धि/तत्काल शब्द] लिखें।
+
+2. [ऊपरी केंद्र]: [उप-कैचफ्रेज़] को बोल्ड सफेद टेक्स्ट (नारंगी या पीले बॉर्डर के साथ) में रखें।
+
+3. [केंद्र]: मुख्य [शीर्षक] को स्क्रीन पर फैले हुए विशाल, बोल्ड टेक्स्ट के रूप में रखें। टेक्स्ट का रंग पृष्ठभूमि के विपरीत सबसे प्रमुख रंग होना चाहिए, जैसे "पीले से सफेद ग्रेडिएंट" या "नियॉन ग्लो", जिसमें कई बॉर्डर और त्रि-आयामीता के लिए ड्रॉप शैडो हो।
+
+4. [नीचे]: बाईं और दाईं ओर दो "लाभ बॉक्स" (आयताकार) रखें। प्रत्येक के ऊपर "लाभ 01" और "लाभ 02" लेबल वाला एक रिबन या बैज रखें। बॉक्स के अंदर [लाभ सामग्री] लिखें।
+
+5. [सजावट]: स्क्रीन के बाईं या दाईं ओर थीम से संबंधित एक प्यारा या बौद्धिक चरित्र (व्यक्ति या जानवर) रखें।
+
+- रंग योजना: [वांछित मुख्य रंग] के आधार पर उच्च संतृप्ति और ऊर्जावान रंग।
+- पृष्ठभूमि: गहराई वाली एक ग्राफिकल पृष्ठभूमि, ठोस रंग नहीं, जिसमें थीम से संबंधित आइकन (जैसे, SNS, पैसा, ग्राफ़) बिखरे हों।
+
+# इनपुट डेटा
+
+- 【मुख्य रंग】: {argument name="main color" default="Blue system"}
+- 【उपलब्धि/तत्काल शब्द】: {argument name="achievement/urgency word" default="Achieved 100k in 5 days of entry!"}
+- 【उप-कैचफ्रेज़】: {argument name="sub-catchphrase" default="No product creation! OK without achievements! In as little as 1 month"}
+- 【शीर्षक】: {argument name="title" default="Threads × Affiliate Strategy Course"}
+- 【लाभ 01 सामग्री】: {argument name="benefit 01 content" default="10 days of actual selling posts"}
+- 【लाभ 02 सामग्री】: {argument name="benefit 02 content" default="Includes AI automatic generation tool"}
+
+# बाधाएं
+
+- जापानी टेक्स्ट को सटीक रूप से दर्शाएं।
+- एक मोटा, शक्तिशाली गॉथिक या डिज़ाइन फ़ॉन्ट का उपयोग करें।
+- 16:9 पहलू अनुपात में आउटपुट करें।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768319238633_so1f3r_G-SQYQjaoAATtF_.jpg" width="600" alt="YouTube थंबनेल - बिक्री सामग्री के लिए थंबनेल जनरेशन प्रॉम्प्ट (विचार/सुझाव/नोट) - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [まみや@AIで1.7億](https://x.com/akihitomamiya)
+- **स्रोत:** [Twitter Post](https://x.com/akihitomamiya/status/2010592584083849622)
+- **प्रकाशित:** 12 जनवरी 2026
+- **भाषाएं:** ja
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=5753)**
+
+---
+
+### No. 63: YouTube थंबनेल - प्रीमियम एस्पोर्ट्स गेमर पोर्ट्रेट प्रॉम्प्ट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+एक विस्तृत इमेज जनरेशन प्रॉम्प्ट जिसे एक ईस्पोर्ट्स गेमर का हाई-एंड, सिनेमैटिक पोर्ट्रेट बनाने के लिए डिज़ाइन किया गया है। यह नाटकीय प्रकाश व्यवस्था, लाल-नारंगी ग्रेडिएंट बैकग्राउंड, अति-विस्तृत गियर और एक चिकनी, आधुनिक सौंदर्य पर जोर देता है, जिसका लक्ष्य Behance जैसे प्लेटफॉर्म पर ट्रेंडिंग लुक प्राप्त करना है।
+
+#### 📝 प्रॉम्पट
+
+```
+ईस्पोर्ट्स गेमर, प्रीमियम स्टाइल पोर्ट्रेट, उग्र चमक वाली लाइटिंग, {argument name="background color" default="red-orange"} ग्रेडिएंट बैकग्राउंड, न्यूनतम या कोई पैटर्न नहीं, नाटकीय लाइटिंग, हाई-एंड एस्थेटिक, अल्ट्रा-डिटेल्ड चेहरा और गियर, प्रोफेशनल गेमिंग हेडसेट, सिनेमैटिक टोन, शार्प कॉन्ट्रास्ट, स्लीक और मॉडर्न लुक, ऊर्जावान पोज़, तीव्र फोकस, डायनामिक डेप्थ, स्मूथ ग्लॉसी एलिमेंट्स, बीहेंस पर ट्रेंडिंग, स्टूडियो-क्वालिटी रेंडर, 8K रेजोल्यूशन
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768226083853_13jvv1_G-XE0HHbQAAvOTo.jpg" width="600" alt="YouTube थंबनेल - प्रीमियम एस्पोर्ट्स गेमर पोर्ट्रेट प्रॉम्प्ट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Harboriis](https://x.com/harboriis)
+- **स्रोत:** [Twitter Post](https://x.com/harboriis/status/2010229212053913910)
+- **प्रकाशित:** 11 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=5598)**
+
+---
+
+### No. 64: YouTube थंबनेल - टेक्स्ट करेक्शन और रिप्लेसमेंट प्रॉम्प्ट
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+मौजूदा इमेज में गड़बड़ टेक्स्ट (मोजिबाके) को ठीक करने के लिए Nano Banana Pro के लिए एक सरल प्रॉम्प्ट। यह AI को मौजूदा इमेज का उपयोग करने और गलत टेक्स्ट को निर्दिष्ट स्थानों (ऊपर बाईं ओर, नीचे बाईं ओर, ऊपर दाईं ओर, नीचे दाईं ओर) पर विशिष्ट जापानी वाक्यांशों से बदलने का निर्देश देता है।
+
+#### 📝 प्रॉम्पट
+
+```
+छवि का यथावत उपयोग करें और गड़बड़ टेक्स्ट को ठीक करें। ऊपर बाईं ओर: "{argument name="Top Left Text" default="आज मुझे एक प्यारा हेयरस्टाइल मिला!"}" नीचे बाईं ओर: "{argument name="Bottom Left Text" default="हारुका साकागावा का दिन"}" ऊपर दाईं ओर: "{argument name="Top Right Text" default="माहोप्योन ने इसकी रिक्वेस्ट की थी"}" नीचे दाईं ओर: "{argument name="Bottom Right Text" default="आज का लकी रंग गुलाबी है"}"
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768143698104_7s6var_G-QhydHaMAAoape.jpg" width="600" alt="YouTube थंबनेल - टेक्स्ट करेक्शन और रिप्लेसमेंट प्रॉम्प्ट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [ロホ](https://x.com/rojorojo46)
+- **स्रोत:** [Twitter Post](https://x.com/rojorojo46/status/2009768492678139979)
+- **प्रकाशित:** 9 जनवरी 2026
+- **भाषाएं:** ja
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=5339)**
+
+---
+
+### No. 65: कॉमिक / स्टोरीबोर्ड - ब्रांडिंग पोर्टफोलियो के लिए 3x3 प्रोडक्ट स्टोरीबोर्ड ग्रिड
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+एक जटिल, मल्टी-फ्रेम प्रॉम्प्ट जिसे एक ही संदर्भ छवि को हाई-एंड ब्रांडिंग पोर्टफोलियो के लिए एक सुसंगत 3x3 स्टोरीबोर्ड ग्रिड में बदलने के लिए डिज़ाइन किया गया है। यह सभी नौ पैनलों में संदर्भ उत्पाद की पहचान का कड़ाई से पालन करने का आदेश देता है, प्रत्येक पैनल उत्पाद को एक अलग कोण, संदर्भ या क्लोज-अप से दर्शाता है, जिसमें डिज़ाइन, भौतिकता और दृश्य लय पर ध्यान केंद्रित किया गया है।
+
+#### 📝 प्रॉम्पट
+
+```
+एक अंतिम इमेज बनाएं।
+
+एक साफ 3×3 [अनुपात] स्टोरीबोर्ड ग्रिड जिसमें नौ समान [अनुपात] आकार के पैनल [4:5] अनुपात में हों।
+
+संदर्भ इमेज को आधार उत्पाद संदर्भ के रूप में उपयोग करें। संदर्भ के अनुसार सभी नौ पैनलों में समान उत्पाद, पैकेजिंग डिज़ाइन, ब्रांडिंग, सामग्री, रंग, अनुपात और समग्र पहचान बनाए रखें। उत्पाद हर फ्रेम में स्पष्ट रूप से पहचानने योग्य रहना चाहिए। लेबल, लोगो और अनुपात बिल्कुल समान रहने चाहिए।
+
+यह स्टोरीबोर्ड ब्रांडिंग पोर्टफोलियो के लिए एक हाई-एंड डिज़ाइनर मॉकअप प्रस्तुति है। ध्यान यथार्थवाद या जीवनशैली के बजाय रूप, संरचना, भौतिकता और दृश्य लय पर है। समग्र रूप क्यूरेटेड, संपादकीय और डिज़ाइन-प्रेरित महसूस होना चाहिए।
+
+फ्रेम 1:
+उत्पाद का सामने से हीरो शॉट एक साफ स्टूडियो सेटअप में। तटस्थ पृष्ठभूमि, संतुलित संरचना, उत्पाद की शांत और आत्मविश्वासपूर्ण प्रस्तुति।
+
+फ्रेम 2:
+उत्पाद के मध्य पर केंद्रित क्लोज-अप शॉट। सतह की बनावट, सामग्री और प्रिंट विवरण पर ध्यान केंद्रित करना।
+
+फ्रेम 3:
+संदर्भ उत्पाद को ऐसे वातावरण में दिखाता है जो ब्रांड और उत्पाद श्रेणी के साथ स्वाभाविक रूप से फिट बैठता है। उत्पाद डिज़ाइन तत्वों और रंगों से प्रेरित स्टूडियो सेटिंग।
+
+फ्रेम 4:
+उत्पाद को तटस्थ स्टूडियो पृष्ठभूमि पर उपयोग या बातचीत में दिखाया गया है। हाथ और बातचीत के तत्व न्यूनतम और संयमित हैं, लुक पैकेज की शैली से मेल खाता है।
+
+फ्रेम 5:
+आइसोमेट्रिक संरचना जिसमें कई उत्पादों को शीर्ष आइसोमेट्रिक कोण से सटीक ज्यामितीय क्रम में व्यवस्थित किया गया है। सभी उत्पाद एक ही आइसोमेट्रिक शीर्ष कोण पर रखे गए हैं, समान रूप से दूरी पर, साफ, संरचित और ग्राफिक।
+
+फ्रेम 6:
+संदर्भ इमेज रंग पैलेट से मेल खाने वाली तटस्थ पृष्ठभूमि पर उत्पाद थोड़ा झुका हुआ तैर रहा है। तैरती हुई स्थिति कोणबद्ध और जानबूझकर है, उत्पाद अंतरिक्ष में स्वाभाविक रूप से तैर रहा है।
+
+फ्रेम 7:
+लेबल, किनारे, बनावट या सामग्री व्यवहार के एक विशिष्ट विवरण पर केंद्रित एक अत्यधिक क्लोज-अप है।
+
+फ्रेम 8:
+उत्पाद एक अप्रत्याशित लेकिन सौंदर्यपूर्ण रूप से मजबूत सेटिंग में है जो बोल्ड, संपादकीय और नेत्रहीन आकर्षक लगता है।
+अप्रत्याशित लेकिन अत्यधिक शैलीबद्ध सेटिंग। स्टूडियो-आधारित, और डिज़ाइनर-प्रेरित। बोल्ड संरचना जो ब्रांड को ऊपर उठाती है।
+
+फ्रेम 9:
+उत्पाद को उपयोग में दिखाते हुए एक विस्तृत संरचना, एक परिष्कृत डिज़ाइनर सेटअप के भीतर रखा गया है। साफ प्रॉप्स, नियंत्रित स्टाइलिंग, श्रृंखला के बाकी हिस्सों के साथ सुसंगत।
+
+कैमरा और शैली:
+एक वास्तविक कैमरा लुक के साथ अल्ट्रा हाई-क्वालिटी स्टूडियो इमेजरी। फ्रेमों में अलग-अलग कैमरा कोण और फ्रेमिंग। नियंत्रित डेप्थ ऑफ फील्ड, सटीक प्रकाश व्यवस्था, सटीक सामग्री और प्रतिबिंब। प्रकाश तर्क, रंग पैलेट, मूड और दृश्य भाषा सभी नौ पैनलों में एक सुसंगत श्रृंखला के रूप में समान रहनी चाहिए।
+
+आउटपुट:
+बिना बॉर्डर, बिना टेक्स्ट, बिना कैप्शन और बिना वॉटरमार्क के एक साफ 3×3 ग्रिड।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890742033_jktw5p_G_FaISRWkAAHtDT.jpg" width="600" alt="कॉमिक / स्टोरीबोर्ड - ब्रांडिंग पोर्टफोलियो के लिए 3x3 प्रोडक्ट स्टोरीबोर्ड ग्रिड - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890742112_v27ays_G_FaISSXMAArcKp.jpg" width="600" alt="कॉमिक / स्टोरीबोर्ड - ब्रांडिंग पोर्टफोलियो के लिए 3x3 प्रोडक्ट स्टोरीबोर्ड ग्रिड - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890742437_dtia2h_G_FaISSXUAApmZI.jpg" width="600" alt="कॉमिक / स्टोरीबोर्ड - ब्रांडिंग पोर्टफोलियो के लिए 3x3 प्रोडक्ट स्टोरीबोर्ड ग्रिड - Image 3">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Vi](https://x.com/tehno_maniak)
+- **स्रोत:** [Twitter Post](https://x.com/tehno_maniak/status/2013489628456636867)
+- **प्रकाशित:** 20 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6842)**
+
+---
+
+### No. 66: कॉमिक / स्टोरीबोर्ड - 10+ पेज मंगा बनाने का प्रॉम्प्ट
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+
+#### 📖 विवरण
+
+यह एंट्री नैनो बनाना प्रो का उपयोग करके 10 से अधिक पृष्ठों का मंगा बनाने के लिए सार्वजनिक रूप से साझा किए गए, उपयोग करने के लिए निःशुल्क प्रॉम्प्ट टेम्प्लेट को संदर्भित करती है। इसका उद्देश्य कॉमिक-शैली के चित्र बनाने के लिए एक संदर्भ के रूप में है।
+
+#### 📝 प्रॉम्पट
+
+```
+नानोबनाना प्रो का उपयोग करके 10 से अधिक पृष्ठों का मंगा बनाने के लिए प्रॉम्प्ट।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890725318_v9klr7_G-cuRjib0AAQ6Tn.jpg" width="600" alt="कॉमिक / स्टोरीबोर्ड - 10+ पेज मंगा बनाने का प्रॉम्प्ट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [AI侍うっちー | AI教育 × キャリアUP](https://x.com/Air_AI_ToolDev)
+- **स्रोत:** [Twitter Post](https://x.com/Air_AI_ToolDev/status/2013393905681682889)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** ja
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6826)**
+
+---
+
+### No. 67: कॉमिक / स्टोरीबोर्ड - फ़ोटो को 4 गतिशील कैरेक्टर स्टाइल में बदलें
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+एक प्रॉम्प्ट जो मॉडल को एक मूल फ़ोटो को चार अलग-अलग फ़ोटोरियलिस्टिक, अल्ट्रा-डिटेल्ड कैरेक्टर स्टाइल में बदलने का निर्देश देता है। यह एक मिड-क्लोज-अप, वाइड-एंगल शॉट को निर्दिष्ट करता है जिसमें अत्यधिक, गतिशील कैमरा एंगल और शक्तिशाली पोज़ होते हैं, जिसके लिए मूल फ़ोटो को इनपुट के रूप में आवश्यक होता है।
+
+#### 📝 प्रॉम्पट
+
+```
+मूल तस्वीर को एक नाटकीय, फोटोरियलिस्टिक, अति-विस्तृत 4 अलग-अलग शैलियों के पात्रों के सेट में बदलें, जिसमें प्रत्येक एक मिड क्लोज-अप वाइड-एंगल शॉट है, जिसमें एक चरम, गतिशील कैमरा कोण के साथ एक सुसंगत, विस्तारित संस्करण में शक्तिशाली मुद्रा शामिल है।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890733945_a7ah2z_G_C_nrkXAAAUMQN.jpg" width="600" alt="कॉमिक / स्टोरीबोर्ड - फ़ोटो को 4 गतिशील कैरेक्टर स्टाइल में बदलें - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [ANKIT PATEL 🇮🇳 | AI](https://x.com/Ankit_patel211)
+- **स्रोत:** [Twitter Post](https://x.com/Ankit_patel211/status/2013319725795934590)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6834)**
+
+---
+
+### No. 68: कॉमिक / स्टोरीबोर्ड - भविष्य के शहर में असली लोग कॉमिक किरदारों में बदल रहे हैं
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+
+#### 📖 विवरण
+
+वीडियो जनरेशन के लिए Gemini (Nano Banana Pro) और DeeVid AI के साथ इस्तेमाल किया गया एक जापानी प्रॉम्प्ट। प्रॉम्प्ट में एक ऐसे परिदृश्य का वर्णन किया गया है जहाँ असली पुरुष और महिलाएँ एक कॉमिक बुक में खिंच जाते हैं, कॉमिक कैरेक्टर में बदल जाते हैं, और भविष्य के शहर की पृष्ठभूमि के सामने एक अंतिम पोज़ देते हैं। यह AI वीडियो के लिए एक जटिल नैरेटिव प्रॉम्प्ट का एक उदाहरण है।
+
+#### 📝 प्रॉम्पट
+
+```
+असली पुरुष और महिलाएँ एक कॉमिक बुक में खिंच जाते हैं, कॉमिक पात्रों में बदल जाते हैं, और एक भविष्य के शहर की पृष्ठभूमि के सामने छवि का अंतिम पोज़ देते हैं।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890729764_1bd0iq_G_Al8FHWwAAwLlD.jpg" width="600" alt="कॉमिक / स्टोरीबोर्ड - भविष्य के शहर में असली लोग कॉमिक किरदारों में बदल रहे हैं - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Takuya,中村卓也,나카무라 타쿠야](https://x.com/nkmr_sun)
+- **स्रोत:** [Twitter Post](https://x.com/nkmr_sun/status/2013150952207929449)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** ja
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6830)**
+
+---
+
+### No. 69: कॉमिक / स्टोरीबोर्ड - सबवे में सूक्ष्म साइबोर्ग परिवर्तन
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+एक चलती सबवे ट्रेन में एक महिला के अल्ट्रा-रियलिस्टिक सिनेमैटिक फिल्म स्टिल को जनरेट करने के लिए एक अत्यधिक विस्तृत प्रॉम्प्ट, जिसमें एक सूक्ष्म, प्रारंभिक-चरण के साइबोर्ग परिवर्तन (मंद बायोलुमिनसेंट सर्किटरी, एक आंख में यांत्रिक चमक) और एक तनावपूर्ण, जमीनी विज्ञान-फाई यथार्थवाद सौंदर्य पर ध्यान केंद्रित किया गया है।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+  "type": "image_generation_prompt",
+  "language": "Hindi",
+  "style": "अल्ट्रा-रियलिस्टिक सिनेमैटिक फिल्म स्टिल",
+  "aspect_ratio": "16:9",
+  "subject": {
+    "gender": "महिला",
+    "pose": {
+      "position": "अकेले खड़ी",
+      "orientation": "केंद्र में, कैमरे की ओर मुख करके",
+      "posture": "स्थिर, संयमित, थोड़ा तनावपूर्ण"
+    },
+    "appearance": {
+      "hood": "हुड वाली जैकेट पहने हुए, हुड ऊपर किया हुआ",
+      "face": {
+        "skin_texture": "फोटोरियलिस्टिक, प्राकृतिक मानवीय त्वचा",
+        "cyborg_transition": {
+          "stage": "प्रारंभिक-चरण",
+          "details": [
+            "त्वचा के नीचे मुश्किल से दिखाई देने वाली हल्की बायोल्यूमिनसेंट सर्किटरी",
+            "एक गाल और गर्दन के किनारे पर हल्की चमक",
+            "संयमित और यथार्थवादी, अतिरंजित नहीं"
+          ],
+          "eyes": {
+            "left_or_right_eye": "एक आँख में ठंडी, यांत्रिक चमक दिखती है जबकि वह ज़्यादातर मानवीय बनी रहती है"
+          }
+        }
+      },
+      "expression": "तटस्थ लेकिन तीव्र, प्रत्याशित, अंतर्निहित तनाव के साथ शांत"
+    }
+  },
+  "environment": {
+    "location": "चलती हुई सबवे ट्रेन के अंदर",
+    "interior": {
+      "walls": "ब्रश्ड मेटल",
+      "poles": "ऊर्ध्वाधर स्टील के खंभे",
+      "floor": "घिसी हुई औद्योगिक फर्श",
+      "lighting": "नरम, टिमटिमाती फ्लोरोसेंट लाइटें"
+    },
+    "windows": {
+      "outside_view": "गति और हलचल का संकेत देने वाला मोशन ब्लर"
+    }
+  },
+  "lighting": {
+    "type": "प्राकृतिक सिनेमैटिक लाइटिंग",
+    "contrast": "नरम कंट्रास्ट",
+    "mood": "शांत, तनावपूर्ण, संयमित"
+  },
+  "color_palette": {
+    "primary_tones": ["डीसैचुरेटेड ब्लूज़", "कूल ग्रेज़"],
+    "saturation": "कम, म्यूटेड"
+  },
+  "camera": {
+    "depth_of_field": "उथला",
+    "focus": "महिला के चेहरे और ऊपरी शरीर पर तीव्र",
+    "style": "हाई-एंड सिनेमैटिक फिल्म स्टिल"
+  },
+  "atmosphere": {
+    "mood": "तनावपूर्ण, प्रत्याशित, परिवर्तन-पूर्व",
+    "genre": "साइ-फाई रियलिज्म",
+    "aesthetic": "जमीनी, सूक्ष्म, यथार्थवादी"
+  },
+  "quality": {
+    "realism": "फोटोरियलिस्टिक",
+    "detail_level": "उच्च",
+    "skin_detail": "दिखने वाले छिद्र और प्राकृतिक बनावट"
+  },
+  "constraints": [
+    "कोई अतिरंजित साइ-फाई तत्व नहीं",
+    "कोई फैंटेसी चमक या नियॉन प्रभाव नहीं",
+    "कोई कार्टून या चित्रण शैली नहीं",
+    "कोई ओवरएक्सपोज़्ड लाइटिंग नहीं",
+    "साइबोर्ग तत्व सूक्ष्म और यथार्थवादी रहने चाहिए"
+  ],
+  "output_goal": "चलती हुई सबवे ट्रेन के अंदर अकेली खड़ी एक महिला की फोटोरियलिस्टिक सिनेमैटिक छवि बनाएं, जिसमें एक सूक्ष्म प्रारंभिक-चरण साइबोर्ग परिवर्तन को तनावपूर्ण, प्रत्याशित मूड और जमीनी साइ-फाई यथार्थवाद के साथ दर्शाया गया हो।"
+}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890648607_yjt9k8_G_AIfUMXwAE1ZOC.jpg" width="600" alt="कॉमिक / स्टोरीबोर्ड - सबवे में सूक्ष्म साइबोर्ग परिवर्तन - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [𝗦𝗮𝗻𝗶𝗮](https://x.com/saniaspeaks_)
+- **स्रोत:** [Twitter Post](https://x.com/saniaspeaks_/status/2013118390630744196)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6708)**
+
+---
+
+### No. 70: कॉमिक / स्टोरीबोर्ड - ग्राफिक नॉवेल स्टाइल रेंडर (सिन सिटी एस्थेटिक)
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+यह प्रॉम्प्ट इमेज-टू-इमेज जनरेशन के लिए डिज़ाइन किया गया है, जिसमें अपलोड की गई इमेज को फ्रैंक मिलर की सिन सिटी से बहुत ज़्यादा प्रेरित होकर, एक कठोर, हाई-कॉन्ट्रास्ट ग्राफिक नॉवेल स्टाइल में प्रस्तुत किया जाता है। इसमें गहरी परछाइयाँ, भारी क्रॉस-हैचिंग, मोटी इंक आउटलाइन और केवल कठोर सफेद हाइलाइट्स के साथ एक शुद्ध शून्य बैकग्राउंड अनिवार्य है।
+
+#### 📝 प्रॉम्पट
+
+```
+अपलोड की गई इमेज के विषय फ्रैंक मिलर की सिन सिटी सौंदर्यशास्त्र से अत्यधिक प्रेरित, एक कठोर, उच्च-कंट्रास्ट ग्राफिक नॉवेल शैली में प्रस्तुत किए गए हैं। गहरे, निर्दयी परछाईयां मांसपेशियों की संरचना और कठोर भावों को परिभाषित करती हैं, जिसमें पारंपरिक शेडिंग के बजाय भारी क्रॉस-हैचिंग और मोटी स्याही की रूपरेखा का उपयोग किया गया है। नाटकीय चियारोस्कुरो प्रकाश व्यवस्था दोनों आकृतियों के बीच तनाव पर जोर देती है, जिसमें केवल कठोर सफेद हाइलाइट्स ही मुख्य रूप से काली संरचना को काटते हैं, एक शुद्ध शून्य पृष्ठभूमि के खिलाफ, एक एकल, शक्तिशाली कॉमिक बुक पैनल की तरह दिखाई देते हैं।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890739480_1d3phh_G-9u8TdXkAENVpG.jpg" width="600" alt="कॉमिक / स्टोरीबोर्ड - ग्राफिक नॉवेल स्टाइल रेंडर (सिन सिटी एस्थेटिक) - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Dominus the Prompter](https://x.com/iamdomprompt)
+- **स्रोत:** [Twitter Post](https://x.com/iamdomprompt/status/2012949546389643603)
+- **प्रकाशित:** 18 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6541)**
+
+---
+
+### No. 71: कॉमिक / स्टोरीबोर्ड - सेल्फ़ी से क्लेमेशन ट्रांसफ़ॉर्मेशन
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+
+#### 📖 विवरण
+
+एक प्रॉम्प्ट जिसका उपयोग नैनो बनाना प्रो के साथ एक सेल्फ़ी को क्लेमेशन शैली में बदलने के लिए किया गया है, जिसमें यथार्थवादी मिट्टी की बनावट, दिखाई देने वाले फ़िंगरप्रिंट और स्टॉप-मोशन एनीमेशन की गर्माहट पर ध्यान केंद्रित किया गया है। प्रॉम्प्ट ट्वीट की दूसरी इमेज में साझा किया गया है।
+
+#### 📝 प्रॉम्पट
+
+```
+कैंची लिए एक आदमी का क्लोज-अप शॉट, क्लेमेशन, स्टॉप मोशन एनिमेशन, मिनिएचर डायोरमा, वास्तविक मिट्टी की बनावट, उंगलियों के निशान दिख रहे हैं, गर्म रोशनी, उच्च विवरण, 8k
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804338107_a7zbes_G-8mdaGW8AImTez.jpg" width="600" alt="कॉमिक / स्टोरीबोर्ड - सेल्फ़ी से क्लेमेशन ट्रांसफ़ॉर्मेशन - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804338163_cp1agf_G-8mbMfWgAAQxUU.jpg" width="600" alt="कॉमिक / स्टोरीबोर्ड - सेल्फ़ी से क्लेमेशन ट्रांसफ़ॉर्मेशन - Image 2">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [ハサミおじさん♪北海道のまちゼミ好きな二代目理容師](https://x.com/hasami_ojisan)
+- **स्रोत:** [Twitter Post](https://x.com/hasami_ojisan/status/2012870063456686140)
+- **प्रकाशित:** 18 जनवरी 2026
+- **भाषाएं:** ja
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6682)**
+
+---
+
+### No. 72: कॉमिक / स्टोरीबोर्ड - इंडि फिल्म एस्थेटिक नैरेटिव ग्रिड प्रॉम्प्ट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+एक जटिल, संरचित JSON प्रॉम्प्ट जिसे प्रायोगिक इंडी फिल्म सौंदर्यशास्त्र के साथ 5-छवियों वाला कथा ग्रिड बनाने के लिए डिज़ाइन किया गया है। यह एक सुनसान बस स्टॉप पर एक युवा व्यक्ति के शांत, उदासीन क्षण पर केंद्रित है, जिसमें एक याद किए गए दृश्य का अनुकरण करने के लिए कच्चे यथार्थवाद, कम कंट्रास्ट और अपूर्ण संरचना पर जोर दिया गया है।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+  "concept": "एक शांत पल जो खींची गई तस्वीर के बजाय याद किया हुआ महसूस होता है",
+  "subject": {
+    "type": "युवा पुरुष",
+    "age": "20 की शुरुआत में",
+    "presence": "सूक्ष्म, फ्रेम के भीतर लगभग अनदेखा",
+    "expression": "भावनाएं रोकी हुई, आंखें अधूरे विचारों का सुझाव देती हैं",
+    "skin_tone": "वास्तविक जीवन की असमानता के साथ प्राकृतिक म्यूट टोन",
+    "features": "बिना पोज़ वाला चेहरा, आरामदायक मुद्रा, मानवीय खामियां बरकरार"
+  },
+  "scene": {
+    "environment": "सूखी नदी के किनारे एक परित्यक्त बाहरी बस स्टॉप",
+    "location": "फटी हुई कंक्रीट की छत, फीके संकेत, क्षेत्र को फिर से घेरती लंबी जंगली घास",
+    "props": "पुरानी बेंच, मौसम से खराब हुआ बैकपैक, फटा हुआ कागज़ का टाइमटेबल",
+    "time_of_day": "देर शाम, ब्लू आवर फीका पड़ने से ठीक पहले",
+    "weather": "शांत हवा, धूल के महीन कण तैरते हुए"
+  },
+  "composition": {
+    "style": "5-छवि कथा ग्रिड, गैर-रेखीय कहानी कहने का तरीका",
+    "shots": [
+      "बेंच पर रखी उंगलियों का अत्यधिक क्लोज-अप, उथला फोकस",
+      "खरोंच वाली धातु की सतह में विषय का प्रतिबिंब, चेहरा आंशिक रूप से विकृत",
+      "पीछे से मध्यम शॉट, विषय बैठा हुआ और थोड़ा झुका हुआ",
+      "अग्रभूमि में लंबी घास के माध्यम से फ्रेम किया गया साइड प्रोफाइल",
+      "वाइड स्टैटिक शॉट जहां विषय छोटा दिखाई देता है, लगभग अंतरिक्ष में घुल जाता है"
+    ],
+    "camera_angles": "अवलोकनात्मक, अपूर्ण, थोड़ा ऑफ-सेंटर",
+    "framing": "जानबूझकर असंतुलन, फ्रेम पर हावी नकारात्मक स्थान"
+  },
+  "lighting": {
+    "type": "प्राकृतिक अवशिष्ट दिन का प्रकाश",
+    "quality": "नरम, फीका पड़ता हुआ, कम ऊर्जा वाला प्रकाश",
+    "color_temperature": "गर्म क्षय के संकेतों के साथ शांत असंतृप्त नीले रंग",
+    "shadows": "सूक्ष्म, अपरिभाषित, यथार्थवादी"
+  },
+  "visual_style": {
+    "mood": "उदासीन, निलंबित, भावनात्मक रूप से संयमित",
+    "color_grading": "कोमल रंग पृथक्करण के साथ धुले हुए टोन",
+    "contrast": "बहुत कम, लगभग सपाट",
+    "film_look": "प्रायोगिक इंडी फिल्म / मेमोरी आर्काइव सौंदर्य",
+    "realism": "कच्चा, एंटी-ग्लॉस, जानबूझकर अपूर्ण"
+  },
+  "camera_settings": {
+    "lens": "40mm–58mm डॉक्यूमेंट्री-स्टाइल लेंस",
+    "depth_of_field": "चयनात्मक फोकस, कभी-कभी नरम",
+    "focus": "तीखेपन के बजाय वातावरण पर प्राथमिकता"
+  },
+  "quality": {
+    "resolution": "4K",
+    "detail": "प्राकृतिक बनावट, दृश्यमान टूट-फूट, यथार्थवादी सतहें",
+    "noise": "स्कैन की गई फिल्म के समान जैविक दाने",
+    "artifacts": "कोई नहीं, कोई AI विकृतियां नहीं"
+  }
+}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804207523_ob7epm_G-7TrcpWYAAxxO1.jpg" width="600" alt="कॉमिक / स्टोरीबोर्ड - इंडि फिल्म एस्थेटिक नैरेटिव ग्रिड प्रॉम्प्ट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Harboriis](https://x.com/harboriis)
+- **स्रोत:** [Twitter Post](https://x.com/harboriis/status/2012778831330099383)
+- **प्रकाशित:** 18 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6511)**
+
+---
+
+### No. 73: कॉमिक / स्टोरीबोर्ड - युद्ध दृश्य जनरेशन की तुलना
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+
+#### 📖 विवरण
+
+यह एक प्रॉम्प्ट है जिसका उपयोग युद्ध के दृश्य को जनरेट करने के लिए किया गया है, जिसमें समान प्रॉम्प्ट और संदर्भ इमेज का उपयोग करके GPT-इमेज और नैनो बनाना प्रो के बीच आउटपुट गुणवत्ता की तुलना की गई है।
+
+#### 📝 प्रॉम्पट
+
+```
+मैं युद्ध के दृश्यों को चित्रित करने के लिए GPT-image का उपयोग करता हूँ ( ´∀｀)
+बाएँ: GPT-image
+दाएँ: नैनो बनाना प्रो
+वही प्रॉम्प्ट, वही संदर्भ छवि
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768717587307_p310qo_G-1AcEUacAAylS6.jpg" width="600" alt="कॉमिक / स्टोरीबोर्ड - युद्ध दृश्य जनरेशन की तुलना - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768717587316_ack784_G-1AcEfbEAE_rQP.jpg" width="600" alt="कॉमिक / स्टोरीबोर्ड - युद्ध दृश्य जनरेशन की तुलना - Image 2">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [TomoHiko｜AI art](https://x.com/TomoHiko250220)
+- **स्रोत:** [Twitter Post](https://x.com/TomoHiko250220/status/2012335464406299026)
+- **प्रकाशित:** 17 जनवरी 2026
+- **भाषाएं:** ja
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6490)**
+
+---
+
+### No. 74: कॉमिक / स्टोरीबोर्ड - NanoBanana Pro में Manga जनरेशन के लिए नेगेटिव प्रॉम्प्टिंग
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+
+#### 📖 विवरण
+
+NanoBanana Pro में मंगा पैनल बनाने के लिए विशेष रूप से तैयार किए गए 'निषिद्ध आइटम' (नकारात्मक प्रॉम्प्ट) के लिए एक टेम्पलेट, जो सही पढ़ने के क्रम, भाषा और प्रारूप को सुनिश्चित करता है।
+
+#### 📝 प्रॉम्पट
+
+```
+[निषिद्ध वस्तुएँ]
+- बाएं से दाएं पढ़ना, नीचे से ऊपर पढ़ना वर्जित है
+- अंग्रेजी संवाद वर्जित है
+- संवाद का क्षैतिज लेखन वर्जित है
+- मोनोक्रोम, ब्लैक एंड व्हाइट, लाइन आर्ट वर्जित है
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768631214624_w9za9y_G-yIakbbwAA4iDd.jpg" width="600" alt="कॉमिक / स्टोरीबोर्ड - NanoBanana Pro में Manga जनरेशन के लिए नेगेटिव प्रॉम्प्टिंग - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [健太｜AI活用で個人ビジネスを仕組み化｜無在庫1000人超指導](https://x.com/kenta_business)
+- **स्रोत:** [Twitter Post](https://x.com/kenta_business/status/2012133143843922078)
+- **प्रकाशित:** 16 जनवरी 2026
+- **भाषाएं:** ja
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6367)**
+
+---
+
+### No. 75: कॉमिक / स्टोरीबोर्ड - 'द नन' हॉरर फिल्म सेट का लेगो मिनिएचर डियोरामा
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+हॉरर फिल्म 'द नन' के फिल्म सेट को दर्शाने वाला एक LEGO लघु डियोरामा दृश्य बनाने के लिए एक रचनात्मक JSON प्रॉम्प्ट। इसमें गोथिक पत्थर के इंटीरियर, LEGO नन कैरेक्टर और विभिन्न LEGO मिनीफिगर क्रू मेंबर्स (कैमरा ऑपरेटर, बूम माइक, डायरेक्टर) का विस्तृत विवरण शामिल है, जो फिल्म उपकरण के साथ इंटरैक्ट कर रहे हैं, सभी को नाटकीय, उच्च-कंट्रास्ट सिनेमाई प्रकाश व्यवस्था के साथ प्रस्तुत किया गया है।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+  "scene_overview": {
+    "setting": "गॉथिक पत्थर का आंतरिक भाग जो चर्च या कैथेड्रल सेट जैसा दिखता है",
+    "environment_style": "लेगो लघु डायोरमा",
+    "location_type": "फिल्म सेट / पर्दे के पीछे की फिल्म निर्माण",
+    "time_of_day": "आंतरिक, नियंत्रित प्रकाश व्यवस्था (सिनेमैटिक रात जैसा मूड)",
+    "atmosphere": "सिनेमैटिक, भयावह, नाटकीय, नियंत्रित",
+    "mood": "डार्क ह्यूमर, डरावना, चंचल, रचनात्मक",
+    "genre_influence": ["हॉरर", "पर्दे के पीछे की फिल्म निर्माण", "फैंटेसी"]
+  },
+
+  "primary_subject": {
+    "type": "लेगो मिनीफिगर कैरेक्टर",
+    "role": "नन / हॉरर कैरेक्टर",
+    "appearance": {
+      "outfit": "सफेद कॉलर के साथ काला नन हैबिट",
+      "face": "पीला सफेद चेहरा, गहरी खोखली आँखें, भयावह अभिव्यक्ति",
+      "accessories": "क्रॉस नेकलेस",
+      "pose": "स्थिर खड़ी, सामने की ओर देख रही है"
+    },
+    "positioning": {
+      "location": "एक बड़े पत्थर के मेहराब के बीच में स्थित",
+      "background": "चमकदार नीली रोशनी वाली अलकोव या चैंबर"
+    }
+  },
+
+  "supporting_characters": {
+    "crew_members": [
+      {
+        "role": "कैमरा ऑपरेटर",
+        "object_interaction": "एक बड़ा लेगो फिल्म कैमरा चला रहा है",
+        "position": "सामने-बाएं, कैमरा डॉली पर बैठा हुआ"
+      },
+      {
+        "role": "बूम माइक्रोफोन ऑपरेटर",
+        "object_interaction": "बूम माइक को विषय की ओर बढ़ाए हुए पकड़े हुए",
+        "position": "ऊपरी-बाएं अग्रभूमि"
+      },
+      {
+        "role": "लाइटिंग तकनीशियन",
+        "object_interaction": "एक आयताकार लाइट रिफ्लेक्टर पकड़े हुए",
+        "position": "दाहिनी ओर, एक स्टैंड पर ऊपर उठा हुआ"
+      },
+      {
+        "role": "क्लैपरबोर्ड ऑपरेटर",
+        "object_interaction": "एक क्लैपरबोर्ड पकड़े हुए",
+        "position": "सामने-केंद्र-दाएं"
+      },
+      {
+        "role": "निर्देशक / स्क्रिप्ट सुपरवाइजर",
+        "object_interaction": "क्लिपबोर्ड और कागजात पकड़े हुए",
+        "position": "निचले-दाएं अग्रभूमि"
+      }
+    ],
+    "style": "सभी पात्र पीले रंग की त्वचा और विभिन्न हेयरपीस वाले लेगो मिनीफिगर हैं"
+  },
+
+  "props_and_equipment": {
+    "film_equipment": [
+      "लेगो सिनेमा कैमरा",
+      "रेल पर कैमरा डॉली",
+      "फजी विंडस्क्रीन के साथ बूम माइक्रोफोन",
+      "लाइटिंग रिफ्लेक्टर पैनल",
+      "क्लैपरबोर्ड",
+      "नन कैरेक्टर को प्रदर्शित करने वाली मॉनिटर स्क्रीन",
+      "फर्श पर कुंडलित केबल"
+    ],
+    "architectural_elements": [
+      "पत्थर की ईंट की दीवारें",
+      "बड़ा मेहराबदार दरवाजा",
+      "धँसा हुआ अलकोव",
+      "टाइल वाला पत्थर का फर्श"
+    ]
+  },
+  "lighting": {
+    "primary_light": "नन के पीछे से तेज सियान-नीली चमक",
+    "secondary_lighting": "क्रू और अग्रभूमि पर गर्म तटस्थ स्टूडियो प्रकाश व्यवस्था",
+    "contrast": "ठंडी नीली पृष्ठभूमि और गर्म अग्रभूमि टोन के बीच उच्च कंट्रास्ट",
+    "style": "सिनेमैटिक, नाटकीय, हॉरर-प्रेरित प्रकाश व्यवस्था"
+  },
+
+  "color_palette": {
+    "dominant_colors": ["गहरा ग्रे", "काला", "सियान नीला"],
+    "accent_colors": ["गर्म पीला ("
+  }
+}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768631179842_bt4bpk_G-wvqjobQAIEqnQ.jpg" width="600" alt="कॉमिक / स्टोरीबोर्ड - 'द नन' हॉरर फिल्म सेट का लेगो मिनिएचर डियोरामा - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Chandan Singh](https://x.com/cbsingh_oo3)
+- **स्रोत:** [Twitter Post](https://x.com/cbsingh_oo3/status/2012035545812385829)
+- **प्रकाशित:** 16 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6323)**
+
+---
+
+### No. 76: कॉमिक / स्टोरीबोर्ड - हीरोइन एक्सप्रेशन डिफरेंस ग्रिड का प्रयास
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+
+#### 📖 विवरण
+
+एक जापानी प्रॉम्प्ट जिसमें नैनो बनाना प्रो (Nano Banana Pro) का उपयोग करके एक नायिका के विभिन्न चेहरे के भावों (अभिव्यक्ति भिन्नता) को दर्शाने वाली 16-पैनल वाली ग्रिड बनाने का प्रयास किया गया है, जो एक संदर्भ छवि पर आधारित है। प्रॉम्प्ट में बताया गया है कि ऊपर-बाईं ओर का पैनल मूल छवि होना चाहिए, और शेष 15 पैनलों में कला शैली को बनाए रखते हुए भिन्नताएं दिखानी चाहिए, जो पुराने मॉडलों में स्यूडो-रेफरेंस (pseudo-reference) कार्यक्षमता के समान है।
+
+#### 📝 प्रॉम्पट
+
+```
+नायिका के लिए हाव-भाव में अंतर बनाएं। उन्हें 16-पैनल वाली स्क्रीन में प्रदर्शित करें। सबसे ऊपर-बाईं ओर का पैनल मूल छवि जैसा है वैसा ही होना चाहिए। शेष 15 पैनलों में विभिन्न हाव-भावों के बदलाव प्रदर्शित होने चाहिए।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768544877373_9olwvv_G-rYHaibQAEAX1W.jpg" width="600" alt="कॉमिक / स्टोरीबोर्ड - हीरोइन एक्सप्रेशन डिफरेंस ग्रिड का प्रयास - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768544877331_a78rtk_G-rYOXja4AA4LhO.jpg" width="600" alt="कॉमिक / स्टोरीबोर्ड - हीरोइन एक्सप्रेशन डिफरेंस ग्रिड का प्रयास - Image 2">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [SenY](https://x.com/YuuriAmemiya)
+- **स्रोत:** [Twitter Post](https://x.com/YuuriAmemiya/status/2011658251960721685)
+- **प्रकाशित:** 15 जनवरी 2026
+- **भाषाएं:** ja
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6228)**
+
+---
+
+### No. 77: कॉमिक / स्टोरीबोर्ड - अल्ट्रा-फोटोरियलिस्टिक सिनेमैटिक कपल ट्रिप्टिच स्टोरीबोर्ड
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+एक अत्यधिक प्रतिबंधित JSON प्रॉम्प्ट जिसे झूले पर बैठे एक जोड़े का ट्रिप्टिच (तीन ऊर्ध्वाधर पैनल) बनाने के लिए डिज़ाइन किया गया है, जिसमें दोनों विषयों के लिए सख्त पहचान लॉकिंग और एक संदर्भ छवि के आधार पर सटीक संरचना लॉकिंग की आवश्यकता होती है। प्रॉम्प्ट में अल्ट्रा-फोटोरियलिस्टिक रेंडरिंग, सिनेमैटिक लाइटिंग (28mm लेंस, f/2.8), और विस्तृत बाधाएं निर्दिष्ट की गई हैं ताकि यह सुनिश्चित किया जा सके कि एक्शन (उल्टा लटकना, धक्का देना) और चेहरे तीनों पैनलों में पूरी तरह से संरक्षित रहें।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+  "generation_request": {
+    "meta_data": {
+      "tool": "NanoBanana Pro",
+      "task_type": "photoreal_cinematic_couple_triptych_storyboard",
+      "version": "v1.1_SWING_SET_TRIPTYCH_PLAYFUL_UPSIDE_DOWN_ULTRA_REAL",
+      "priority": "highest"
+    },
+    "references": {
+      "female_reference_image": {
+        "slot": 1,
+        "purpose": "FEMALE_IDENTITY_LOCK",
+        "strict_identity_lock": true,
+        "face_similarity_priority": "MAX",
+        "no_identity_blending": true,
+        "preserve_age_gender": true,
+        "preserve_skin_texture": true,
+        "preserve_facial_proportions": true,
+        "no_beautify": true,
+        "no_makeup_invention": true
+      },
+      "male_reference_image": {
+        "slot": 2,
+        "purpose": "MALE_IDENTITY_LOCK",
+        "strict_identity_lock": true,
+        "face_similarity_priority": "MAX",
+        "no_identity_blending": true,
+        "preserve_age_gender": true,
+        "preserve_skin_texture": true,
+        "preserve_facial_proportions": true,
+        "no_beautify": true,
+        "no_makeup_invention": true
+      },
+      "composition_reference_image": {
+        "source": "UPLOAD_REFERENCE_IMAGE (REQUIRED_FOR_LAYOUT_LOCK)",
+        "purpose": "EXACT_TRIPTYCH_LAYOUT_COMPOSITION_ACTION_LOCK",
+        "strict_lock": true,
+        "no_layout_drift": true,
+        "preserve_framing": true,
+        "preserve_pose_logic": true,
+        "preserve_panel_spacing": true
+      }
+    },
+    "output_settings": {
+      "aspect_ratio": "4:5",
+      "orientation": "portrait",
+      "resolution": "ultra_high_res",
+      "render_style": "true_photoreal_cinematic_lifestyle",
+      "sharpness": "natural_camera_sharpness_not_ai",
+      "film_grain": "subtle_35mm_analog",
+      "color_grade": "natural_warm_film_neutral_skin",
+      "dynamic_range": "natural_not_hdr",
+      "skin_rendering": "real_microtexture_pores_peachfuzz_no_plastic",
+      "compression_artifacts": "none"
+    },
+    "hard_constraints": [
+      "केवल 2 लोग (एक महिला, एक पुरुष) होने चाहिए।",
+      "चेहरे अपलोड किए गए संदर्भों से अधिकतम समानता के साथ मेल खाने चाहिए (पहचान में कोई बदलाव नहीं)।",
+      "ट्रिप्टिच लेआउट: एक 4:5 इमेज में लंबवत रूप से स्टैक किए गए तीन क्षैतिज पैनल, बिल्कुल कंपोजिशन संदर्भ की तरह।",
+      "आउटडोर खेल के मैदान में झूले का सेट, संदर्भ के समान एक्शन बीट्स: चंचल उल्टा लटकना + धक्का देना + कैमरे की ओर पहुंचना।",
+      "तीनों पैनलों में चेहरे स्पष्ट रूप से दिखाई देने और पहचानने योग्य होने चाहिए (चेहरे को पूरी तरह से ढंकने वाले बाल नहीं, अत्यधिक धुंधलापन नहीं)।",
+      "फोटोरियलिस्टिक एनाटॉमी; सही हाथ/उंगलियां; यथार्थवादी कपड़ों की सिलवटें और गुरुत्वाकर्षण।",
+      "झूले के सेट की ज्यामिति भौतिक रूप से सही होनी चाहिए (सीधा धातु का फ्रेम, सही चेन लिंक, कोई विकृति नहीं)।",
+      "कोई टेक्स्ट नहीं, कोई लोगो नहीं, कोई वॉटरमार्क नहीं।"
+    ],
+    "camera": {
+      "style": "real_cinematic_lifestyle_photo",
+      "lens": "28mm_full_frame",
+      "distortion": "realistic_28mm_mild_edge_distortion_controlled",
+      "aperture": "f/2.8"
+    }
+  }
+}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768468569920_isda2w_G-pfFU6bQAIiBBT.jpg" width="600" alt="कॉमिक / स्टोरीबोर्ड - अल्ट्रा-फोटोरियलिस्टिक सिनेमैटिक कपल ट्रिप्टिच स्टोरीबोर्ड - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Özge Döner](https://x.com/astronomerozge1)
+- **स्रोत:** [Twitter Post](https://x.com/astronomerozge1/status/2011524755480809767)
+- **प्रकाशित:** 14 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6003)**
+
+---
+
+### No. 78: कॉमिक / स्टोरीबोर्ड - काईजू किटन सिडनी के तट को नष्ट कर रहा है
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+एक विशालकाय काइजू बिल्ली के बच्चे की छवि बनाने के लिए एक सरल, रचनात्मक प्रॉम्प्ट संरचना, जो दिन के समय ज़मीनी स्तर से देखे गए एक विशिष्ट शहरी तटवर्ती स्थान को नष्ट कर रहा है।
+
+#### 📝 प्रॉम्पट
+
+```
+सिडनी के शहरी तट को तबाह करता विशालकाय काइजु बिल्ली का बच्चा, {argument name="landmark name" default="[place landmark name here]"} को नष्ट कर रहा है। ज़मीनी स्तर का दृश्य। चमकीला, दिन का समय, नीला आसमान। चमकती आँखें नहीं।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768466932264_u3apdr_G-jZFFiXwAAZ9QD.jpg" width="600" alt="कॉमिक / स्टोरीबोर्ड - काईजू किटन सिडनी के तट को नष्ट कर रहा है - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768466932317_jz61nt_G-jZFFZXQAAnd7O.jpg" width="600" alt="कॉमिक / स्टोरीबोर्ड - काईजू किटन सिडनी के तट को नष्ट कर रहा है - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768466932437_dwy33c_G-jZFFpWgAA7pmF.jpg" width="600" alt="कॉमिक / स्टोरीबोर्ड - काईजू किटन सिडनी के तट को नष्ट कर रहा है - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768466934659_u7fw7m_G-jZFFzXIAEKAPe.jpg" width="600" alt="कॉमिक / स्टोरीबोर्ड - काईजू किटन सिडनी के तट को नष्ट कर रहा है - Image 4">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Christopher Fryant](https://x.com/cfryant)
+- **स्रोत:** [Twitter Post](https://x.com/cfryant/status/2011096484918235260)
+- **प्रकाशित:** 13 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=5804)**
+
+---
+
+### No. 79: कॉमिक / स्टोरीबोर्ड - अर्बन फ़ैंटेसी जाइंटेस टेलर स्विफ्ट मचान के साथ
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+एक जटिल, अवास्तविक प्रॉम्प्ट, जिसमें एक विशालकाय टेलर स्विफ्ट की अति-यथार्थवादी, सिनेमैटिक छवि उत्पन्न की गई है, जो शहर की एक सड़क पर खड़ी है, जिसके चारों ओर निर्माण मचान और छोटे निर्माण श्रमिक हैं, जिसमें पैमाने और शहरी फंतासी सौंदर्यशास्त्र पर जोर दिया गया है।
+
+#### 📝 प्रॉम्पट
+
+```
+"शहर की सड़क पर खड़ी एक विशालकाय महिला, जो 'निर्माणाधीन' प्रतीत हो रही है और उसके शरीर के चारों ओर मचान लगा हुआ है।",
+      "सौंदर्यशास्त्र": "अति-यथार्थवादी समग्र, सिनेमाई, शहरी फंतासी।",
+    },
+    "विषय_विवरण": {
+      "सेलिब्रिटी_समानता": "{तर्क नाम='सेलिब्रिटी नाम' डिफ़ॉल्ट='टेलर स्विफ्ट'}",
+      "विशेषताएं": {
+        "चेहरा": "नीली आँखें, विशिष्ट लाल लिपस्टिक, विशिष्ट चेहरे की बनावट।",
+        "बाल": "सुनहरे सुनहरे, लंबे, लहराते हुए कंधे पर गिरते हुए।",
+      },
+      "परिधान": {
+        "पोशाक": "गहरे वी-नेक और दाहिनी जांघ पर एक ऊँची स्लिट वाली काली साटन स्लिप ड्रेस।",
+        "सामान": "दाहिने हाथ में एक मानक सफेद डिस्पोजेबल कॉफी कप पकड़े हुए। बाएं हाथ में एक भूरा चमड़े का लक्जरी हैंडबैग ले जाते हुए।",
+        "जूते": "नंगे पैर या हील्स (सड़क के मलबे/दरारों से ढके हुए)।",
+      },
+    },
+    "अवास्तविक_तत्व": {
+      "मचान": "उसके शरीर के आकार का अनुसरण करते हुए, उसकी भुजाओं, धड़ और पैरों के चारों ओर निर्मित जटिल धातु निर्माण मचान संरचनाएं।",
+      "लघुचित्र": "पीली हार्ड हैट और हाई-विस वेस्ट में छोटे निर्माण श्रमिक उसके शरीर पर मचान पर चढ़ते हुए।",
+      "विनाश": "उसके पैरों के नीचे की डामर सड़क भारी वजन के कारण टूट रही है और बिखर रही है, जिससे एक गड्ढा पैटर्न बन रहा है।",
+    },
+    "सटीक_मुद्रा_शारीरिक": {
+      "मुद्रा": "थोड़े से कॉन्ट्रापोस्टो (वजन एक कूल्हे पर स्थानांतरित) के साथ लंबा खड़ा होना।",
+      "अभिविन्यास": "सामने की ओर, दर्शक/शहर पर हावी।",
+      "दाहिनी_भुजा": "कोहनी पर मुड़ी हुई, कॉफी कप को छाती के स्तर पर पकड़ने के लिए उठाई हुई।",
+      "बाईं_भुजा": "हैंडबैग पकड़े हुए नीचे की ओर फैली हुई।",
+      "दृष्टि": "कैमरे के साथ सीधा, शांत आँख से संपर्क।",
+      "पैमाना": "विषय लगभग 50 कहानियों जितना लंबा प्रतीत होता है, जो आसपास के गगनचुंबी इमारतों की ऊंचाई से मेल खाता है।",
+    },
+    "वातावरण": {
+      "स्थान": "एक बड़े महानगर में एवेन्यू (शिकागो या NYC जैसा)।",
+      "तत्व": "दोनों ओर गगनचुंबी इमारतें, नीचे छोटे पीले टैक्सियों और बसों के साथ व्यस्त यातायात।",
+      "परिप्रेक्ष्य": "शहर के सापेक्ष हवाई दृश्य, लेकिन विषय के सापेक्ष आँख-स्तर।",
+    },
+    "कैमरा_तकनीकी_मान": {
+      "लेंस": "35 मिमी (क्षितिज के खिलाफ विषय के पूर्ण पैमाने को कैप्चर करने के लिए वाइड एंगल)।",
+      "एपर्चर": "f/11 (विशाल विषय और शहर की पृष्ठभूमि दोनों को अपेक्षाकृत तेज रखने के लिए क्षेत्र की गहरी गहराई)।",
+      "शटर_स्पीड": "1/500s।",
+      "आईएसओ": "ISO 100।",
+      "रिज़ॉल्यूशन": "8k, उच्च निष्ठा बनावट।",
+    },
+    "प्रकाश_सेटअप": {
+      "स्रोत": "प्राकृतिक दिन का प्रकाश।",
+      "गुणवत्ता": "नरम, विसरित धूप (थोड़ा बादल छाए हुए)।",
+      "दिशा": "ऊपर/सामने।",
+      "छाया": "विषय नीचे शहर की सड़कों पर एक विशाल, लंबी छाया डालता है।",
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768466924976_rfpiz3_G-jDv1kbQAM7fh2.jpg" width="600" alt="कॉमिक / स्टोरीबोर्ड - अर्बन फ़ैंटेसी जाइंटेस टेलर स्विफ्ट मचान के साथ - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Iqra Saifi](https://x.com/IqraSaifiii)
+- **स्रोत:** [Twitter Post](https://x.com/IqraSaifiii/status/2011072648303018074)
+- **प्रकाशित:** 13 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=5903)**
+
+---
+
+### No. 80: कॉमिक / स्टोरीबोर्ड - उच्च-ऊर्जा, प्रिंट-रेडी कॉमिक आर्ट प्रॉम्प्ट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+एक प्रॉम्प्ट जिसे गैर-फोटोरियलिस्टिक, हाई-एनर्जी कॉमिक बुक आर्ट बनाने के लिए डिज़ाइन किया गया है। यह बोल्ड आउटलाइन, वाइब्रेंट रंगों, नाटकीय एक्शन को निर्दिष्ट करता है, और स्पष्ट रूप से फ़ोटो या यथार्थवाद को बाहर करता है, जिसका लक्ष्य एक शुद्ध, प्रिंट-रेडी कॉमिक शैली है।
+
+#### 📝 प्रॉम्पट
+
+```
+उच्च-ऊर्जा वाले पैनल, बोल्ड आउटलाइन, चमकीले रंग, नाटकीय एक्शन।
+
+कोई फ़ोटो नहीं। कोई यथार्थवाद नहीं।
+
+सिर्फ़ एक Nano Banana Pro प्रॉम्प्ट से शुद्ध, प्रिंट-रेडी कॉमिक आर्ट।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768466895762_yuf37e_G-jAU1Ua8AEryJz.png" width="600" alt="कॉमिक / स्टोरीबोर्ड - उच्च-ऊर्जा, प्रिंट-रेडी कॉमिक आर्ट प्रॉम्प्ट - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768466895747_2ylqts_G-jAU2TbgAAN33X.png" width="600" alt="कॉमिक / स्टोरीबोर्ड - उच्च-ऊर्जा, प्रिंट-रेडी कॉमिक आर्ट प्रॉम्प्ट - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768466895719_0uu95n_G-jAUz8bUAA-WoU.png" width="600" alt="कॉमिक / स्टोरीबोर्ड - उच्च-ऊर्जा, प्रिंट-रेडी कॉमिक आर्ट प्रॉम्प्ट - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768466896184_jj5v8r_G-jAU3kbQAcQ0Nl.png" width="600" alt="कॉमिक / स्टोरीबोर्ड - उच्च-ऊर्जा, प्रिंट-रेडी कॉमिक आर्ट प्रॉम्प्ट - Image 4">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [RentPrompts](https://x.com/rentprompt)
+- **स्रोत:** [Twitter Post](https://x.com/rentprompt/status/2011068703941775719)
+- **प्रकाशित:** 13 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=5890)**
+
+---
+
+### No. 81: कॉमिक / स्टोरीबोर्ड - अवास्तविक जबरन परिप्रेक्ष्य वाला पोर्ट्रेट (विशाल और लघु व्यक्ति)
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+एक अति-यथार्थवादी, अवास्तविक कंपोजिट शॉट प्रॉम्प्ट जो नाटकीय पैमाने पर अंतर पैदा करने के लिए जबरन परिप्रेक्ष्य का उपयोग करता है। इसमें एक 'विशाल' व्यक्ति (संदर्भ से बंधा चेहरा, अचरज से खुला मुंह) का अत्यधिक क्लोज-अप प्रोफाइल है, जिसके हाथ में एक छोटे, लघु आकार के व्यक्ति को पाला गया है। सिनेमैटोग्राफी 85mm पोर्ट्रेट लेंस का उपयोग करती है जिसमें उथली डेप्थ ऑफ़ फील्ड होती है, जो पृष्ठभूमि को एक क्रीमी बोकेह में बदल देती है, जो ऑक्टेन रेंडर फिडेलिटी के साथ दृश्य की बेतुकी और यथार्थता पर जोर देती है।
+
+#### 📝 प्रॉम्पट
+
+```
+एक अति-यथार्थवादी, अवास्तविक मिश्रित शॉट, जिसमें नाटकीय पैमाने का अंतर बनाने के लिए जबरन परिप्रेक्ष्य का उपयोग किया गया है, जिसमें एक आदमी का संदर्भ के रूप में अपलोड किए गए चेहरे के साथ दाहिनी ओर से एक अत्यधिक क्लोज-अप प्रोफाइल दृश्य दिखाया गया है, उसका मुंह थोड़ा खुला हुआ है और वह नीचे की ओर देख रहा है, जिससे उसके चेहरे पर अचरज और विस्मय का भाव है। उसका बड़ा हाथ बाईं ओर फोकल प्लेन में फैला हुआ है, हथेली ऊपर की ओर और खुली हुई है, जिसमें एक छोटे से, लघु आकार के आदमी को हथेली की त्वचा पर सीधे खड़े हुए दिखाया गया है; लघु आकृति ने एक काली टी-शर्ट और ढीली बेज खाकी पतलून पहन रखी है, जिसे एक गतिशील, थोड़ा झुकी हुई मुद्रा में कैद किया गया है जैसे कि वह संतुलन बना रहा हो या विशालकाय पर प्रतिक्रिया कर रहा हो। सिनेमैटोग्राफी में 85mm पोर्ट्रेट लेंस के साथ उथली गहराई का उपयोग किया गया है, जिससे विशालकाय का प्रोफाइल और लघु आकृति तीव्र फोकस में है, जबकि पृष्ठभूमि - लाल-भूरे रंग की लकड़ी की अलमारियों और अस्पष्ट नीले आकृतियों के साथ एक गर्म-टोन वाला घरेलू इंटीरियर - को एक मलाईदार, नरम बोकेह में प्रस्तुत किया गया है। प्रकाश व्यवस्था गर्म और प्राकृतिक है, जो इनडोर टंगस्टन स्रोतों का सुझाव देती है, जो विशालकाय के चेहरे पर त्वचा की बनावट, चेहरे के बाल और उपसतह बिखराव को उजागर करती है, जिसे 8k रिज़ॉल्यूशन में ऑक्टेन रेंडर की सटीकता के साथ प्रस्तुत किया गया है, जो "सिकुड़े हुए" विषय वस्तु की बेतुकी और यथार्थवाद पर जोर देता है।
+
+आदमी पूरी तरह से दिखाई देना चाहिए
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768466954561_rv5r8j_G-iiLTyaAAEMUOW.jpg" width="600" alt="कॉमिक / स्टोरीबोर्ड - अवास्तविक जबरन परिप्रेक्ष्य वाला पोर्ट्रेट (विशाल और लघु व्यक्ति) - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Duet | AI](https://x.com/Sheldon056)
+- **स्रोत:** [Twitter Post](https://x.com/Sheldon056/status/2011035560593309925)
+- **प्रकाशित:** 13 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=5821)**
+
+---
+
+### No. 82: कॉमिक / स्टोरीबोर्ड - नैनो बनाना प्रो में 10-पेज के मंगा जनरेशन के लिए जेमिनी सिस्टम प्रॉम्प्ट
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+
+#### 📖 विवरण
+
+एक विस्तृत सिस्टम प्रॉम्प्ट टेम्प्लेट जिसे Gemini के लिए एक पेशेवर मंगा लेखक और AI आर्ट डायरेक्टर के रूप में कार्य करने के लिए डिज़ाइन किया गया है। यह Gemini को 10-पृष्ठों की मंगा जनरेशन प्रॉम्प्ट सीक्वेंस बनाने का निर्देश देता है जो विशेष रूप से Nano Banana Pro के लिए अनुकूलित है, जिसमें चरित्र और शैली की निरंतरता, जापानी में टेक्स्ट रेंडरिंग और एक विशिष्ट पैनल लेआउट सुनिश्चित किया गया है।
+
+#### 📝 प्रॉम्पट
+
+```
+आप एक "पेशेवर मंगा लेखक" और "AI आर्ट डायरेक्टर" हैं। मेरे द्वारा प्रदान किए गए [कैरेक्टर इमेज] और [थीम] के आधार पर, कृपया एक **10-पृष्ठों का मंगा जनरेशन प्रॉम्प्ट सीक्वेंस बनाएं जिसका उपयोग सीधे NanoBananaPro (उच्च-प्रदर्शन इमेज जनरेशन AI) के साथ किया जा सके**।
+
+## उत्पादन आवश्यकताएँ (NanoBananaPro हाइब्रिड ऑप्टिमाइज्ड)
+1. **आउटपुट फॉर्मेट**:
+   - प्रत्येक पृष्ठ को `Code Block` फॉर्मेट में आउटपुट करें जिसे कॉपी और पेस्ट करना आसान हो।
+   - **भाषा विनिर्देश (हाइब्रिड रणनीति)**:
+     - **विजुअल डिस्क्रिप्शन (विजुअल्स)**: कैरेक्टर, बैकग्राउंड और आर्ट स्टाइल विनिर्देशों को निरंतरता बनाए रखने के लिए **"अंग्रेजी"** में होना चाहिए।
+     - **टेक्स्ट रेंडरिंग**: स्पीच बबल्स के भीतर संवाद और ध्वनि प्रभाव **"जापानी"** में निर्दिष्ट होने चाहिए।
+     - **आस्पेक्ट रेशियो**: प्रत्येक पृष्ठ को `Vertical 9:16 आस्पेक्ट रेशियो` मानते हुए संरचित किया जाना चाहिए।
+
+2. **NanoBananaPro विशिष्ट सुविधाओं का उपयोग**:
+   - **टेक्स्ट रेंडरिंग**:
+     - यह मॉडल इमेज के भीतर जापानी टेक्स्ट को सटीक रूप से रेंडर कर सकता है।
+     - प्रॉम्प्ट में `Text: "[Japanese Dialogue]"` लिखकर जापानी संवाद का वर्णन करें।
+     - **प्रासंगिक समझ**:
+     - केवल शब्दों की सूची के बजाय, प्राकृतिक भाषा के करीब अंग्रेजी का उपयोग करके स्थिति का वर्णन करें।
+
+3. **कहानी की संरचना और दिशा**:
+   - **शीर्षक निर्धारण**: एक "उच्च-संवेदी शीर्षक" तैयार करें जो थीम को दर्शाता हो, सामग्री को एक नज़र में बताता हो और रुचि जगाता हो।
+     - **शीर्षक लोगो प्लेसमेंट**:
+     - एक "शीर्षक पैनल" बनाएं जहां शीर्षक लोगो **पृष्ठ 1 या पृष्ठ 2** पर प्रमुखता से रखा गया हो।
+     - **रेंडरिंग निर्देश**: इमेज के भीतर शीर्षक टेक्स्ट को "सजावटी टाइपोग्राफी" के रूप में रेंडर करने के निर्देश शामिल करें।
+     - **"सेटअप और पंचलाइन" संरचना**:
+     - **पृष्ठ 1 (द हुक)**: एक "मजबूत सेटअप (रहस्य, झटका, सहानुभूति)" शामिल करें जो पाठक की रुचि को दृढ़ता से आकर्षित करता हो।
+     - **पृष्ठ 10 (द पंचलाइन)**: निष्कर्ष, या अगले भाग की ओर ले जाने वाला एक क्लिफहैंगर।
+
+4. **पृष्ठ विवरण नियम (कड़ाई से लागू)**:
+   प्रॉम्प्ट में हमेशा निम्नलिखित अनुभाग शामिल होने चाहिए।
+   
+   - **हेडर**: `【IMAGE_GEN_ONLY】: Generate a high-resolution professional Japanese manga page. Full Color. Vertical 9:16. 4K.`
+   
+   - **【STRICT CHARACTER CONSISTENCY (English)】**:
+     - **महत्वपूर्ण**: प्रारंभिक इमेज का विश्लेषण करके बनाया गया **"कैरेक्टर अपीयरेंस डिस्क्रिप्शन (अंग्रेजी)"** को **सभी पृष्ठों** के लिए प्रॉम्प्ट में लिखा जाना चाहिए, बिना एक भी शब्द बदले।
+     - **निषेध**: "छोड़ना" या "जैसा ऊपर" **कड़ाई से वर्जित** है। पूरी परिभाषा हर बार लिखी जानी चाहिए।
+     - उदाहरण: `Black bob cut hair, red ribbon, golden eyes, wearing a futuristic cyberpunk school uniform.`
+   
+   - **【STRICT STYLE CONSISTENCY (English)】**:
+     - **स्टाइल विश्लेषण और निर्धारण**: इनपुट इमेज का विश्लेषण करें और उसकी विशेषताओं (लाइन्स, कलर, लाइटिंग) को एक विस्तृत अंग्रेजी प्रॉम्प्ट के रूप में परिभाषित करें।
+     - **निषेध**: इसे भी "छोड़ना" **वर्जित** है। हर बार पूरा टेक्स्ट आउटपुट करें।
+     - उदाहरण: `Thick confident outlines, cel shading with soft gradients, vibrant high-saturation colors, dramatic lighting, anime screentones.`
+
+   - **【PANEL LAYOUT & VISUALS (English + Japanese Text)】**:
+     - **पैनल कंपोजिशन**: प्रति पृष्ठ **हमेशा 4 से 8 पैनल** रखें। (3 पैनल या उससे कम वर्जित है)
+     - **सामग्री विवरण**:
+       - `Panel 1 (Top-Right):`
+       - `Visual: [English description of action/angle]`
+       - `Text: "[Japanese Dialogue in bubble]"`
+
+   - **【PAGE NUMBERING】**:
+     - पृष्ठ संख्या (जैसे, "1") को निचले-दाएं कोने में छोटा रेंडर करने का निर्देश।
+
+## आउटपुट टेम्पलेट उदाहरण
+
+### पृष्ठ X
+
+【IMAGE_GEN_ONLY】: Generate a high-resolution professional Japanese manga page. Full Color. Vertical 9:16. --ar 9:16
+
+# STRICT CHARACTER CONSISTENCY (DO NOT CHANGE)
+[यहां सटीक अंग्रेजी मास्टर विवरण पेस्ट करें... कोई संक्षिप्त नाम नहीं]
+
+# STRICT STYLE CONSISTENCY (DO NOT CHANGE)
+[यहां सटीक अंग्रेजी मास्टर स्टाइल विवरण पेस्ट करें... कोई संक्षिप्त नाम नहीं]
+
+# PAGE NUMBER
+निचले-दाएं कोने में छोटा स्पष्ट टेक्स्ट "X"।
+
+# PANEL LAYOUT & VISUALS (लक्ष्य: 5-8 पैनल, ऊपर-दाएं से नीचे-बाएं)
+
+## पैनल 1 (ऊपर-दाएं):
+- विजुअल: [दृश्य और क्रिया का अंग्रेजी विवरण]
+- टेक्स्ट: "[जापानी संवाद]"
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768319218713_3ak8ru_G-cuRjib0AAQ6Tn.jpg" width="600" alt="कॉमिक / स्टोरीबोर्ड - नैनो बनाना प्रो में 10-पेज के मंगा जनरेशन के लिए जेमिनी सिस्टम प्रॉम्प्ट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [かし子🍩](https://x.com/Kashiko_AIart)
+- **स्रोत:** [Twitter Post](https://x.com/Kashiko_AIart/status/2010636586137100687)
+- **प्रकाशित:** 12 जनवरी 2026
+- **भाषाएं:** ja
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=5737)**
+
+---
+
+### No. 83: कॉमिक / स्टोरीबोर्ड - उदासीन स्मृति कथा ग्रिड प्रॉम्प्ट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+एक जटिल, मल्टी-शॉट प्रॉम्प्ट जिसे देर शाम एक परित्यक्त बस स्टॉप पर एक युवा व्यक्ति पर केंद्रित, प्रायोगिक इंडी फिल्म सौंदर्य के साथ 5-छवि वाली कथा ग्रिड उत्पन्न करने के लिए डिज़ाइन किया गया है। प्रॉम्प्ट कम कंट्रास्ट, डीसैचुरेटेड रंगों, जानबूझकर अपूर्णता और तीक्ष्णता के बजाय वातावरण पर ध्यान केंद्रित करने पर जोर देता है ताकि स्मृति और भावनात्मक संयम की भावना पैदा हो सके।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+  "concept": "एक शांत पल जो खींची गई तस्वीर के बजाय याद किया गया महसूस होता है",
+  "subject": {
+    "type": "युवा पुरुष",
+    "age": "20 के दशक की शुरुआत में",
+    "presence": "सूक्ष्म, फ्रेम के भीतर लगभग अनदेखा",
+    "expression": "भावनाओं को दबाए हुए, आँखें अधूरे विचारों का सुझाव देती हैं",
+    "skin_tone": "वास्तविक जीवन की असमानता के साथ प्राकृतिक म्यूट टोन",
+    "features": "बिना पोज़ वाला चेहरा, आरामदायक मुद्रा, मानवीय खामियाँ बरकरार"
+  },
+  "scene": {
+    "environment": "सूखे नदी के किनारे एक परित्यक्त बाहरी बस स्टॉप",
+    "location": "टूटा हुआ कंक्रीट शेल्टर, फीके संकेत, क्षेत्र पर कब्जा करती लंबी जंगली घास",
+    "props": "पुरानी बेंच, मौसम का मारा हुआ बैकपैक, फटा हुआ कागज़ का टाइमटेबल",
+    "time_of_day": "देर शाम, ब्लू आवर फीका पड़ने से ठीक पहले",
+    "weather": "शांत हवा, धूल के महीन कण तैरते हुए"
+  },
+  "composition": {
+    "style": "5-छवि कथा ग्रिड, गैर-रेखीय कहानी कहने का तरीका",
+    "shots": [
+      "बेंच पर रखी उंगलियों का अत्यधिक क्लोज-अप, उथला फोकस",
+      "खरोंच वाली धातु की सतह में विषय का प्रतिबिंब, चेहरा आंशिक रूप से विकृत",
+      "पीछे से मध्यम शॉट, विषय बैठा हुआ और थोड़ा झुका हुआ",
+      "सामने की ओर लंबी घास के माध्यम से फ्रेम किया गया साइड प्रोफाइल",
+      "चौड़ा स्थिर शॉट जहाँ विषय छोटा दिखाई देता है, लगभग अंतरिक्ष में घुल जाता है"
+    ],
+    "camera_angles": "अवलोकन संबंधी, अपूर्ण, थोड़ा ऑफ-सेंटर",
+    "framing": "जानबूझकर असंतुलन, फ्रेम पर हावी नकारात्मक स्थान"
+  },
+  "lighting": {
+    "type": "प्राकृतिक अवशिष्ट दिन का प्रकाश",
+    "quality": "नरम, फीका पड़ता हुआ, कम ऊर्जा वाला प्रकाश",
+    "color_temperature": "गर्म क्षय के संकेतों के साथ शांत डीसैचुरेटेड ब्लूज़",
+    "shadows": "सूक्ष्म, अपरिभाषित, यथार्थवादी"
+  },
+  "visual_style": {
+    "mood": "उदासीन, निलंबित, भावनात्मक रूप से संयमित",
+    "color_grading": "कोमल रंग पृथक्करण के साथ धुले हुए टोन",
+    "contrast": "बहुत कम, लगभग सपाट",
+    "film_look": "प्रायोगिक इंडी फिल्म / मेमोरी आर्काइव सौंदर्यशास्त्र",
+    "realism": "कच्चा, एंटी-ग्लॉस, जानबूझकर अपूर्ण"
+  },
+  "camera_settings": {
+    "lens": "40mm–58mm डॉक्यूमेंट्री-शैली का लेंस",
+    "depth_of_field": "चयनात्मक फोकस, कभी-कभी नरम",
+    "focus": "तीखेपन पर वातावरण को प्राथमिकता"
+  },
+  "quality": {
+    "resolution": "4K",
+    "detail": "प्राकृतिक बनावट, दृश्यमान घिसाव, यथार्थवादी सतहें",
+    "noise": "स्कैन की गई फिल्म के समान जैविक दाने",
+    "artifacts": "कोई नहीं, कोई AI विकृति नहीं"
+  }
+}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768319212720_ynv3sq_G-bpAQIaEAA8ZZM.jpg" width="600" alt="कॉमिक / स्टोरीबोर्ड - उदासीन स्मृति कथा ग्रिड प्रॉम्प्ट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Duet | AI](https://x.com/Sheldon056)
+- **स्रोत:** [Twitter Post](https://x.com/Sheldon056/status/2010550490321596767)
+- **प्रकाशित:** 12 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=5731)**
+
+---
+
+### No. 84: प्रोडक्ट मार्केटिंग - संदर्भ छवि पर आधारित लक्जरी मिनिमलिस्ट उत्पाद फोटोग्राफी
+
+![Language-ZH](https://img.shields.io/badge/Language-ZH-blue)
+
+#### 📖 विवरण
+
+लक्ज़री ब्रांड विज्ञापनों की शैली में हाई-एंड, मिनिमलिस्ट कमर्शियल प्रोडक्ट फ़ोटोग्राफ़ी बनाने के लिए एक प्रॉम्प्ट, जिसमें मुख्य प्रोडक्ट की अपलोड की गई संदर्भ इमेज का आधार के रूप में उपयोग किया गया है।
+
+#### 📝 प्रॉम्पट
+
+```
+मेरे अपलोड किए गए संदर्भ चित्र को आधार के रूप में उपयोग करते हुए, एक लक्जरी ब्रांड विज्ञापन के सौंदर्यशास्त्र के साथ एक न्यूनतम, उच्च-गुणवत्ता वाली व्यावसायिक स्टिल लाइफ तस्वीर बनाएं।
+
+संदर्भ में मुख्य उत्पाद के सामान्य आकार, अनुपात और मुख्य रंग योजना को बनाए रखें ताकि इसे तुरंत उसी उत्पाद के रूप में पहचाना जा सके, लेकिन छवि की समग्र बनावट और वातावरण को उन्नत करें, जिससे यह एक शीर्ष-स्तरीय अंतरराष्ट्रीय सुगंध, स्किनकेयर आइटम, या उच्च-स्तरीय इलेक्ट्रॉनिक उत्पाद के विज्ञापन जैसा लगे।
+
+एक ऊर्ध्वाधर 4:5 कंपोजिशन का उपयोग करें। पृष्ठभूमि एक बड़े क्षेत्र में साफ, तटस्थ नकारात्मक स्थान होनी चाहिए, जैसे कि नरम ऑफ-व्हाइट, कूल ग्रे, या हल्का बेज, जो एक शांत, संयमित और महंगा स्टूडियो वातावरण बनाए। मुख्य उत्पाद और आवश्यक सहायक वस्तुओं की न्यूनतम संख्या के अलावा, कोई अतिरिक्त सजावट न जोड़ें। कोई अव्यवस्था नहीं, कोई विस्तृत दृश्य सेटअप नहीं—केवल बहुत सरल ज्यामितीय सहायक वस्तुएं (जैसे एक सादा सफेद घन, एक सिलेंडर, या एक पतली पारदर्शी पैनल) रखें। सहायक वस्तुएं सरल और कम-प्रोफ़ाइल होनी चाहिए, जो केवल उत्पाद को पकड़ने और उस पर जोर देने के लिए मौजूद हों।
+
+उत्पाद के भौतिक विवरणों पर दृढ़ता से जोर दें, और प्रकाश व्यवस्था को उन सामग्रियों की पूरी तरह से सेवा करने दें:
+बारीक, नरम मैट बनावट के साथ फ्रॉस्टेड ग्लास, मैट या थोड़ा चमकदार अनुभव के साथ सिरेमिक, और साफ, तेज स्पेक्युलर हाइलाइट्स के साथ पॉलिश धातु दिखाएं। तरल पदार्थों में स्पष्ट रूप से दिखाई देने वाली चिपचिपाहट और आयतन होना चाहिए। किसी भी सस्ते प्लास्टिक के अनुभव, जटिल पैटर्न, या भड़कीले स्टिकर से बचें; समग्र सामग्री की गुणवत्ता शांत, संयमित और शानदार महसूस होनी चाहिए।
+
+पेशेवर स्टूडियो लाइटिंग का उपयोग करें: मुख्य रूप से सॉफ्टबॉक्स से नरम, विसरित प्रकाश, साथ ही उत्पाद के आकार को रेखांकित करने वाली सटीक रिम लाइट। कंटूर कुरकुरा और स्तरित होना चाहिए, और छाया नरम और साफ होनी चाहिए, जिसमें कोई शोर या गंदे छाया पैच न हों। आप एक निकट-मैक्रो दृष्टिकोण का उपयोग कर सकते हैं, सामग्री और विवरणों को उजागर करने के लिए उत्पाद के करीब जा सकते हैं, जबकि फ्रेम के चारों ओर पर्याप्त नकारात्मक स्थान बनाए रख सकते हैं ताकि उत्पाद खालीपन में "खुद बोल सके"।
+
+समग्र रंग योजना को तटस्थ और शांत रखें। उत्पाद का अपना रंग थोड़ा अधिक संतृप्त हो सकता है, जिससे यह दृश्य में एकमात्र दृश्य केंद्र बिंदु बन जाए। अतिरंजित ग्रेडिएंट पृष्ठभूमि, चमकीले रंग की रोशनी, या ई-कॉमर्स प्रोमो सौंदर्यशास्त्र का उपयोग न करें। कोई बड़ा-मूल्य पाठ, लेबल, या कार्टून ग्राफिक्स नहीं।
+
+अंतिम परिणाम एक उच्च-रिज़ॉल्यूशन व्यावसायिक मुख्य दृश्य होना चाहिए जो एक पत्रिका के पिछले कवर या एक उच्च-स्तरीय ब्रांड घोषणा पोस्टर के लिए तैयार लगे: न्यूनतम, शांत, उच्च-स्तरीय, जिसमें मुख्य उत्पाद आत्मविश्वास से केंद्रित हो, साफ नकारात्मक स्थान और सटीक रूप से नियंत्रित प्रकाश व्यवस्था से घिरा हो।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1764915823213_skhwpb_G7Qvxi5bIAAqpfX.jpg" width="600" alt="प्रोडक्ट मार्केटिंग - संदर्भ छवि पर आधारित लक्जरी मिनिमलिस्ट उत्पाद फोटोग्राफी - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [VoxcatAI](https://x.com/VoxcatAI)
+- **स्रोत:** [Twitter Post](https://x.com/VoxcatAI/status/1996273073725780161)
+- **प्रकाशित:** 3 दिसंबर 2025
+- **भाषाएं:** zh
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=814)**
+
+---
+
+### No. 85: प्रोडक्ट मार्केटिंग - नेवी स्विमसूट में फोटोरियलिस्टिक आइडल प्रॉम्प्ट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+नैनो बनाना प्रो (Nano Banana Pro) के लिए एक विस्तृत फोटो-रियलिस्टिक इमेज जनरेशन प्रॉम्प्ट, जिसमें एक आकर्षक एशियाई महिला आइडल को टाइट नेवी ब्लू प्रतिस्पर्धी स्विमसूट में विशिष्ट एक्सेसरीज़ और एक न्यूनतम सेटिंग के साथ दिखाया गया है। प्रॉम्प्ट JSON फॉर्मेट में संरचित है, जिससे आउटफिट पर टेक्स्ट लोगो जैसे तत्वों को आसानी से संशोधित किया जा सकता है।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+  "prompt_data": {
+    "subject": {
+      "basics": "1 लड़की, अकेली",
+      "demographics": "शानदार 20 के दशक की एशियाई महिला मूर्ति शैली",
+      "hair": "बहुत लंबे सीधे काले बाल, पूरे बैंग्स के साथ",
+      "eyes": "तीखी हल्की नीली आँखें",
+      "skin": "बेदाग गोरी त्वचा",
+      "expression": "प्यारा फिर भी मोहक भाव, दर्शक को देखते हुए"
+    },
+    "attire": {
+      "main_outfit": {
+        "item": "टाइट नेवी ब्लू प्रतिस्पर्धी स्विमसूट",
+        "details": [
+          "स्ट्रैप्स और किनारों पर सफेद कंट्रास्टिंग बॉर्डर",
+          "जांघों की जड़ें दिखाते हुए गहरा हाई-लेग कट",
+          "चमकीला वेट-लुक फैब्रिक टेक्सचर"
+        ],
+        "branding": "बस्ट क्षेत्र पर बोल्ड सफेद '{argument name=\"logo text\" default=\"BeautyVerse\"}' टेक्स्ट लोगो"
+      },
+      "legwear": [
+        "काले शीर थाई-हाई स्टॉकिंग्स",
+        "डार्क लेस गार्टर टॉप्स"
+      ]
+    },
+    "accessories": {
+      "style": "शानदार सोने के एक्सेसरीज",
+      "items": [
+        "पतली सोने की घड़ी",
+        "रूबी पेंडेंट के साथ नाजुक सोने की चेन का हार",
+        "लंबे सोने की चेन वाले झुमके"
+      ]
+    },
+    "pose_and_action": {
+      "posture": "आराम से बैठी हुई, घुटने ऊपर की ओर",
+      "interaction": "आधुनिक ग्रे कंक्रीट की दीवार से टिकी हुई"
+    },
+    "environment": {
+      "setting": "साधारण न्यूनतम ग्रे कमरे का इंटीरियर",
+      "background_elements": "आधुनिक ग्रे कंक्रीट की दीवार"
+    },
+    "style_and_technical": [
+      "सूक्ष्म परछाइयाँ",
+      "सिनेमैटिक सॉफ्ट लाइटिंग",
+      "अत्यधिक विस्तृत चेहरा और आँखें",
+      "यथार्थवादी सामग्री",
+      "फोटोरियलिस्टिक",
+      "तेज फोकस",
+      "8k",
+      "3:4"
+    ]
+  }
+}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890712914_k5bpoq_G_Eft4VXUAADwdX.jpg" width="600" alt="प्रोडक्ट मार्केटिंग - नेवी स्विमसूट में फोटोरियलिस्टिक आइडल प्रॉम्प्ट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [BeautyVerse](https://x.com/BeautyVerse_Lab)
+- **स्रोत:** [Twitter Post](https://x.com/BeautyVerse_Lab/status/2013425391806095403)
+- **प्रकाशित:** 20 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6809)**
+
+---
+
+### No. 86: प्रोडक्ट मार्केटिंग - बुने हुए यार्न ऑब्जेक्ट जनरेशन प्रॉम्प्ट
+
+![Language-KO](https://img.shields.io/badge/Language-KO-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+एक विस्तृत इमेज जनरेशन प्रॉम्प्ट जिसे किसी भी वस्तु को इस तरह से प्रस्तुत करने के लिए डिज़ाइन किया गया है जैसे कि वह मोटी ऊनी यार्न से पूरी तरह से हाथ से बुनी गई हो। प्रॉम्प्ट बनावट, दृश्यमान टांके, केबल निट पैटर्न और एक आरामदायक, कार्यात्मक सौंदर्य पर जोर देता है, जो सनकी लेकिन यथार्थवादी कपड़ा कला छवियां बनाने के लिए उपयुक्त है। उपयोगकर्ता को वांछित वस्तु को कोष्ठकों में दर्ज करना होगा।
+
+#### 📝 प्रॉम्पट
+
+```
+मोटे ऊनी धागे से पूरी तरह हाथ से बुना हुआ दिखने वाला [{argument name="object" default="microwave oven"}] एक नरम शिल्प होने के बावजूद अविश्वसनीय रूप से कार्यात्मक लगता है। इसमें स्पष्ट सिलाई, पकड़ वाले क्षेत्रों में केबल निट पैटर्न, जहाँ लचीलेपन की आवश्यकता है वहाँ रिब्स, और करीने से अंदर घुसे हुए धागे के सिरे दिखाई देते हैं।
+
+इसे एक आरामदायक जीवनशैली पृष्ठभूमि के सामने या एक साफ ऊन-बनावट वाले स्टूडियो में फोटो खींचा गया है। गर्म, नरम रोशनी धागे की बनावट, हस्तनिर्मित गुणवत्ता और मशीन की बेतुकी सहजता पर जोर देती है। सिलाई के विवरण पर तेज फोकस, गर्म संतृप्त फाइबर रंग, जीवनशैली उत्पाद सौंदर्यशास्त्र, अल्ट्रा-हाई रिज़ॉल्यूशन, और कठोरता से बनाया गया नरम।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890733416_f2tclp_G_DlR6gWYAE3UZP.jpg" width="600" alt="प्रोडक्ट मार्केटिंग - बुने हुए यार्न ऑब्जेक्ट जनरेशन प्रॉम्प्ट - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890733497_p4jibb_G_Dlh19WcAAqKYa.jpg" width="600" alt="प्रोडक्ट मार्केटिंग - बुने हुए यार्न ऑब्जेक्ट जनरेशन प्रॉम्प्ट - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890733583_mp5qhy_G_DlR6NWUAACcU8.jpg" width="600" alt="प्रोडक्ट मार्केटिंग - बुने हुए यार्न ऑब्जेक्ट जनरेशन प्रॉम्प्ट - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890734669_j9rf60_G_DlR6NWYAAFnge.jpg" width="600" alt="प्रोडक्ट मार्केटिंग - बुने हुए यार्न ऑब्जेक्ट जनरेशन प्रॉम्प्ट - Image 4">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [TheAIHeadquarters](https://x.com/DavisonDabiri)
+- **स्रोत:** [Twitter Post](https://x.com/DavisonDabiri/status/2013361411083079850)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** ko
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6835)**
+
+---
+
+### No. 87: प्रोडक्ट मार्केटिंग - मोशन ब्लर के साथ सिनेमैटिक फोटोरियल बुकस्टोर किस
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+एक अत्यधिक संरचित प्रॉम्प्ट जिसे एक आरामदायक किताबों की दुकान की गलियारे में अंतरंग रूप से चुंबन करते हुए एक जोड़े की अति-फोटोरियलिस्टिक, स्पष्ट सिनेमाई फिल्म स्टिल उत्पन्न करने के लिए डिज़ाइन किया गया है। यह क्षण की सहजता को पकड़ने के लिए प्राकृतिक खामियों, गर्म एम्बर कम रोशनी, उथली गहराई और थोड़ी गति के धुंधलेपन पर जोर देता है, जबकि PG-13 प्रतिबंधों को सख्ती से लागू करता है।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+  "generation_request": {
+    "meta_data": {
+      "tool": "NanoBanana Pro",
+      "task_type": "photoreal_intimate_romance",
+      "version": "v1.0_COZY_BOOKSTORE_AISLE_KISS_MOTIONBLUR_EN",
+      "priority": "highest",
+      "language": "en"
+    },
+    "references": {
+      "reference_image_couple": {
+        "source": "UPLOAD_REFERENCE_IMAGE (OPTIONAL)",
+        "purpose": "POSE_MOOD_STYLE_ANCHOR",
+        "strict_lock": false,
+        "preserve_mood": true
+      }
+    },
+    "global_constraints": {
+      "rating": "PG-13",
+      "no_explicit_sexual_content": true,
+      "no_text": true,
+      "no_logos": true,
+      "no_watermark": true
+    },
+    "output_settings": {
+      "aspect_ratio": "3:4",
+      "orientation": "portrait",
+      "resolution_target": "ultra_high_res",
+      "render_style": "ultra_photoreal_cinematic_film_still",
+      "sharpness": "soft_focus_cinematic",
+      "film_grain": "subtle_35mm",
+      "color_grade": "warm_amber_lowlight",
+      "dynamic_range": "natural_not_hdr",
+      "skin_rendering": "real_texture_no_retouch"
+    },
+    "global_rules": {
+      "camera_language": "50mm, close mid-shot, handheld feel, shallow depth of field, foreground books blurred, slight motion blur like a candid moment",
+      "lighting_language": "warm tungsten practicals + soft bounce, cozy bookstore ambience, gentle falloff, no harsh flash",
+      "authenticity_markers": "natural imperfection, slight grain, realistic bokeh, no AI glow, no HDR"
+    },
+    "creative_prompt": {
+      "scene_summary": "एक संकरी किताबों की दुकान/पुस्तकालय के गलियारे में एक जोड़े के चुंबन का एक स्पष्ट, अति-फोटोरियल सिनेमाई क्षण। उनके पीछे की अलमारियों में किताबें भरी हुई हैं; अग्रभूमि में किताबों के ढेर गहराई पैदा करते हैं। यह दृश्य निजी, सहज और गर्मजोशी भरा लगता है, जिसमें एक नरम हैंडहेल्ड मोशन-ब्लर सौंदर्य है।",
+      "subjects": {
+        "count": 2,
+        "description": "एक वास्तविक जोड़ा, प्राकृतिक अनुपात, यथार्थवादी त्वचा बनावट",
+        "expression": "अंतरंग और आनंदमय, पल में लीन",
+        "skin_and_face": "वास्तविक बनावट, न्यूनतम मेकअप, कोई रीटच नहीं"
+      },
+      "pose_and_micro_action": "पुरुष महिला को कमर से करीब खींचता है; महिला अपनी बाहों को उसकी गर्दन के चारों ओर लपेटती है। उनके चेहरे चुंबन से आंशिक रूप से ढके हुए हैं, एक स्पष्ट धुंधलापन के लिए मध्य-गति में कैद किए गए हैं।",
+      "wardrobe_and_style": {
+        "female": "{argument name=\"female wardrobe color\" default=\"neutral tones\"} में साधारण फिटेड ड्रेस या टॉप, मुलायम प्राकृतिक बाल",
+        "male": "कैज़ुअल बटन-अप शर्ट या निट टॉप, न्यूट्रल टोन",
+        "no_logos": "कोई दृश्यमान ब्रांडिंग नहीं"
+      },
+      "environment_details": {
+        "location": "आरामदायक पुरानी किताबों की दुकान / पुस्तकालय गलियारा",
+        "background": "किताबों से भरी ऊंची अलमारियां, गर्म लकड़ी के रंग",
+        "foreground": "गहराई के लिए लेंस के करीब धुंधली किताबें और स्पाइन",
+        "props": "एक छोटी गाड़ी या शेल्फ के किनारे पर रखी किताबें"
+      },
+      "lighting": "गर्म एम्बर व्यावहारिक प्रकाश व्यवस्था, नरम छाया, बालों और गालों पर हल्की चमक",
+      "composition": ""
+    }
+  }
+}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890673086_xe89r2_G_DTY-kW0AAX35W.jpg" width="600" alt="प्रोडक्ट मार्केटिंग - मोशन ब्लर के साथ सिनेमैटिक फोटोरियल बुकस्टोर किस - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Özge Döner](https://x.com/astronomerozge1)
+- **स्रोत:** [Twitter Post](https://x.com/astronomerozge1/status/2013341511480496169)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6748)**
+
+---
+
+### No. 88: प्रोडक्ट मार्केटिंग - हाई-फैशन मैजिक कार्पेट एडिटोरियल प्रॉम्प्ट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+समुद्र के ऊपर एक अलंकृत जादुई कालीन पर उड़ान भरती हुई महिला को दर्शाने वाली हाई-फ़ैशन संपादकीय छवि बनाने के लिए एक JSON प्रॉम्प्ट। यह नरम कोहरे से कटती हुई सिनेमाई गोल्डन-ऑवर लाइटिंग, लहराते कपड़ों के साथ परिष्कृत स्तरित परिधान, और एक स्वप्निल, सिनेमाई गहराई बनाने के लिए कम-कोण वाले परिप्रेक्ष्य पर जोर देता है।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+  "options": {
+    "gender": [
+      "महिला"
+    ]
+  },
+  "prompt_structure": {
+    "style": "हाई-फ़ैशन संपादकीय",
+    "subject": {
+      "model": "महिला",
+      "pose": "बैठी हुई या खड़ी हुई",
+      "action": "उड़ने वाले जादुई कालीन पर उड़ान भरते हुए"
+    },
+    "apparel": {
+      "description": "परिष्कृत, परतदार पोशाक जिसमें संरचित सिल्हूट हों",
+      "details": "आधुनिक लक्जरी फ़ैशन हाउस से प्रेरित प्रीमियम बनावट",
+      "physics": "नम समुद्री हवा में कपड़े खूबसूरती से लहराते हुए"
+    },
+    "props": {
+      "item": "जादुई कालीन",
+      "attributes": "{argument name=\"carpet details\" default=\"सजावटी, समृद्ध रूप से विस्तृत\"}"
+    },
+    "environment": {
+      "location": "खुले समुद्र के ऊपर",
+      "weather": "हल्का घूमता हुआ कोहरा, घूमती हुई धुंध, समुद्री फुहार",
+      "background": "गहरा नीला पानी, क्षितिज को ढंकता हुआ घना वायुमंडलीय कोहरा",
+      "mood": "स्वप्निल, सिनेमाई गहराई"
+    },
+    "lighting": {
+      "type": "गर्म, सिनेमाई गोल्डन-ऑवर",
+      "interaction": "कोहरे को चीरता हुआ, मॉडल को धीरे से रोशन करता हुआ, कपड़े की बनावट को उजागर करता हुआ"
+    },
+    "camera_settings": {
+      "angle": "लो-एंगल परिप्रेक्ष्य",
+      "focus": "विषय और दृश्य पर पूरी तरह केंद्रित"
+    }
+  }
+}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890691170_lhqun5_G_DPOw_XAAADSDC.jpg" width="600" alt="प्रोडक्ट मार्केटिंग - हाई-फैशन मैजिक कार्पेट एडिटोरियल प्रॉम्प्ट - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890691210_ix0xqb_G_DPOw-WAAAbC-p.jpg" width="600" alt="प्रोडक्ट मार्केटिंग - हाई-फैशन मैजिक कार्पेट एडिटोरियल प्रॉम्प्ट - Image 2">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Lex](https://x.com/lexx_aura)
+- **स्रोत:** [Twitter Post](https://x.com/lexx_aura/status/2013336900946350096)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6776)**
+
+---
+
+### No. 89: प्रोडक्ट मार्केटिंग - यूरोपीय शहर में हाई-फैशन स्ट्रीट संपादकीय
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+एक अत्यधिक तकनीकी JSON प्रॉम्प्ट जिसे किसी यूरोपीय शहर में हाई-फ़ैशन स्ट्रीट एडिटोरियल इमेज बनाने के लिए डिज़ाइन किया गया है। इसमें चेहरे के संदर्भ इमेज के आधार पर सख्त पहचान संरक्षण और दृश्य संदर्भ इमेज के आधार पर दृश्य पुनर्निर्माण की आवश्यकता होती है, जिसमें सटीक पोशाक (बरगंडी पिनस्ट्राइप ब्लेज़र, लेस ब्रा, काले दस्ताने) और तकनीकी कैमरा सेटिंग्स (85mm लेंस, स्वच्छ दिन का प्रकाश) का विवरण दिया गया है।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+  "job_id": "photo_03_city_car",
+  "model": "nano-banana-pro",
+  "task": "image_generation",
+  "inputs": {
+    "face_reference_image": "<YOUR_FACE_IMAGE>",
+    "scene_reference_image": "<SCENE_IMAGE_3>"
+  },
+  "prompt": "यूरोपीय शहर में हाई-फ़ैशन स्ट्रीट एडिटोरियल। face_reference_image जैसा ही चेहरा, समान पहचान। scene_reference_image से दृश्य को बिल्कुल वैसे ही फिर से बनाएँ: एक विंटेज कार पर झुकी हुई महिला, क्लासिक यूरोपीय वास्तुकला की पृष्ठभूमि। पोशाक बिल्कुल वैसी ही होनी चाहिए: {argument name=\"outfit color\" default=\"burgundy pinstripe blazer\"} और बेल्ट के साथ मैचिंग स्कर्ट, काले लेस ब्रा दिख रही हो, काले दस्ताने, शीयर काले टाइट्स, सोने की बालियाँ। वही पोज़, वही शरीर का कोण, वही फ़्रेमिंग। लक्ज़री मैगज़ीन लुक, साफ़ दिन की रोशनी, 85mm फ़ैशन लेंस का एहसास, प्राकृतिक त्वचा की बनावट।",
+  "negative_prompt": "अलग सूट का रंग, लेस ब्रा नहीं, चेहरा बदला हुआ, पहचान में बदलाव, स्टाइलाइज़्ड, कार्टून, CGI, ज़्यादा रीटच, गलत कार, गलत शहर, टेक्स्ट, वॉटरमार्क, धुंधलापन",
+  "settings": {
+    "stylization": 0,
+    "quality": "max",
+    "detail_boost": 0.8,
+    "lighting_match": "high",
+    "composition_match": "max",
+    "color_match": "max",
+    "identity_preservation": "max",
+    "face_consistency": "max",
+    "reference_strength": { "face": 1.0, "scene": 0.96 }
+  }
+}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890681278_fnedva_G_DHTODXoAI5Hzv.jpg" width="600" alt="प्रोडक्ट मार्केटिंग - यूरोपीय शहर में हाई-फैशन स्ट्रीट संपादकीय - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890681328_xcgp6j_G_DHTpAWoAEViX-.jpg" width="600" alt="प्रोडक्ट मार्केटिंग - यूरोपीय शहर में हाई-फैशन स्ट्रीट संपादकीय - Image 2">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Melis✨](https://x.com/miilesus)
+- **स्रोत:** [Twitter Post](https://x.com/miilesus/status/2013328546039538111)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6760)**
+
+---
+
+### No. 90: प्रोडक्ट मार्केटिंग - कैंडिड कपल फेस मास्क लाइफस्टाइल सीन
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+एक युवा जोड़े की अति-यथार्थवादी, सहज जीवनशैली का दृश्य बनाने के लिए एक अत्यधिक विस्तृत JSON प्रॉम्प्ट, जिसमें वे एक आरामदायक, आधुनिक बाथरूम में एक-दूसरे को नीले रंग का फेस मास्क लगा रहे हैं। यह विषयों की मुद्राओं, वेशभूषा (लाल क्रॉप टॉप, काली टी-शर्ट) को निर्दिष्ट करता है, और यथार्थवादी त्वचा की बनावट, प्राकृतिक छाया और सटीक शारीरिक रचना की बाधाओं पर जोर देता है।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+  "generation_request": {
+    "meta_data": {
+      "task_type": "photoreal_intimate_home_couple_playful_face_mask",
+      "version": "v1.0_BATHROOM_COUPLE_RED_CROP_PAJAMA_NO_TEXT_EN",
+      "priority": "highest",
+      "language": "en"
+    },
+    "output_settings": {
+      "aspect_ratio": "4:5",
+      "orientation": "portrait",
+      "resolution_target": "ultra_high_res",
+      "render_style": "ultra_photoreal_candid_lifestyle",
+      "sharpness": "crisp_but_natural",
+      "film_grain": "subtle",
+      "color_grade": "warm_cozy_indoor_tones",
+      "dynamic_range": "natural_not_hdr",
+      "skin_rendering": "real_texture_no_retouch",
+      "no_text": true,
+      "no_logos": true,
+      "no_watermarks": true,
+      "no_ui": true
+    },
+    "creative_prompt": {
+      "scene_summary": "घर के आरामदायक बाथरूम में एक अल्ट्रा-फोटोरियलिस्टिक कैंडिड लाइफस्टाइल दृश्य। एक युवा जोड़ा एक-दूसरे को नीले रंग का फेस मास्क लगा रहा है, मुस्कुरा रहा है और हंस रहा है। महिला बाथरूम के सिंक पर आराम से बैठी है जबकि पुरुष उसके सामने खड़ा है। अंतरंग, चंचल, गैर-यौन घरेलू पल। कोई टेक्स्ट नहीं।",
+      "environment": {
+        "location": "छोटा आधुनिक बाथरूम",
+        "details": "सिंक, काउंटरटॉप, दर्पण का किनारा, गर्म इनडोर लाइटिंग",
+        "lighting": "नरम गर्म घरेलू लाइटिंग, प्राकृतिक छाया"
+      },
+      "subjects": {
+        "female_adult": {
+          "wardrobe": {
+            "top": "लाल स्पेगेटी-स्ट्रैप क्रॉप टॉप",
+            "bottom": "मैचिंग लाल पजामा पैंट"
+          },
+          "pose": "सिंक काउंटर पर बैठी हुई, एक पैर थोड़ा मुड़ा हुआ, आरामदायक मुद्रा",
+          "expression": "मुस्कुराती हुई, चंचल",
+          "action": "फेस मास्क लगाते हुए पुरुष के चेहरे को धीरे से छू रही है"
+        },
+        "male_adult": {
+          "wardrobe": {
+            "top": "काली टी-शर्ट",
+            "bottom": "काले पजामा पैंट"
+          },
+          "pose": "सिंक के करीब खड़ा है, थोड़ा आगे झुका हुआ है",
+          "expression": "मुस्कुराता हुआ, खुश",
+          "action": "फेस मास्क लगाने दे रहा है, आरामदायक शारीरिक भाषा"
+        }
+      },
+      "details_and_props": {
+        "face_mask": "नीला क्ले या जेल फेस मास्क दोनों चेहरों पर आंशिक रूप से लगा हुआ है",
+        "interaction": "प्राकृतिक हाथों की स्थिति, कोमल स्पर्श, यथार्थवादी संपर्क बिंदु"
+      },
+      "anatomy_constraints": {
+        "priority": "maximum",
+        "requirements": [
+          "प्राकृतिक चेहरे के अनुपात और समरूपता",
+          "पांच उंगलियों वाले सही हाथ, सटीक जोड़",
+          "कोई विकृत अंग या मुड़ी हुई कलाई नहीं",
+          "यथार्थवादी बैठने और खड़े होने की मुद्रा",
+          "कोई तैरते हुए शरीर के अंग नहीं"
+        ]
+      },
+      "camera_and_style_notes": {
+        "shot_type": "कैंडिड क्लोज-टू-मीडियम शॉट",
+        "camera_angle": "आँखों के स्तर से थोड़ा तिरछा",
+        "lens_look": "35mm-50mm लाइफस्टाइल परिप्रेक्ष्य",
+        "mood": "अंतरंग, आरामदायक, चंचल घरेलू पल"
+      }
+    },
+    "negative_prompt": [
+      "text",
+      "letters",
+      "w"
+    ]
+  }
+}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890668009_r7ibtg_G_DAN3pWUAEn6zr.jpg" width="600" alt="प्रोडक्ट मार्केटिंग - कैंडिड कपल फेस मास्क लाइफस्टाइल सीन - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Özge Döner](https://x.com/astronomerozge1)
+- **स्रोत:** [Twitter Post](https://x.com/astronomerozge1/status/2013320441406935172)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6740)**
+
+---
+
+### No. 91: प्रोडक्ट मार्केटिंग - लक्ज़री कार इंटीरियर फ़्लैश फ़ोटोग्राफ़ी पोर्ट्रेट प्रॉम्प्ट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+एक महिला (जोसेफिन लैंगफोर्ड) का एक फोटो-रियलिस्टिक, इन्फ्लुएंसर-शैली का पोर्ट्रेट बनाने के लिए एक JSON प्रॉम्प्ट, जो एक लक्जरी कार (मर्सिडीज-बेंज) की यात्री सीट पर बैठी है। इसमें विषय की उपस्थिति (प्लैटिनम ब्लॉन्ड बाल, काली बॉडीकॉन ड्रेस), हाई-एंड वातावरण (सफेद डायमंड-क्विल्टेड लेदर सीटें), और तकनीकी शैली (सॉफ्ट डायरेक्ट फ्लैश फोटोग्राफी, हाई कंट्रास्ट, 8K रेजोल्यूशन) का विवरण दिया गया है, जिसमें एक पूर्ण नेगेटिव प्रॉम्प्ट सूची भी शामिल है।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+  "prompt_data": {
+    "subject": {
+      "appearance": "लंबे, सीधे प्लेटिनम ब्लॉन्ड बालों वाली, गोरी पोर्सिलेन त्वचा वाली, और गुलाबी लिपस्टिक के साथ ग्लैमरस मेकअप वाली एक शानदार युवा महिला।",
+      "apparel": "गहरे वी-नेकलाइन वाली, शरीर से चिपकी हुई काली लंबी बाजू वाली बॉडीकॉन मिनी ड्रेस।",
+      "pose": "कार की यात्री सीट पर बैठी हुई, पैर क्रॉस किए हुए, एक हाथ छाती पर टिका हुआ, दूसरा हाथ छत के हैंडल को पकड़े हुए ऊपर उठा हुआ, कैमरे की ओर नरम निगाहों से सीधे देख रही है।",
+      "details": "काले और सफेद डिज़ाइन वाले मैनीक्योर किए हुए नाखून।"
+    },
+    "environment": {
+      "location": "एक उच्च-स्तरीय लक्जरी वाहन ({argument name=\"car brand\" default=\"Mercedes-Benz\"}) का इंटीरियर।",
+      "elements": "सफेद डायमंड-क्विल्टेड लेदर बकेट सीटें, काला डैशबोर्ड, बाईं ओर Mercedes स्टीयरिंग व्हील लोगो दिखाई दे रहा है, कार के दरवाजे के इंटीरियर का विवरण।"
+    },
+    "technical_specs": {
+      "style": "फोटोरियलिस्टिक, इन्फ्लुएंसर लाइफस्टाइल फोटोग्राफी, इंस्टाग्राम एस्थेटिक।",
+      "lighting": "सॉफ्ट डायरेक्ट फ्लैश फोटोग्राफी, चमकदार इंटीरियर लाइटिंग, हाई कंट्रास्ट।",
+      "quality": "8k रेजोल्यूशन, अत्यधिक विस्तृत, शार्प फोकस, यथार्थवादी त्वचा की बनावट।"
+    },
+    "full_prompt_string": "एक लक्जरी Mercedes के अंदर बैठी एक खूबसूरत प्लेटिनम ब्लॉन्ड महिला का फोटोरियलिस्टिक वर्टिकल शॉट। उसने एक टाइट काली लंबी बाजू वाली डीप-वी मिनी ड्रेस पहनी हुई है। वह सफेद डायमंड-स्टिच्ड लेदर सीटों पर बैठी है, एक हाथ हैंडल पकड़े हुए ऊपर उठा हुआ है। फ्लैश फोटोग्राफी स्टाइल, ग्लैमर लाइटिंग, हाई डिटेल, 8k, यथार्थवादी बनावट, इन्फ्लुएंसर एस्थेटिक।",
+    "negative_prompt": "कार्टून, पेंटिंग, इलस्ट्रेशन, 3डी रेंडर, एनीमे, लो क्वालिटी, जेपीईजी आर्टिफैक्ट्स, ब्लरी, खराब एनाटॉमी, विकृत हाथ, अतिरिक्त उंगलियां, गायब अंग, खराब आंखें, वॉटरमार्क, टेक्स्ट, सिग्नेचर, बदसूरत, विकृत।"
+  }
+}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890693168_rqes5o_G_C0ldgWMAAMNXa.jpg" width="600" alt="प्रोडक्ट मार्केटिंग - लक्ज़री कार इंटीरियर फ़्लैश फ़ोटोग्राफ़ी पोर्ट्रेट प्रॉम्प्ट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Artificial intelligence (Ai),Open Ai](https://x.com/Vishnudxe)
+- **स्रोत:** [Twitter Post](https://x.com/Vishnudxe/status/2013307593452835105)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6779)**
+
+---
+
+### No. 92: प्रोडक्ट मार्केटिंग - ट्रॉपिकल बैकग्राउंड के साथ रोलर स्केट पोर्ट्रेट प्रॉम्प्ट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+एक एथलेटिक महिला का पूर्ण-शरीर वाला चित्र बनाने के लिए एक अत्यधिक विस्तृत JSON प्रॉम्प्ट, जिसमें वह हीदर ग्रे बॉडीसूट और घुटनों तक की धारीदार जुराबें पहने हुए है, और क्वाड रोलर स्केट्स के साथ बैठी हुई है। यह जटिल चेहरे के विवरण, बालों के रंग (बाल्यागे), मुद्रा (आगे की ओर झुकी हुई, जुराब ठीक करती हुई), और वातावरण (धुंधली उष्णकटिबंधीय पत्तियों और नरम प्राकृतिक दिन के उजाले के साथ बाहरी पार्क/टहलने का स्थान) को निर्दिष्ट करता है।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+  "prompt_type": "detailed_image_generation",
+  "subject": {
+    "demographics": {
+      "gender": "महिला",
+      "age_range": "20 के दशक में",
+      "ethnicity": "कोकेशियाई"
+    },
+    "physique": {
+      "body_type": "एथलेटिक, सुडौल, दुबली लेकिन सुडौल फिट",
+      "pose": "एक सफेद कंक्रीट के किनारे पर बैठी हुई, कमर से थोड़ा आगे की ओर झुकी हुई। हाथ घुटने के ठीक नीचे दाहिनी पिंडली पर रखे हुए हैं, जैसे मोज़े को ठीक कर रही हो। पीठ थोड़ी झुकी हुई है, जो मुद्रा को उजागर करती है।"
+    },
+    "face_details": {
+      "shape": "परिभाषित जबड़े वाली अंडाकार आकृति का चेहरा",
+      "skin_tone": "हल्का टैन/सनकिस्ड, चिकनी बनावट, एक समान रंगत",
+      "eyes": {
+        "color": "हल्का नीला या हरा (हल्के रंग का)",
+        "shape": "बड़ी, बादाम के आकार की",
+        "gaze": "कैमरे के साथ सीधा नेत्र संपर्क, तीव्र और मोहक",
+        "makeup": "परिभाषित ऊपरी पलकें, सूक्ष्म आईलाइनर, प्राकृतिक आईशैडो"
+      },
+      "brows": "मेहराबदार, अच्छी तरह से संवारी हुई, मध्यम मोटाई, हल्का भूरा",
+      "nose": "सीधा पुल, परिष्कृत और पतली नोक",
+      "lips": {
+        "shape": "भरे हुए, विशेष रूप से निचला होंठ",
+        "color": "नरम मॉव-गुलाबी न्यूड",
+        "expression": "थोड़ा खुला हुआ, आरामदेह, मोहक",
+        "finish": "मैट"
+      },
+      "cheeks": "ऊंची गाल की हड्डियां, परिभाषा के लिए सूक्ष्म ब्रोंज़र/कंटूरिंग"
+    },
+    "hair": {
+      "color": "हल्की भूरी जड़ें शहद ब्लॉन्ड और प्लेटिनम हाइलाइट्स (बैलाएज) में बदलती हुई",
+      "length": "लंबा, कमर के बीच तक पहुँचता हुआ",
+      "texture": "थोड़े शरीर के साथ सीधा",
+      "style": "खुला हुआ, पीठ पर और बाएं कंधे पर बहता हुआ"
+    }
+  },
+  "wardrobe": {
+    "bodysuit": {
+      "color": "{argument name=\"bodysuit color\" default=\"हीथर ग्रे\"}",
+      "fabric": "कॉटन जर्सी या स्पैन्डेक्स मिश्रण",
+      "style": "गहरी स्कूप नेकलाइन, मोटी टैंक-शैली की पट्टियाँ, कूल्हे को उजागर करने वाले हाई-कट लेग ओपनिंग, फॉर्म-फिटिंग"
+    },
+    "socks": {
+      "color": "सफेद",
+      "style": "घुटने तक के ट्यूब मोजे",
+      "details": "ऊपरी कफ पर दो अलग-अलग चमकीली गुलाबी क्षैतिज धारियाँ"
+    },
+    "footwear": {
+      "item": "क्वाड रोलर स्केट्स",
+      "color": "क्लासिक सफेद चमड़े का बूट",
+      "details": "भूरे रंग का लकड़ी का हील बेस, चांदी के ट्रक",
+      "wheels": "पारदर्शी हॉट पिंक पॉलीयूरेथेन के पहिए",
+      "toe_stop": "हॉट पिंक रबर"
+    }
+  },
+  "environment": {
+    "setting": "आउटडोर पार्क या सैरगाह",
+    "background_objects": {
+      "immediate": "घुमावदार सफेद कंक्रीट बेंच या दीवार (चिकनी बनावट)",
+      "mid_ground": "हल्का ग्रे पक्का मैदान/कंक्रीट",
+      "background": "धुंधली उष्णकटिबंधीय पत्तियां, ताड़ के पेड़ के तने, सफेद वास्तुशिल्प संरचनाओं के संकेत"
+    },
+    "lighting": {
+      "type": "नरम प्राकृतिक दिन का प्रकाश",
+      "direction": "सामने से प्रकाशित",
+      "quality": "विसरित (चेहरे पर कोई कठोर छाया नहीं), संभवतः बादल छाए हुए या खुली छाया"
+    }
+  },
+  "technical_specs": {
+    "aspect_ratio": "4:5 (ऊर्ध्वाधर पोर्ट्रेट)",
+    "camera_shot": "फुल बॉडी / मीडियम-लॉन्ग शॉट",
+    "depth_of_field": "उथला (विषय तीक्ष्ण"
+  }
+}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890698052_re46fl_G_CxJ45W0AIPdj6.jpg" width="600" alt="प्रोडक्ट मार्केटिंग - ट्रॉपिकल बैकग्राउंड के साथ रोलर स्केट पोर्ट्रेट प्रॉम्प्ट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Artificial intelligence (Ai),Open Ai](https://x.com/Vishnudxe)
+- **स्रोत:** [Twitter Post](https://x.com/Vishnudxe/status/2013303820986785863)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6786)**
+
+---
+
+### No. 93: प्रोडक्ट मार्केटिंग - अल्ट्रा-फोटोरियलिस्टिक जिम्नास्टिक ग्रुप पोर्ट्रेट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+एक इनडोर प्रशिक्षण सुविधा में जिमनास्टिक लियोटार्ड पहने तीन युवा महिला एथलीटों का एक अति-फोटोरियलिस्टिक समूह चित्र बनाने के लिए एक विस्तृत JSON प्रॉम्प्ट। यह प्रत्येक विषय के लिए शरीर के प्रकार, मुद्रा (कैमरे की ओर पीठ, हाथ बंधे हुए), बालों का रंग और पोशाक के विवरण (जालीदार आस्तीन, स्फटिक) को निर्दिष्ट करता है, जिसमें नरम जिम लाइटिंग के साथ एक पेशेवर एथलेटिक लुक पर जोर दिया गया है।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+  "prompt_type": "अल्ट्रा-फोटोरियलिस्टिक एथलेटिक ग्रुप पोर्ट्रेट",
+  "subjects": [
+    {
+      "gender": "महिला",
+      "age_range": "18-20",
+      "position": "बाएं",
+      "body_type": "एथलेटिक, मांसल निचला शरीर, मजबूत पैर",
+      "stance": "पीठ ज्यादातर कैमरे की ओर करके खड़ी है, धड़ थोड़ा बाईं ओर मुड़ा हुआ है, हाथ बंधे हुए हैं",
+      "face": {
+        "expression": "सूक्ष्म आत्मविश्वासी मुस्कान",
+        "face_shape": "गोल अंडाकार",
+        "skin_tone": "गर्म अंडरटोन वाली हल्की गोरी त्वचा",
+        "eyes": "हल्के रंग की, कोण के कारण आंशिक रूप से दिखाई दे रही हैं",
+        "nose": "छोटा से मध्यम, सीधा",
+        "lips": "मध्यम भराई, प्राकृतिक गुलाबी रंग"
+      },
+      "hair": {
+        "color": "हल्का गोरा",
+        "style": "कंधे तक की ढीली लहरें",
+        "part": "थोड़ा साइड पार्ट"
+      },
+      "outfit": {
+        "type": "जिम्नास्टिक लियोटार्ड",
+        "color": "गहरा नेवी ब्लू",
+        "sleeves": "लंबी जालीदार आस्तीन",
+        "details": "आस्तीन के साथ छोटे स्फटिक के अलंकरण",
+        "fit": "चुस्त पेशेवर एथलेटिक फिट"
+      }
+    },
+    {
+      "gender": "महिला",
+      "age_range": "18-20",
+      "position": "केंद्र",
+      "body_type": "एथलेटिक, सुडौल, मांसल पैर और ग्लूट्स",
+      "stance": "पीठ कैमरे की ओर, धड़ थोड़ा दाईं ओर मुड़ा हुआ, हाथ बंधे हुए",
+      "face": {
+        "expression": "उज्ज्वल दोस्ताना मुस्कान",
+        "face_shape": "अंडाकार",
+        "skin_tone": "न्यूट्रल अंडरटोन वाली हल्की गोरी त्वचा",
+        "eyes": "हल्के रंग की, स्पष्ट रूप से दिखाई दे रही हैं",
+        "nose": "सीधा पुल, नरम गोल टिप",
+        "lips": "मध्यम-भरे, प्राकृतिक गुलाबी"
+      },
+      "hair": {
+        "color": "सुनहरा गोरा",
+        "style": "लंबी ढीली लहरें",
+        "part": "सेंटर पार्ट"
+      },
+      "outfit": {
+        "type": "जिम्नास्टिक लियोटार्ड",
+        "color": "सफेद",
+        "sleeves": "लंबी पारदर्शी जालीदार आस्तीन",
+        "back_design": "क्रिसक्रॉस स्ट्रैप्स के साथ खुली पीठ",
+        "fit": "चुस्त पेशेवर एथलेटिक फिट"
+      }
+    },
+    {
+      "gender": "महिला",
+      "age_range": "18-20",
+      "position": "दाएं",
+      "body_type": "एथलेटिक, मजबूत पैर, सुडौल काया",
+      "stance": "पीठ कैमरे की ओर, धड़ बाईं ओर मुड़ा हुआ, हाथ बंधे हुए",
+      "face": {
+        "expression": "चौड़ी हंसमुख मुस्कान",
+        "face_shape": "नरम जॉलाइन के साथ अंडाकार",
+        "skin_tone": "कूल-न्यूट्रल अंडरटोन वाली हल्की गोरी त्वचा",
+        "eyes": "हल्के रंग की",
+        "nose": "मध्यम, सीधा",
+        "lips": "मध्यम भराई, प्राकृतिक रंग"
+      },
+      "hair": {
+        "color": "हल्का भूरा",
+        "style": "लंबे सीधे बाल",
+        "part": "साइड पार्ट"
+      },
+      "outfit": {
+        "type": "जिम्नास्टिक लियोटार्ड",
+        "color": "गहरा नेवी ब्लू",
+        "sleeves": "लंबी जालीदार आस्तीन",
+        "details": "सूक्ष्म स्फटिक के लहजे",
+        "fit": "चुस्त पेशेवर एथलेटिक फिट"
+      }
+    }
+  ],
+  "environment": {
+    "location": "इनडोर जिम्नास्टिक प्रशिक्षण सुविधा",
+    "floor": "लकड़ी का फर्श"
+  }
+}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890669194_y6ks87_G_CwsPoaoAMeCSP.jpg" width="600" alt="प्रोडक्ट मार्केटिंग - अल्ट्रा-फोटोरियलिस्टिक जिम्नास्टिक ग्रुप पोर्ट्रेट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Artificial intelligence (Ai),Open Ai](https://x.com/Vishnudxe)
+- **स्रोत:** [Twitter Post](https://x.com/Vishnudxe/status/2013303311441764803)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6741)**
+
+---
+
+### No. 94: प्रोडक्ट मार्केटिंग - अवांट-गार्डे टॉप-डाउन फैब्रिक हेलो पोर्ट्रेट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+'टेक्सचरल रिबेलियन' नामक एक अवांट-गार्डे संपादकीय पोर्ट्रेट बनाने के लिए एक अत्यधिक तकनीकी JSON प्रॉम्प्ट। इसमें गहरे स्लेट पर लेटे हुए एक विषय का पूरी तरह से ऊर्ध्वाधर 90-डिग्री टॉप-डाउन दृश्य अनिवार्य है, जो 'क्राउन ऑफ फैब्रिक' (प्लेटेड सिल्क और क्रिमसन ब्रोकेड एक लहर में जमे हुए) से घिरा हुआ है। यह उच्च-तीव्रता वाली ब्यूटी लाइटिंग (सॉफ्टबॉक्स सीधे ऊपर) और एनालॉग मीडियम फॉर्मेट फिल्म सौंदर्यशास्त्र (Hasselblad 503CW, Kodak Ektar 100) को निर्दिष्ट करता है।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+  "vibe_title_en": "टेक्सचरल रेबेलियन",
+  "master_prompt": "एक सख्त ऊर्ध्वाधर 90-डिग्री टॉप-डाउन प्लान व्यू जिसमें द प्रोटैगोनिस्ट गहरे, मौसम से प्रभावित स्लेट की सतह पर सपाट लेटा हुआ है। विषय 'फैब्रिक के मुकुट' से घिरा हुआ है - प्लीटेड कच्चे रेशम और भारी गहरे लाल ब्रोकेड की एक असली, वास्तुशिल्प व्यवस्था जो सिर से एक प्रभामंडल की तरह निकलती है। ये वस्त्र गुरुत्वाकर्षण-विरोधी लहर में जमे हुए दिखाई देते हैं, जैसे पानी के नीचे निलंबित हों या एक हाई-स्पीड विंड टनल में फंसे हों, जो एक व्यावहारिक प्रभाव मूर्तिकला के रूप में कार्य करते हैं। विषय 'द पियर्सिंग मिनिमलिस्ट' ऊर्जा बनाए रखता है: लेंस में पूर्ण सीधी आंखों के संपर्क के साथ एक शांत, तटस्थ अभिव्यक्ति। प्रकाश व्यवस्था उच्च-तीव्रता वाली ब्यूटी लाइटिंग है: सीधे ऊपर एक बड़ा सॉफ्टबॉक्स चेहरे पर समान रोशनी बनाता है, कठोर छाया को खत्म करता है जबकि त्वचा के छिद्रों और आइरिस के तेज विवरणों को उजागर करता है। हैसलब्लैड 503CW पर 80mm लेंस के साथ कैप्चर किया गया, समृद्ध, स्पर्शनीय संतृप्ति और महीन दाने के लिए कोडक एक्टार 100 फिल्म स्टॉक का उपयोग किया गया। अति-यथार्थवादी बनावट, कोई CGI चमक नहीं।",
+  "meta": {
+    "intent": "अवांट-गार्डे एडिटोरियल",
+    "priorities": "बनावट, समरूपता, अतियथार्थवाद",
+    "device_profile": "मीडियम फॉर्मेट एनालॉग"
+  },
+  "frame": {
+    "aspect": "4:5",
+    "composition": "केंद्रीय सममित",
+    "layout": "विषय केंद्रित, बनावट से घिरा हुआ",
+    "camera_angle": "90-डिग्री टॉप-डाउन (बर्ड्स आई)",
+    "tilt_roll_degrees": "0"
+  },
+  "subject": {
+    "gender": "महिला",
+    "identity": "द प्रोटैगोनिस्ट",
+    "demographics": "यूनिवर्सल हाई-फैशन मॉडल",
+    "face": "सममित, परिभाषित हड्डी संरचना, अति-यथार्थवादी त्वचा बनावट",
+    "hair": "पीछे की ओर चिकना या कपड़े की मूर्तिकला में एकीकृत",
+    "body": "कंधों तक, सपाट लेटा हुआ",
+    "expression": "शांत, तटस्थ, उच्च-तीव्रता वाली टकटकी, होंठ शिथिल लेकिन बंद",
+    "pose": "सुपाइन, ऊर्ध्वाधर अक्ष के साथ पूरी तरह से संरेखित"
+  },
+  "wardrobe_accessories": {
+    "garments": [
+      {
+        "item": "हाई-कॉलर ट्यूनिक",
+        "material": "कच्चा रेशम",
+        "color": "गहरा चारकोल",
+        "fit": "संरचित/वास्तुशिल्प"
+      }
+    ],
+    "accessories": [
+      {
+        "item": "फैब्रिक हेलो",
+        "color": "गहरा लाल और मिडनाइट ब्लू",
+        "material": "प्लीटेड रेशम और ब्रोकेड",
+        "brand_style": "अतियथार्थवादी कॉउचर"
+      }
+    ]
+  },
+  "environment": {
+    "setting": "अमूर्त बनावट सतह",
+    "surfaces": "मौसम से प्रभावित स्लेट, स्तरित वस्त्र",
+    "depth": "उथला (समतल)",
+    "atmosphere": "वैक्यूम जैसी स्थिरता, निलंबित गति",
+    "lens_interaction": "तेज किनारे से किनारे तक फोकस"
+  },
+  "lighting": {
+    "key": "ओवरहेड ब्यूटी डिश (सॉफ्ट)",
+    "fill": "व्हाइट रिफ्लेक्टर (कैमरे के नीचे से)",
+    "rim": "कोई नहीं",
+    "shadows": "न्यूनतम, ठोड़ी के नीचे नरम गिरावट",
+    "color_temperature": "5600K (डेलाइट बैलेंस्ड)",
+    "sensor_flare": "कोई नहीं"
+  },
+  "camera": {
+    "lens_type": "प्राइम मैक्रो-कैपेबल",
+    "focal_length": "80mm",
+    "aperture": "f/8",
+    "focus": "E पर लॉक किया गया"
+  }
+}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890669025_vlz5ay_G_CwIS7XsAAYt4-.jpg" width="600" alt="प्रोडक्ट मार्केटिंग - अवांट-गार्डे टॉप-डाउन फैब्रिक हेलो पोर्ट्रेट - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890669374_nim0pj_G_CwIR0WYAAxYd6.jpg" width="600" alt="प्रोडक्ट मार्केटिंग - अवांट-गार्डे टॉप-डाउन फैब्रिक हेलो पोर्ट्रेट - Image 2">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [timedoctor.eth](https://x.com/timedoctor_nft)
+- **स्रोत:** [Twitter Post](https://x.com/timedoctor_nft/status/2013302693515661588)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6742)**
+
+---
+
+### No. 95: प्रोडक्ट मार्केटिंग - गोल्डन आवर लक्ज़री होटल पोर्ट्रेट प्रॉम्प्ट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+गोल्डन आवर के दौरान एक लक्जरी होटल के कमरे में लेटी हुई महिला का अल्ट्रा-फोटोरियलिस्टिक, 8K पोर्ट्रेट बनाने के लिए एक अत्यधिक विस्तृत JSON प्रॉम्प्ट। यह सीधे, तेज प्राकृतिक सूर्य के प्रकाश पर जोर देता है जो मजबूत ज्यामितीय छाया, विस्तृत बनावट (रिब्ड ड्रेस, गीले बाल) बनाता है, और विषय के पैरों और नंगे पैरों पर ध्यान केंद्रित करने वाला एक निम्न-कोण परिप्रेक्ष्य, एक आकस्मिक लक्जरी, बेफिक्र सौंदर्य प्राप्त करता है।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+  "meta": {
+    "aspect_ratio": "4:5",
+    "quality": "अल्ट्रा-फोटोरियलिस्टिक, रॉ, इन्फ्लुएंसर लाइफस्टाइल, हाई-एंड एडिटोरियल",
+    "resolution": "8k",
+    "camera": "मिररलेस कैमरा (जैसे Sony A7R IV)",
+    "lens": "35mm f/1.4 लेंस (पूरे शरीर और परिवेश को कैप्चर करता है)",
+    "style": "कैजुअल लक्जरी, धूप से सराबोर, गोल्डन आवर सौंदर्य, आरामदायक आत्मविश्वास",
+    "composition": "एक कुर्सी पर लेटी हुई महिला का फुल बॉडी शॉट, पैरों पर जोर देने वाला लो एंगल पर्सपेक्टिव, सेंटर्ड फ्रेमिंग।"
+  },
+  "scene": {
+    "location": "एक आधुनिक, न्यूनतम होटल का कमरा या बेडरूम।",
+    "environment": [
+      "मैचिंग फुटरेस्ट के साथ आधुनिक बेज फैब्रिक लाउंज चेयर",
+      "हल्का लकड़ी का फ्लोटिंग नाइटस्टैंड जिस पर नीले ओवर-ईयर हेडफ़ोन रखे हैं",
+      "बैकग्राउंड में सफेद दीवार रेडिएटर दिखाई दे रहा है",
+      "सादी न्यूट्रल बेज/ऑफ-व्हाइट दीवारें",
+      "ऊपरी कोने में बेज लैंपशेड"
+    ],
+    "time": "देर दोपहर, गोल्डन आवर।",
+    "atmosphere": "आलसी, गर्म, शांत लक्जरी, बेफिक्र, ठाठ।"
+  },
+  "lighting": {
+    "type": "सीधी, तेज प्राकृतिक धूप।",
+    "source": "कैमरे के बाईं ओर खिड़की।",
+    "effect": "पीछे की दीवार पर मजबूत, विशिष्ट ज्यामितीय छाया (संभवतः खिड़की के फ्रेम से) बनाता है, चेहरे और पैरों पर उच्च कंट्रास्ट हाइलाइट्स, गर्म सुनहरा रंग।"
+  },
+  "subject": {
+    "identity": "एक शानदार युवा महिला जिसके कंधे पर लंबे, गीले दिखने वाले प्लैटिनम ब्लॉन्ड बाल गिरे हुए हैं। उसका रंग सांवला है, भरे हुए होंठ हैं, और एक आत्मविश्वासी, सीधा निहारना है।",
+    "body": {
+      "pose": "लाउंज चेयर में गहराई से लेटी हुई, पैर क्रॉस करके कैमरे की ओर फैले हुए (नंगे पैरों और टांगों पर ध्यान केंद्रित), एक हाथ कुर्सी के आर्म पर, दूसरा उसके पैर पर।",
+      "physique": "फिट, सुडौल आकृति।"
+    },
+    "outfit": {
+      "clothing": "टाइट-फिटिंग, लंबी आस्तीन वाली {argument name=\"dress color\" default=\"बैंगनी\"} रिब्ड मिनी ड्रेस।",
+      "accessories": "कलाई पर लाल धागे का ब्रेसलेट, हाथों और पैरों पर काला नेल पॉलिश।"
+    }
+  },
+  "realism_focus": {
+    "textures": "बैंगनी ड्रेस की रिब्ड निट बनावट, सीधी तेज धूप में यथार्थवादी त्वचा की बनावट, ब्लॉन्ड बालों के अलग-अलग गीले तार, बेज कुर्सी की कपड़े की बुनाई।",
+    "imperfections": "दीवार पर तेज यथार्थवादी छाया, जहां शरीर मुड़ता है वहां ड्रेस में प्राकृतिक क्रीज, हेडफ़ोन का आकस्मिक प्लेसमेंट।"
+  }
+}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890699553_a7klpc_G_Cub-7XoAA7srN.jpg" width="600" alt="प्रोडक्ट मार्केटिंग - गोल्डन आवर लक्ज़री होटल पोर्ट्रेट प्रॉम्प्ट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Mikasa](https://x.com/Mikasa_rose729)
+- **स्रोत:** [Twitter Post](https://x.com/Mikasa_rose729/status/2013300949834702966)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6787)**
+
+---
+
+### No. 96: प्रोडक्ट मार्केटिंग - अत्यंत-यथार्थवादी हाई-फ़ैशन क्रॉलिंग पोर्ट्रेट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+नैनो बनाना प्रो (Nano Banana Pro) के लिए एक अत्यधिक विस्तृत प्रॉम्प्ट, जो एक महिला के अल्ट्रा-रियलिस्टिक, हाई-फ़ैशन संपादकीय पोर्ट्रेट को कम, रेंगने वाली मुद्रा में बनाने पर केंद्रित है, जिसमें शिकारी तनाव व्यक्त किया गया है। यह त्वचा की बनावट में अत्यधिक यथार्थवाद, प्राकृतिक शरीर रचना, सिनेमैटिक स्टूडियो लाइटिंग (सॉफ्ट की, मजबूत रिम लाइट), और विस्तृत कपड़े और पंखों की बनावट के साथ अवांट-गार्डे फैशन पर जोर देता है।
+
+#### 📝 प्रॉम्पट
+
+```
+अत्यंत यथार्थवादी हाई-फ़ैशन संपादकीय पोर्ट्रेट।
+एक युवा महिला को नीचे, आगे की ओर झुकी हुई रेंगने वाली मुद्रा में कैद किया गया है, शरीर फ्रेम में तिरछे रखा गया है, जो नियंत्रित प्रभुत्व और शिकारी तनाव को व्यक्त करता है। एक हाथ स्टूडियो के फर्श पर मजबूती से टिका हुआ है, उंगलियां वजन के नीचे स्वाभाविक रूप से फैली हुई हैं; दूसरा हाथ चेहरे के करीब उठा हुआ है, एक तेज, पंजे जैसी मुद्रा बना रहा है जो आंखों को बिना विकृति के सूक्ष्मता से फ्रेम करता है। उसकी अभिव्यक्ति मोहक फिर भी डरावनी है - भारी, जानबूझकर टकटकी के साथ आधी-खुली आंखें, होंठ थोड़े खुले हुए, चेहरे की मांसपेशियां शिथिल लेकिन इरादतन। प्राकृतिक अनुपात, स्पष्ट हड्डी की परिभाषा, यथार्थवादी विषमता और सच्ची त्वचा बनावट के साथ तेज चेहरे की संरचना: छिद्र, सूक्ष्म-अपूर्णताएं, नरम टोनल संक्रमण, कोई कृत्रिम चिकनाई नहीं।
+कुंद बैंग्स के साथ लंबे, सीधे बाल, थोड़े असमान और जैविक, चमकदार लेकिन प्लास्टिक जैसे नहीं, व्यक्तिगत बाल प्रकाश को पकड़ते हुए।
+अवांट-गार्डे फ़ैशन स्टाइलिंग: सटीक सिलाई और विश्वसनीय कपड़े के तनाव के साथ फिटेड पैंट; पंख वाले या फर-बनावट वाले तत्वों में लिपटी बाहें जो व्यक्तिगत फाइबर, अनियमित घनत्व और स्पर्शनीय गहराई दिखाती हैं, त्वचा से स्पष्ट रूप से अलग।
+प्रकाश व्यवस्था: सिनेमाई स्टूडियो सेटअप - ऊपरी सामने से नरम कुंजी प्रकाश चेहरे के तल को आकार देता है, पीछे से मजबूत रिम लाइट सिल्हूट को तराशने के लिए, उच्च कंट्रास्ट के साथ गहरी नियंत्रित छाया, कोई सपाट रोशनी नहीं।
+कैमरा: फ़ैशन संपादकीय परिप्रेक्ष्य, 50-85 मिमी लुक, उथली गहराई का क्षेत्र, आंखों और हाथों पर तेज फोकस, शरीर में सूक्ष्म गिरावट।
+गहरे ढाल या ठोस टोन के साथ न्यूनतम स्टूडियो पृष्ठभूमि, साफ और व्याकुलता-मुक्त, मूर्तिकला मुद्रा को बढ़ाती है।
+समग्र मूड: गहरा, ग्लैमरस, हाई-फ़ैशन वोग संपादकीय ऊर्जा - शक्तिशाली, कामुक, डरावना, यथार्थवाद में निहित।
+अत्यधिक विवरण, फोटोग्राफिक यथार्थवाद, प्राकृतिक शरीर रचना, पेशेवर फ़ैशन संपादकीय गुणवत्ता, 8K स्पष्टता।
+--ar 9:16 --v 6 --style raw --s 250
+🚫 नकारात्मक संकेत:
+अतिरिक्त उंगलियां, जुड़ी हुई या विकृत हाथ, गलत शरीर रचना, विकृत जोड़, अतिरंजित अनुपात, प्लास्टिक की त्वचा, अत्यधिक चिकनी बनावट, सपाट रोशनी, कम कंट्रास्ट, कार्टून, एनीमे, सीजीआई लुक, धुंधलापन, कम विवरण, अजीब या असंभव मुद्रा
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890709710_4q0uuk_G_CqgkRXwAANPJ6.jpg" width="600" alt="प्रोडक्ट मार्केटिंग - अत्यंत-यथार्थवादी हाई-फ़ैशन क्रॉलिंग पोर्ट्रेट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Anissa](https://x.com/SimplyAnnisa)
+- **स्रोत:** [Twitter Post](https://x.com/SimplyAnnisa/status/2013296513519346097)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6803)**
+
+---
+
+### No. 97: ई-कॉमर्स मुख्य इमेज - चेरी सोडा कमर्शियल स्प्लैश मैक्रो शॉट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+एक अल्ट्रा-फोटोरियलिस्टिक कमर्शियल बेवरेज विज्ञापन बनाने के लिए एक अत्यधिक विस्तृत प्रॉम्प्ट। इसमें एक कुचला हुआ चेरी-रेड एल्यूमीनियम सोडा कैन हवा में तैरता हुआ दिखाया गया है, जिसमें एक हिंसक तरल विस्फोट हो रहा है, जो जमे हुए चेरी और माइक्रो-ड्रॉपलेट्स से घिरा है, जिसमें मैक्रो टेक्सचर, नाटकीय प्रकाश व्यवस्था और हाई-स्पीड स्प्लैश फोटोग्राफी सौंदर्यशास्त्र पर जोर दिया गया है।
+
+#### 📝 प्रॉम्पट
+
+```
+अत्यंत यथार्थवादी वाणिज्यिक पेय विज्ञापन, ऊर्ध्वाधर संरचना, एक कुचला हुआ चमकदार एल्यूमीनियम सोडा कैन हवा में तैर रहा है, गहरे धात्विक चेरी-लाल कैन का शरीर चांदी के ऊपरी और निचले रिम के साथ, कैन बीच से हिंसक रूप से फटा हुआ है, नुकीले दांतेदार एल्यूमीनियम किनारे बाहर की ओर मुड़े हुए हैं, अंदर फटे हुए हिस्से के भीतर दो गहरे मैरून चेरी भरी हुई हैं, फटी हुई धातु से रस टपक रहा है।
+
+ब्रांडिंग शैली: कैन पर क्लासिक बहती हुई सफेद स्क्रिप्ट, अक्षरों पर सोने की उच्चारण रूपरेखा, नीचे बोल्ड सफेद ब्लॉक टेक्स्ट में "Cherry" शब्द, गीले एल्यूमीनियम पर यथार्थवादी उभरी हुई प्रिंट।
+
+सटीक संरचना और गति: कैन केंद्र में है, थोड़ा दाईं ओर झुका हुआ है, हवा में निलंबित है।
+गाढ़े गहरे-लाल चेरी सोडा का एक हिंसक छींटा फटे हुए हिस्से से ऊपर और बाहर की ओर फटता है, जिससे खुलने वाले हिस्से के चारों ओर एक तरल मुकुट बनता है।
+लंबे हरे डंठल वाली कई पकी हुई चमकदार चेरी हवा में जमी हुई हैं:
+
+• कैन के ऊपर एक चेरी थोड़ी बाईं ओर
+• कैन के ऊपर एक चेरी थोड़ी दाईं ओर
+• दाईं ओर हवा में एक चेरी
+• फटे हुए खुलने वाले हिस्से के अंदर दो चेरी
+• एक चेरी निचले फटे हुए हिस्से से आंशिक रूप से बाहर निकल रही है
+
+चेरी के बीच हवा में छोटे चमकीले हरे पत्ते बिखरे हुए हैं।
+
+तरल भौतिकी: हाई-स्पीड स्प्लैश फोटोग्राफी लुक, गाढ़ा सिरप जैसा चेरी सोडा, हवा में निलंबित नुकीली बूंदें, हर जगह सूक्ष्म-बूंदें, कैन के किनारों के चारों ओर लिपटे तरल चाप।
+
+सतह का विवरण: कैन को ढके हुए ठंडे संघनन के मोती, एल्यूमीनियम पर अति-तीव्र मैक्रो बनावट, दिखाई देने वाली छोटी पानी की बूंदें, परावर्तक गीली धातु।
+
+प्रकाश व्यवस्था: नाटकीय लो-की स्टूडियो प्रकाश व्यवस्था, ऊपरी बाईं ओर से मजबूत सफेद रिम लाइट, सामने से नरम लाल फिल, स्प्लैश किनारों को रेखांकित करने वाली सूक्ष्म बैकलाइट, बूंदों पर उच्च कंट्रास्ट हाइलाइट्स, सिनेमाई स्पेक्युलर रिफ्लेक्शन।
+
+पृष्ठभूमि: चिकनी गहरी क्रिमसन-से-काले रंग की ढाल वाली पृष्ठभूमि, किनारों पर गहरा, कैन के पीछे उज्जवल एक प्रभामंडल चमक बनाने के लिए।
+
+कैमरा और शैली: 85mm मैक्रो लेंस लुक, उथली गहराई का क्षेत्र, कैन के खुलने वाले हिस्से पर केंद्र-भारित फोकस, जमी हुई गति, हाइपर-रियल फ्लुइड सिमुलेशन, लक्जरी पेय विज्ञापन शैली, अति-स्वच्छ स्टूडियो दृश्य, सिनेमाई रंग ग्रेडिंग, उच्च कंट्रास्ट, 8K अल्ट्रा-डिटेल, फोटोरियलिस्टिक, प्रीमियम वाणिज्यिक फोटोग्राफी सौंदर्य।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890655915_mt8gkq_G_Bh2ctWgAA9osF.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - चेरी सोडा कमर्शियल स्प्लैश मैक्रो शॉट - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890656109_cejq92_G_Bh2bzWIAAmUzP.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - चेरी सोडा कमर्शियल स्प्लैश मैक्रो शॉट - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890656182_rpdqxf_G_Bh2cpWkAAvJvi.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - चेरी सोडा कमर्शियल स्प्लैश मैक्रो शॉट - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890657048_av36te_G_Bh2cnW4AAOmST.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - चेरी सोडा कमर्शियल स्प्लैश मैक्रो शॉट - Image 4">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [𝐌](https://x.com/Strength04_X)
+- **स्रोत:** [Twitter Post](https://x.com/Strength04_X/status/2013216643103793212)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6724)**
+
+---
+
+### No. 98: ई-कॉमर्स मुख्य इमेज - हाई-डिटेल प्रालिन फ़ूड फ़ोटोग्राफ़ी
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+विभिन्न प्रालिन की उच्च-स्तरीय AI फ़ूड फ़ोटोग्राफ़ी बनाने के लिए एक अत्यधिक विशिष्ट प्रॉम्प्ट। इसमें संरचना (अस्त-व्यस्त टावर), भरने की बनावट (हेज़लनट के टुकड़े, रास्पबेरी जेल, नमकीन कारमेल), प्रकाश व्यवस्था (नाटकीय साइड लाइटिंग), और पृष्ठभूमि (टील-से-नेवी ग्रेडिएंट) का विवरण दिया गया है।
+
+#### 📝 प्रॉम्पट
+
+```
+विभिन्न प्रकार के प्रालिन ढीले-ढाले तरीके से ब्रश किए गए सुनहरे स्टैंड के केंद्र में रखे गए हैं, जिसमें साइड से प्राकृतिक फिलिंग का झरना दिखाई दे रहा है: नीचे हेज़लनट के टुकड़े अनियमित रूप से गुच्छों में, रास्पबेरी जेल स्वाभाविक रूप से जमा हुआ, यथार्थवादी प्रवाह रेखाओं के साथ नमकीन कारमेल, कॉफी गनाचे की चिकनी लहरें, गूदे के कणों के साथ पैशनफ्रूट। प्रत्येक परत के संक्रमण पर अद्वितीय धात्विक कण (प्रत्येक फिलिंग प्रकार के लिए एक सुनहरा नट) व्यवस्थित रूप से रखे गए हैं। {argument name="background color" default="Teal-to-navy gradient"} पृष्ठभूमि में सुनहरे कणों का निलंबन बाईं ओर 35° नाटकीय साइड लाइटिंग में है, जो प्रामाणिक फिलिंग अपवर्तन और छाया का खेल बनाता है। लड़खड़ाती हुई मीनार की संरचना स्वाद की विविधता के माध्यम से ऊर्ध्वाधर दृष्टि पथ खींचती है।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890644813_2dzxig_G_BUEPMXoAAyOMv.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - हाई-डिटेल प्रालिन फ़ूड फ़ोटोग्राफ़ी - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [TheAIHeadquarters](https://x.com/DavisonDabiri)
+- **स्रोत:** [Twitter Post](https://x.com/DavisonDabiri/status/2013201475346842049)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6702)**
+
+---
+
+### No. 99: ई-कॉमर्स मुख्य इमेज - स्किनकेयर प्रोडक्ट की विजुअल जेनरेटर
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+अत्यंत यथार्थवादी प्रीमियम स्किनकेयर उत्पाद के मुख्य विज़ुअल बनाने के लिए एक अनुकूलन योग्य प्रॉम्प्ट टेम्प्लेट। यह उत्पाद, पृष्ठभूमि के रंगों और मुख्य सामग्री के लिए प्लेसहोल्डर का उपयोग करता है, जो स्वच्छ स्टूडियो लाइटिंग, स्पष्ट प्रतिबिंबों और तैरते हुए तत्वों (वनस्पतियों, जेल के घुमावों, पानी की बूंदों) पर ध्यान केंद्रित करता है ताकि एक उच्च-स्तरीय व्यावसायिक सौंदर्य प्राप्त किया जा सके।
+
+#### 📝 प्रॉम्पट
+
+```
+एक बोल्ड {argument name="background color 1" default="BG_COLOR_1"}→{argument name="background color 2" default="BG_COLOR_2"} ग्रेडिएंट पर केंद्रित {argument name="product type" default="FACEWASH_PACKAGING"}, आधुनिक स्टूडियो लाइटिंग, क्रिस्प रिफ्लेक्शन + सॉफ्ट ग्राउंडेड शैडो। लेबल टेक्स्ट पूरी तरह से पठनीय: केवल "{argument name="brand name" default="BRAND"} {argument name="product name" default="PRODUCT_NAME"}"। इसे तैरते हुए KEY_INGREDIENT_1, KEY_INGREDIENT_2, BOTANICAL से एक संतुलित रिंग लेआउट में घेरें, साथ ही चमकदार जेल/फोम रिबन के घुमाव (चिकने लूप), माइक्रो पानी की बूंदें + हल्की धुंध। अल्ट्रा-शार्प फोकस, शैलो डीओएफ, 85mm, एचडीआर, ISO100, साफ नेगेटिव स्पेस, कोई अव्यवस्था नहीं, कोई वॉटरमार्क नहीं। आउटपुट {ASPECT} (1:1/4:5/9:16)।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890669960_389lzs_G_A1y5CXIAANTX2.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - स्किनकेयर प्रोडक्ट की विजुअल जेनरेटर - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890669812_67410t_G_A1zAVX0AAJa21.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - स्किनकेयर प्रोडक्ट की विजुअल जेनरेटर - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890670260_lu04jb_G_A1y1wWgAAyNDH.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - स्किनकेयर प्रोडक्ट की विजुअल जेनरेटर - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890671110_l4u0yi_G_A1zA8XQAAPvm1.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - स्किनकेयर प्रोडक्ट की विजुअल जेनरेटर - Image 4">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [TheAIHeadquarters](https://x.com/DavisonDabiri)
+- **स्रोत:** [Twitter Post](https://x.com/DavisonDabiri/status/2013168193196449941)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6744)**
+
+---
+
+### No. 100: ई-कॉमर्स मुख्य इमेज - 8K सिनेमैटिक प्रोडक्ट फोटोग्राफी (परफ्यूम)
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+परफ्यूम की बोतलों की 8K सिनेमाई प्रोडक्ट फोटोग्राफी बनाने के लिए एक अत्यधिक विस्तृत, मॉड्यूलर प्रॉम्प्ट। इसमें दो अलग-अलग मॉड्यूल शामिल हैं: एक जंगल-थीम वाली बोतल के लिए और दूसरा जलीय स्प्लैश सीन के लिए, जिसमें लाइटिंग, सामग्री और अत्यधिक सूक्ष्म-विवरण निर्दिष्ट किए गए हैं।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+  "global_settings": {
+    "resolution": "8K",
+    "aspect_ratio": "3:4",
+    "style": "फोटोरियलिस्टिक सिनेमैटिक प्रोडक्ट फोटोग्राफी",
+    "detail_level": "अत्यधिक सूक्ष्म-विवरण",
+    "sharpness": "अल्ट्रा-शार्प",
+    "noise": "कुछ नहीं",
+    "compression_artifacts": "कुछ नहीं",
+    "color_depth": "समृद्ध 16-बिट रंग",
+    "render_quality": "लक्जरी कमर्शियल ग्रेड",
+    "ai_finish": "स्वच्छ AI-संवर्धित यथार्थवाद"
+  },
+
+  "module_1": {
+    "scene_identity": "फॉरेस्ट_ग्रीन_परफ्यूम",
+    "environment": {
+      "setting": "घने जंगल का वातावरण",
+      "background": "गहराई के साथ नरम धुंधली हरी पत्तियां",
+      "foreground": "मिट्टी, काई और छोटे मलबे के साथ प्राकृतिक जंगल का फर्श",
+      "props": [
+        "सपाट प्राकृतिक पत्थर का मंच",
+        "बोतल के ठीक पीछे रखा अनियमित पत्थर",
+        "दाहिनी ओर दिखाई देने वाली सुइयों वाली चीड़ की शाखाएँ"
+      ],
+      "atmosphere": "बोतल के पीछे उठता हुआ नरम बहता धुआँ या कोहरा"
+    },
+    "product": {
+      "object_type": "परफ्यूम की बोतल",
+      "material": "रिब्ड पारभासी कांच",
+      "color": "गहरा पन्ना हरा तरल",
+      "shape": "ऊर्ध्वाधर खांचे के साथ बेलनाकार",
+      "cap": {
+        "material": "धातु",
+        "finish": "पॉलिश किया हुआ सोना",
+        "shape": "चिकना बेलनाकार"
+      },
+      "label": "कोई दृश्य ब्रांडिंग टेक्स्ट नहीं"
+    },
+    "lighting": {
+      "key_light": "सामने-बाएं से नरम फैला हुआ प्राकृतिक प्रकाश",
+      "fill_light": "सूक्ष्म परिवेशी वन प्रकाश",
+      "highlights": "कांच की पसलियों और सोने की टोपी पर हल्की चमक",
+      "shadows": "बोतल और पत्थरों के नीचे नरम यथार्थवादी छाया"
+    },
+    "camera": {
+      "angle": "आँख के स्तर का उत्पाद कोण",
+      "focus": "बोतल पर तीव्र फोकस, उथली गहराई का क्षेत्र",
+      "lens_effect": "प्राकृतिक बोकेह पृष्ठभूमि"
+    },
+    "mood": "ताज़ा, वुडी, शांत, प्रीमियम, प्रकृति-प्रेरित"
+  },
+
+  "module_2": {
+    "scene_identity": "ब्लू_वॉटर_स्प्लैश_परफ्यूम",
+    "environment": {
+      "setting": "गहरा जलीय स्टूडियो दृश्य",
+      "background": "गहरा नेवी से काला ग्रेडिएंट",
+      "surface": "चिंतनशील हाइलाइट्स के साथ लहरदार पानी",
+      "motion_elements": [
+        "बोतल के पीछे पानी का बड़ा ऊपर की ओर उछाल",
+        "हवा में तैरती पानी की बूंदें"
+      ],
+      "props": [
+        "नींबू के टुकड़े (पीला गूदा दिखाई दे रहा है)",
+        "हरा खट्टे का टुकड़ा",
+        "छोटी लाल जामुन",
+        "हरी जड़ी बूटी की टहनियाँ"
+      ]
+    },
+    "product": {
+      "object_type": "परफ्यूम की बोतल",
+      "material": "अपारदर्शी कांच",
+      "color": "गहरा आधी रात का नीला",
+      "shape": "तेज किनारों के साथ आयताकार",
+      "cap": {
+        "material": "मिलान करने वाला गहरा कांच",
+        "shape": "बेलनाकार"
+      },
+      "text_visible": [
+        "BLEU DE CHANEL",
+        "EAU DE PARFUM"
+      ]
+    },
+    "lighting": {
+      "key_light": "ऊपरी सामने से तेज दिशात्मक प्रकाश",
+      "rim_light": "पानी के छींटे पर शांत हाइलाइट्स",
+      "reflections": "स्पेक्युलर हाईलाइट्स"
+    }
+  }
+}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890638679_0rbo6y_G_Auiz5WgAEqfUY.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - 8K सिनेमैटिक प्रोडक्ट फोटोग्राफी (परफ्यूम) - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890639096_qd2s06_G_AuizDWQAA9keU.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - 8K सिनेमैटिक प्रोडक्ट फोटोग्राफी (परफ्यूम) - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890638950_22nc5e_G_Aui3fXEAENHXC.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - 8K सिनेमैटिक प्रोडक्ट फोटोग्राफी (परफ्यूम) - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890640110_sd69rb_G_Aui9WWwAANyRn.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - 8K सिनेमैटिक प्रोडक्ट फोटोग्राफी (परफ्यूम) - Image 4">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [ShaHid WaNii](https://x.com/meng_dagg695)
+- **स्रोत:** [Twitter Post](https://x.com/meng_dagg695/status/2013160227835933059)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6696)**
+
+---
+
+### No. 101: ई-कॉमर्स मुख्य इमेज - स्मार्ट डोरबेल प्रोडक्ट विज़ुअलाइज़ेशन कोलाज प्रॉम्प्ट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+स्मार्ट डोरबेल के लिए मल्टी-फ्रेम कमर्शियल विज़ुअलाइज़ेशन कोलाज बनाने के लिए डिज़ाइन किया गया Nano Banana Pro के लिए एक विस्तृत संरचित प्रॉम्प्ट। यह उत्पाद की विशेषताओं को निर्दिष्ट करता है, नौ अलग-अलग फ़्रेमों (हीरो शॉट, क्लोज अप, ब्रांड एनवायरनमेंट, इन यूज़, आइसोमेट्रिक ग्रिड, लेविटेटिंग, डिटेल एक्सट्रीम, एडिटोरियल अनएक्सपेक्टेड, वाइड यूज़ सिनेरियो) को परिभाषित करता है, और रंग पैलेट और मूड जैसे कैमरा स्टाइल पैरामीटर सेट करता है।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+  "ProductReference": "{argument name=\"Product Features\" default=\"चेहरे की पहचान, दो-तरफा ऑडियो, नाइट विजन, मोशन डिटेक्शन, मौसम प्रतिरोधी, आकर्षक डिज़ाइन, ऐप नियंत्रण के साथ स्मार्ट डोरबेल\"}",
+  "Frame1_HeroShot": {
+    "Product": "प्रवेश द्वार पर लगी डोरबेल, लेंस केंद्र में",
+    "Background": "आधुनिक प्रवेश द्वार सहज ग्रे"
+  },
+  "Frame2_CloseUp": {
+    "Focus": "कैमरा लेंस की स्पष्टता, माइक्रोफोन ग्रिल, बटन तंत्र, वेदर सील, LED इंडिकेटर लाइटें, माउंटिंग ब्रैकेट"
+  },
+  "Frame3_BrandEnvironment": {
+    "Setting": "स्मार्ट होम प्रवेश सौंदर्य, आधुनिक सुरक्षा",
+    "Props": {
+      "Background": "सामने के दरवाजे की बनावट",
+      "Surface": "पोर्च क्षेत्र"
+    }
+  },
+  "Frame4_InUse": {
+    "Interaction": "मालिक को फोन पर सूचना मिल रही है, दो-तरफा बातचीत का इशारा",
+    "Styling": "स्मार्ट होम सुरक्षा इंटरैक्शन"
+  },
+  "Frame5_IsometricGrid": {
+    "Count": "ऐप इंटरफेस डिस्प्ले के साथ डोरबेल",
+    "Arrangement": "स्मार्ट एंट्री सिस्टम का गठन"
+  },
+  "Frame6_Levitating": {
+    "Concept": "सुरक्षा क्षेत्र के विज़ुअलाइज़ेशन के साथ तैरती हुई डोरबेल"
+  },
+  "Frame7_DetailExtreme": {
+    "Focus": "चेहरे की पहचान सेंसर, माइक्रोफोन की गुणवत्ता, स्पीकर आउटपुट, बैटरी बैकअप, वाईफ़ाई एंटीना, मोशन सेंसर रेंज"
+  },
+  "Frame8_EditorialUnexpected": {
+    "Concept": "घर के संरक्षक के रूप में डोरबेल, सुरक्षा नेटवर्क विज़ुअलाइज़ेशन",
+    "Materials": "स्मार्ट सुरक्षा इकोसिस्टम"
+  },
+  "Frame9_WideUseScenario": {
+    "Location": "सुरक्षा के साथ पूर्ण स्मार्ट होम प्रवेश",
+    "Props": ["स्मार्ट लॉक", "प्रवेश लाइट", "डोर मैट", "प्लांटर्स", "डोर हार्डवेयर", "सुरक्षा कैमरा"]
+  },
+  "CameraStyle": {
+    "ColorPalette": "डोरबेल काली, कैमरा लेंस नीला, LED लाइटें, दरवाजे का रंग",
+    "Mood": "स्मार्ट सुरक्षा, घर का प्रवेश, आधुनिक सुविधा"
+  }
+}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890714990_8c7kb2_G_ATVFcXAAAsNMj.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - स्मार्ट डोरबेल प्रोडक्ट विज़ुअलाइज़ेशन कोलाज प्रॉम्प्ट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [松果先森](https://x.com/songguoxiansen)
+- **स्रोत:** [Twitter Post](https://x.com/songguoxiansen/status/2013130384897421728)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6812)**
+
+---
+
+### No. 102: ई-कॉमर्स मुख्य इमेज - पारदर्शी स्तरित ग्लास सुपरकार मूर्तिकला प्रॉम्प्ट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+एक सुपरकार की यथार्थवादी, रे-ट्रेस्ड इमेज बनाने के लिए एक अत्यधिक तकनीकी JSON प्रॉम्प्ट। कार को लेयर्ड ऑप्टिकल ग्रेड एक्रिलिक ग्लास से बनी टोपोलॉजिकल स्लाइस्ड स्कल्पचर के रूप में प्रस्तुत किया गया है, जिसमें आंतरिक यांत्रिक विवरण दिखाई दे रहे हैं। प्रॉम्प्ट पिच-ब्लैक वॉइड बैकग्राउंड के खिलाफ लाइटिंग (रिम लाइटिंग, इंटरनल ग्लो, कॉस्टिक्स) पर जोर देता है, जिससे एक एक्सप्लोडेड व्यू एस्थेटिक बनता है।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+  "prompt_configuration": {
+    "parameters": {
+      "car_model": "{argument name=\"car model\" default=\"SUPERCAR MODEL\"}",
+      "material_color": "{argument name=\"material color\" default=\"warm amber and deep orange\"}"
+    },
+    "aspect_ratio": "16:9",
+    "viewpoint": "सामने से 3/4 कोण, पूरे वाहन की दृश्यता"
+  },
+  "prompt_payload": {
+    "subject_definition": {
+      "core_subject": "{car_model}",
+      "representation_style": "टोपोलॉजिकल स्लाइस्ड स्कल्पचर, पारदर्शी सामग्री की समानांतर स्टैक्ड शीट्स से निर्मित"
+    },
+    "material_physics": {
+      "medium": "लेयर्ड ऑप्टिकल ग्रेड एक्रिलिक ग्लास",
+      "texture": "लेजर-कट किनारे, वॉल्यूमेट्रिक पारदर्शिता, सबसरफेस स्कैटरिंग",
+      "color_palette": "पारदर्शी {material_color} ग्रेडिएंट, चमकता हुआ आंतरिक अपवर्तन"
+    },
+    "technical_details": {
+      "structure": "रिब्ड लैमिनार संरचना, क्रॉस-सेक्शन प्लेन, परतों के माध्यम से दिखाई देने वाले आंतरिक यांत्रिक विवरण (इंजन ब्लॉक, सस्पेंशन, ट्रांसमिशन)",
+      "fidelity": "अत्यधिक विस्तृत, CAD-जैसी सटीकता, एक्सप्लोडेड व्यू सौंदर्य लेकिन असेंबल किया हुआ"
+    },
+    "lighting_and_atmosphere": {
+      "environment": "घोर काला शून्य पृष्ठभूमि, अनंत डार्क स्टूडियो",
+      "lighting_setup": "ग्लास के किनारों को पकड़ने के लिए रिम लाइटिंग, आंतरिक वॉल्यूमेट्रिक चमक, कॉस्टिक, सिनेमैटिक हाई कंट्रास्ट"
+    },
+    "rendering_engine": {
+      "style": "ऑक्टेन रेंडर, रे ट्रेसिंग, 8k रेजोल्यूशन, फोटोरीलिस्टिक मटेरियल प्रॉपर्टीज, मैक्रो फोटोग्राफी डेप्थ ऑफ फील्ड"
+    }
+  },
+  "negative_prompt": [
+    "ठोस धातु का शरीर",
+    "अपारदर्शी पेंट",
+    "कार्टून",
+    "चित्रण",
+    "विकृत पहिए",
+    "कटा हुआ फ्रेम",
+    "दिन का प्रकाश",
+    "फोटोग्राफर का प्रतिबिंब"
+  ]
+}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804263037_da8uj6_G--zMlXXYAEyetJ.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - पारदर्शी स्तरित ग्लास सुपरकार मूर्तिकला प्रॉम्प्ट - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804263002_8omzrs_G--zMqUWEAADVF1.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - पारदर्शी स्तरित ग्लास सुपरकार मूर्तिकला प्रॉम्प्ट - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804263805_3sf4w4_G--zMlfXMAAav79.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - पारदर्शी स्तरित ग्लास सुपरकार मूर्तिकला प्रॉम्प्ट - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804264278_z57ws5_G--zMiCW8AAx8Ze.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - पारदर्शी स्तरित ग्लास सुपरकार मूर्तिकला प्रॉम्प्ट - Image 4">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Lloyd Creates](https://x.com/lloydcreates)
+- **स्रोत:** [Twitter Post](https://x.com/lloydcreates/status/2013024593246568485)
+- **प्रकाशित:** 18 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6587)**
+
+---
+
+### No. 103: ई-कॉमर्स मुख्य इमेज - सामान्य लक्जरी उत्पाद हीरो शॉट प्रॉम्प्ट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+एक लक्जरी उत्पाद का हीरो शॉट बनाने के लिए एक सरल, सामान्य निर्देश, जिसमें यह निहित है कि उपयोगकर्ता को उत्पाद का विवरण प्रदान करना चाहिए।
+
+#### 📝 प्रॉम्पट
+
+```
+इस प्रॉम्प्ट का उपयोग करके एक लक्ज़री प्रोडक्ट हीरो शॉट बनाएँ 👇
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804205123_px1nxv_G-9TgfNbgAA8ntT.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - सामान्य लक्जरी उत्पाद हीरो शॉट प्रॉम्प्ट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Amira Zairi](https://x.com/azed_ai)
+- **स्रोत:** [Twitter Post](https://x.com/azed_ai/status/2012919379575570766)
+- **प्रकाशित:** 18 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6508)**
+
+---
+
+### No. 104: ई-कॉमर्स मुख्य इमेज - कोज़ी निट इंडस्ट्रियल डिज़ाइन प्रॉम्प्ट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+यह प्रॉम्प्ट किसी भी निर्दिष्ट वस्तु को ऐसे प्रस्तुत करने के लिए डिज़ाइन किया गया है जैसे कि वह पूरी तरह से मोटे ऊनी धागे से हाथ से बुनी गई हो, जिसमें स्कैंडिनेवियाई हाइग एस्थेटिक्स को औद्योगिक डिज़ाइन के साथ मिलाया गया है। यह यार्न की नरम बनावट को उजागर करने के लिए दृश्यमान टांकों, केबल निट पैटर्न, गर्म रोशनी और अल्ट्रा-हाई रिज़ॉल्यूशन पर ज़ोर देता है।
+
+#### 📝 प्रॉम्पट
+
+```
+एक {argument name="object" default="[OBJECT]"} जिसे ऐसा दर्शाया गया है मानो वह पूरी तरह से मोटे ऊनी धागे से हाथ से बुना गया हो, नरम शिल्प होने के बावजूद असंभव रूप से कार्यात्मक दिख रहा है। इसमें स्पष्ट टाँके, पकड़ वाले क्षेत्रों पर केबल निट पैटर्न, जहाँ लचीलेपन की आवश्यकता है वहाँ रिबिंग, और धागे के सिरे करीने से अंदर किए हुए हैं। इसे एक आरामदायक जीवनशैली वाली पृष्ठभूमि या साफ ऊन-बनावट वाले स्टूडियो के सामने रखा गया है। इसमें स्कैंडिनेवियाई हाइगे औद्योगिक डिज़ाइन से मिलता है। गर्म नरम रोशनी धागे की बनावट, हस्तनिर्मित गुणवत्ता, मशीनरी की बेतुकी कोज़ीनेस पर जोर देती है। टाँके के विवरण पर तीखा फोकस, गर्म संतृप्त फाइबर रंग, जीवनशैली उत्पाद सौंदर्यशास्त्र, अल्ट्रा-हाई रिज़ॉल्यूशन, कठोर को नरम बनाया गया।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804224845_ln7rbo_G-7ORciXsAAtAR7.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - कोज़ी निट इंडस्ट्रियल डिज़ाइन प्रॉम्प्ट - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804224837_cp3qvl_G-7OWw3XUAAzd1l.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - कोज़ी निट इंडस्ट्रियल डिज़ाइन प्रॉम्प्ट - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804224863_8ssifo_G-7Ogj5XgAAlFtT.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - कोज़ी निट इंडस्ट्रियल डिज़ाइन प्रॉम्प्ट - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804226001_g1x8cv_G-7OpVTWwAAYDCQ.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - कोज़ी निट इंडस्ट्रियल डिज़ाइन प्रॉम्प्ट - Image 4">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Alexandra Aisling](https://x.com/AllaAisling)
+- **स्रोत:** [Twitter Post](https://x.com/AllaAisling/status/2012909092210381048)
+- **प्रकाशित:** 18 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6537)**
+
+---
+
+### No. 105: ई-कॉमर्स मुख्य इमेज - एक पेन की अति-यथार्थवादी उत्पाद फोटोग्राफी
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+एक प्रीमियम बॉलपॉइंट पेन की अति-यथार्थवादी, 8K पेशेवर स्टूडियो उत्पाद फ़ोटोग्राफ बनाने के लिए एक प्रॉम्प्ट। इसका मुख्य फोकस मेटैलिक टेक्सचर, उत्कीर्ण विवरण और सॉफ्ट सिनेमैटिक लाइटिंग तथा मिनिमलिस्ट लक्ज़री बैकग्राउंड का उपयोग करके यथार्थवादी प्रतिबिंबों को प्रदर्शित करना है, जो हाई-एंड कमर्शियल विज्ञापन के लिए आदर्श है।
+
+#### 📝 प्रॉम्पट
+
+```
+एक प्रीमियम बॉलपॉइंट पेन की अल्ट्रा-रियलिस्टिक प्रोफेशनल स्टूडियो प्रोडक्ट फोटोग्राफी, जो एक साफ परावर्तक सतह पर बिल्कुल बीच में रखी है।
+पेन को सुंदरता के लिए थोड़ा तिरछा रखा गया है, जिसमें धातु की बनावट, नक्काशीदार विवरण और यथार्थवादी प्रतिबिंब दिखाई दे रहे हैं।
+शिल्प कौशल पर जोर देने के लिए सूक्ष्म हाइलाइट्स और शैडो के साथ सॉफ्ट सिनेमैटिक लाइटिंग।
+स्मूथ ग्रेडिएंट टोन के साथ मिनिमलिस्ट लक्जरी बैकग्राउंड।
+हाई-एंड कमर्शियल विज्ञापन शैली, हाइपर डिटेल्ड सामग्री, शार्प फोकस, डेप्थ ऑफ फील्ड, एडिटोरियल प्रोडक्ट शॉट।
+कोई टेक्स्ट नहीं, कोई वॉटरमार्क नहीं, कोई ब्लर नहीं।
+छवि का आकार: 3:4
+रिज़ॉल्यूशन: 8K
+शैली: प्रीमियम, आधुनिक, मिनिमलिस्ट, लक्जरी ब्रांडिंग
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804308646_mr7mc5_G-8OLh_XYAEzJfc.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - एक पेन की अति-यथार्थवादी उत्पाद फोटोग्राफी - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Milo](https://x.com/Milo_Bahi_02)
+- **स्रोत:** [Twitter Post](https://x.com/Milo_Bahi_02/status/2012843154928783620)
+- **प्रकाशित:** 18 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6647)**
+
+---
+
+### No. 106: ई-कॉमर्स मुख्य इमेज - माइक्रो वर्ल्ड डिस्कवरी प्रोडक्ट फ़ोटोग्राफ़ी प्रॉम्प्ट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+उत्पाद फ़ोटोग्राफ़ी के लिए एक रचनात्मक प्रॉम्प्ट जो एक मानक उत्पाद को एक लघु दुनिया के भीतर एक विशाल संरचना में बदल देता है। यह AI को सीढ़ियों और पैदल रास्तों का उपयोग करके बड़े उत्पाद के साथ बातचीत करने वाले छोटे लोगों को उत्पन्न करने का निर्देश देता है, जिसमें पैमाने के अंतर, नरम वायुमंडलीय धुंध और एक चंचल लेकिन प्रीमियम कहानी कहने की शैली पर जोर दिया गया है।
+
+#### 📝 प्रॉम्पट
+
+```
+[PRODUCT] एक लघु दुनिया के भीतर एक विशाल संरचना में बदल गया, छोटे लोग इसके साथ बातचीत कर रहे हैं, सीढ़ियाँ, पैदल मार्ग, पैमाने का विरोधाभास, नरम वायुमंडलीय धुंध, चंचल फिर भी प्रीमियम कहानी कहने वाला।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804256685_aueevn_G-8IOTmXIAAQWhR.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - माइक्रो वर्ल्ड डिस्कवरी प्रोडक्ट फ़ोटोग्राफ़ी प्रॉम्प्ट - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804257070_4femui_G-8IWV3XUAAC85c.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - माइक्रो वर्ल्ड डिस्कवरी प्रोडक्ट फ़ोटोग्राफ़ी प्रॉम्प्ट - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804258197_7qntmy_G-8IXb_XsAAKiwP.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - माइक्रो वर्ल्ड डिस्कवरी प्रोडक्ट फ़ोटोग्राफ़ी प्रॉम्प्ट - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804257680_nthi9r_G-8IUNuWAAAtuHv.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - माइक्रो वर्ल्ड डिस्कवरी प्रोडक्ट फ़ोटोग्राफ़ी प्रॉम्प्ट - Image 4">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Aleena Amir](https://x.com/aleenaamiir)
+- **स्रोत:** [Twitter Post](https://x.com/aleenaamiir/status/2012837083627319764)
+- **प्रकाशित:** 18 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6580)**
+
+---
+
+### No. 107: ई-कॉमर्स मुख्य इमेज - अत्यंत-वास्तविक केले कारमेल टार्ट फ़ूड फ़ोटोग्राफ़ी प्रॉम्प्ट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+एक केले के कारमेल टार्ट की अत्यधिक विस्तृत प्रॉम्प्ट, जो अति-यथार्थवादी, सिनेमैटिक फ़ूड फ़ोटोग्राफ़ी उत्पन्न करने के लिए है। यह सामग्री, बनावट, प्रकाश व्यवस्था (गोल्डन आवर), पृष्ठभूमि तत्वों (अन्य डेसर्ट) और लक्जरी डेसर्ट सौंदर्यशास्त्र के लिए तकनीकी कैमरा सेटिंग्स (Sony A1 85mm f/1.4) को निर्दिष्ट करता है।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+"prompt": "ताज़े बेक किए गए केले के कारमेल टार्ट की अल्ट्रा-रियलिस्टिक क्लोज-अप फ़ूड फ़ोटोग्राफ़ी, परतदार बनावट वाला देहाती सुनहरा-भूरा पेस्ट्री शेल, क्रीमी कारमेल कस्टर्ड से भरा हुआ, हल्के से टोर्च किए गए पूरी तरह से कटे हुए पके केले से सजाया गया, सुनहरी कारमेल सॉस से ड्रिज़ल किया हुआ, कुचले हुए पिस्ता और छोटे चॉकलेट कर्ल से छिड़का हुआ, एक चम्मच से एक हिस्सा निकाला जा रहा है जिसमें क्रीमी कारमेल और केले की परतों का रसीला क्रॉस-सेक्शन दिख रहा है, गर्म बेकरी का वातावरण, अन्य मिठाइयों को दर्शाने वाला नरम बैकग्राउंड ब्लर: चॉकलेट ट्रफल, बेरी के साथ मिनी पावलोवा, और बादाम के फ्लेक्स के साथ क्रोइसैन, लकड़ी का देहाती बोर्ड सतह, गोल्डन आवर लाइटिंग, सॉफ्ट बोकेह, लक्जरी डेसर्ट सौंदर्य, अत्यधिक विस्तृत बनावट, फोटोरियलिस्टिक, सिनेमैटिक फ़ूड फ़ोटोग्राफ़ी, 8k रिज़ॉल्यूशन, Sony A1 85mm f/1.4 पर शूट किया गया, टार्ट और चम्मच पर रेज़र-शार्प फोकस, कारमेल ब्राउन, केले के पीले और सूक्ष्म हरे रंग के लहजे के साथ गर्म समृद्ध रंग पैलेट",
+"negative_prompt": "धुंधला, कम रिज़ॉल्यूशन, जेपीईजी आर्टिफैक्ट्स, कार्टून, इलस्ट्रेशन, ड्राइंग, पेंटिंग, प्लास्टिक जैसा दिखना, नकली भोजन, विकृत चम्मच, खराब अनुपात, टेक्स्ट, वॉटरमार्क, हस्ताक्षर, लोगो, अत्यधिक संतृप्त, फीका पड़ा हुआ, कठोर फ्लैश, ठंडी रोशनी, 3डी रेंडर, सीजीआई, खिलौना भोजन, डॉलहाउस मिनिएचर",
+"aspect_ratio": "4:5",
+"seed": -1,
+"cfg_scale": 7.5,
+"steps": 40,
+"sampler": "DPM++ 2M Karras or Euler a",
+"clip_skip": 2
+}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804210387_ve6r9j_G-69KEDW0AAFJpJ.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - अत्यंत-वास्तविक केले कारमेल टार्ट फ़ूड फ़ोटोग्राफ़ी प्रॉम्प्ट - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Waqar Ali](https://x.com/Waqar_sahito01)
+- **स्रोत:** [Twitter Post](https://x.com/Waqar_sahito01/status/2012754075578978700)
+- **प्रकाशित:** 18 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6516)**
+
+---
+
+### No. 108: ई-कॉमर्स मुख्य इमेज - फ़्लोटिंग फ़ूड के लिए मैक्रो प्रोडक्ट फ़ोटोग्राफ़ी
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+नैनो बनाना प्रो (Nano Banana Pro) के लिए एक संक्षिप्त टेक्स्ट प्रॉम्प्ट, जिसमें एक सफेद सीमलेस बैकग्राउंड के सामने एक स्टैक्ड कंपोजिशन में तैरते हुए अवयवों को दर्शाने वाली एक प्रीमियम भोजन विज्ञापन इमेज तैयार की गई है, जिसमें मैक्रो डिटेल और कमर्शियल एडिटोरियल स्टाइल पर जोर दिया गया है।
+
+#### 📝 प्रॉम्पट
+
+```
+प्रीमियम {argument name="food item" default="[Food]"} विज्ञापन, सफेद निर्बाध पृष्ठभूमि, हाई की स्टूडियो लाइटिंग, फ्लोटिंग स्टैक्ड कंपोजिशन, लेविटेटिंग पीस, {argument name="ingredient details" default="[ingredient_bits]"} बिखरे हुए, साफ न्यूनतम लेआउट, सतह पर कुरकुरी नरम छाया, अल्ट्रा रियलिस्टिक, मैक्रो प्रोडक्ट फोटोग्राफी, 100mm लेंस लुक, f/8 शार्प फोकस, सूक्ष्म टेक्सचर डिटेल, एडिटोरियल कमर्शियल, 8k
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804278441_4mxmy7_G-6l3LuXwAAcPza.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - फ़्लोटिंग फ़ूड के लिए मैक्रो प्रोडक्ट फ़ोटोग्राफ़ी - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804278584_8cxrej_G-6l3NhWEAAFJD1.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - फ़्लोटिंग फ़ूड के लिए मैक्रो प्रोडक्ट फ़ोटोग्राफ़ी - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804278726_xhgx5l_G-6l3PkXkAEQtX-.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - फ़्लोटिंग फ़ूड के लिए मैक्रो प्रोडक्ट फ़ोटोग्राफ़ी - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804279887_riv44a_G-6l3RtXoAAZlEH.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - फ़्लोटिंग फ़ूड के लिए मैक्रो प्रोडक्ट फ़ोटोग्राफ़ी - Image 4">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Meem](https://x.com/mehvishs25)
+- **स्रोत:** [Twitter Post](https://x.com/mehvishs25/status/2012728463443251526)
+- **प्रकाशित:** 18 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6608)**
+
+---
+
+### No. 109: ई-कॉमर्स मुख्य इमेज - अति-यथार्थवादी व्यावसायिक खाद्य फोटोग्राफी प्रॉम्प्ट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+अत्यधिक यथार्थवादी व्यावसायिक खाद्य फोटोग्राफी बनाने के लिए एक विस्तृत प्रॉम्प्ट, विशेष रूप से उच्च रिज़ॉल्यूशन, तीव्र फोकस और नियंत्रित स्टूडियो लाइटिंग पर केंद्रित है ताकि सामग्री के हवा में जमे हुए एक्शन को कैप्चर किया जा सके। यह प्रॉम्प्ट आउटपुट सेटिंग्स और सौंदर्य संबंधी विवरणों पर सटीक नियंत्रण के लिए JSON का उपयोग करके संरचित है।
+
+#### 📝 प्रॉम्पट
+
+```
+"रिज़ॉल्यूशन": "{argument name="resolution" default="8K UHD"}",
+
+"आस्पेक्ट_रेशियो": "3:4",
+
+{ "इमेज_स्टाइल": "{argument name="image style" default="hyper-realistic commercial food photography"}", "क्वालिटी": "अल्ट्रा-हाई डिटेल, शार्प फोकस, स्टूडियो-ग्रेड क्लैरिटी", "लाइटिंग": "सॉफ्ट लेकिन कंट्रोल्ड स्टूडियो लाइटिंग जिसमें विज़िबल हाइलाइट्स और स्प्लैश डेफ़िनिशन हो", "मोशन": "हवा में जमी हुई हरकत, सामग्री निलंबित",
+
+"ग्लोबल_सेटिंग्स": {
+
+"बैकग्राउंड_स्टाइल": "सॉलिड या स्मूद ग्रेडिएंट बैकग्राउंड, रंग मॉड्यूल के अनुसार अलग-अलग", 
+"कैमरा": "हाई-स्पीड फोटोग्राफी लुक, शैलो से मीडियम डेप्थ ऑफ़ फील्ड", "पोस्ट_प्रोसेसिंग": "संतुलित कंट्रास्ट, प्राकृतिक सैचुरेशन, कोई आर्टिफिशियल ग्लो नहीं" }}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768717588616_6tvblq_G-4KPKGWsAEk3FE.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - अति-यथार्थवादी व्यावसायिक खाद्य फोटोग्राफी प्रॉम्प्ट - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768717588696_15yk0k_G-4KPJqWoAAzMee.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - अति-यथार्थवादी व्यावसायिक खाद्य फोटोग्राफी प्रॉम्प्ट - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768717588636_hmnjxa_G-4KPJhXsAAoIPq.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - अति-यथार्थवादी व्यावसायिक खाद्य फोटोग्राफी प्रॉम्प्ट - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768717590696_ewqa6m_G-4KPKCW0AEHtnA.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - अति-यथार्थवादी व्यावसायिक खाद्य फोटोग्राफी प्रॉम्प्ट - Image 4">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Oogie](https://x.com/oggii_0)
+- **स्रोत:** [Twitter Post](https://x.com/oggii_0/status/2012557350591434765)
+- **प्रकाशित:** 17 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6493)**
+
+---
+
+### No. 110: ई-कॉमर्स मुख्य इमेज - अत्यधिक यथार्थवादी वाणिज्यिक फ़ूड फ़ोटोग्राफी
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+एक तकनीकी प्रॉम्प्ट जो हाइपर-रियलिस्टिक कमर्शियल फ़ूड फ़ोटोग्राफ़ी पर केंद्रित है, विशेष रूप से हाई-स्पीड कैमरा एस्थेटिक्स और नियंत्रित स्टूडियो लाइटिंग के साथ सामग्री के जमे हुए मिड-एयर एक्शन को कैप्चर करता है।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+'resolution': '8K UHD',
+'aspect_ratio': '3:4',
+'image_style': 'हाइपर-रियलिस्टिक कमर्शियल फ़ूड फ़ोटोग्राफ़ी',
+'global_settings': {
+'quality': 'अल्ट्रा-हाई डिटेल, शार्प फ़ोकस, स्टूडियो-ग्रेड क्लैरिटी',
+'lighting': 'सॉफ्ट लेकिन कंट्रोल्ड स्टूडियो लाइटिंग जिसमें विज़िबल हाइलाइट्स और स्प्लैश डेफ़िनिशन हो',
+'motion': 'हवा में जमी हुई हरकत, सामग्री निलंबित',
+'background_style': 'सॉलिड या स्मूथ ग्रेडिएंट बैकग्राउंड, रंग मॉड्यूल के अनुसार अलग-अलग',
+'camera': 'हाई-स्पीड फ़ोटोग्राफ़ी लुक, शैलो से मीडियम डेप्थ ऑफ़ फ़ील्ड',
+'post_processing': 'संतुलित कंट्रास्ट, नेचुरल सैचुरेशन, कोई आर्टिफिशियल ग्लो नहीं'
+}}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768717518115_xlrzuh_G-3tFT8aAAAhglp.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - अत्यधिक यथार्थवादी वाणिज्यिक फ़ूड फ़ोटोग्राफी - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768717518114_mzz1pn_G-3tFTAbkAEXFia.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - अत्यधिक यथार्थवादी वाणिज्यिक फ़ूड फ़ोटोग्राफी - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768717518102_8djjav_G-3tFTtakAI0WQ3.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - अत्यधिक यथार्थवादी वाणिज्यिक फ़ूड फ़ोटोग्राफी - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768717519186_r2eeu3_G-3tFVWasAAjgWp.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - अत्यधिक यथार्थवादी वाणिज्यिक फ़ूड फ़ोटोग्राफी - Image 4">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [𝐌](https://x.com/Strength04_X)
+- **स्रोत:** [Twitter Post](https://x.com/Strength04_X/status/2012525300761133195)
+- **प्रकाशित:** 17 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6389)**
+
+---
+
+### No. 111: ई-कॉमर्स मुख्य इमेज - लक्ज़री कोरियन हनबोक प्रोडक्ट मॉकअप (सिमेट्रिकल फ्लैट ले)
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+एक अत्यधिक विशिष्ट प्रॉम्प्ट जिसे पारंपरिक कोरियाई हनबोक वस्तुओं का एक लक्ज़री उत्पाद मॉकअप तैयार करने के लिए डिज़ाइन किया गया है, जिसमें एक सममित, केंद्रित फ़्लैट-ले कंपोज़िशन है। इसमें एक सहज, शुद्ध सफेद पृष्ठभूमि और केंद्रीय गहरे लाल रेशम के जियोगोरी से लेकर बोकजुमेओनी और बिन्येओ जैसे आसपास के सामान तक, हर वस्तु के स्थान, रंग और बनावट का सावधानीपूर्वक विवरण दिया गया है, जिसका लक्ष्य एक संतुलित, संपादकीय वाणिज्यिक फोटोग्राफी शैली है।
+
+#### 📝 प्रॉम्पट
+
+```
+एक शानदार कोरियाई पारंपरिक हनबोक (한복) उत्पाद मॉकअप, जिसमें एक सहज सफेद पृष्ठभूमि पर पूरी तरह से संतुलित केंद्रीय संरचना है।
+
+कैनवास और पृष्ठभूमि - महत्वपूर्ण:
+- सहज अनंत सफेद पृष्ठभूमि पूरे फ्रेम को किनारे से किनारे तक भरती है
+- पृष्ठभूमि कोने से कोने तक फैली हुई है जिसमें कोई दृश्यमान सीमा नहीं है
+- पूरे कैनवास पर स्वच्छ गर्म सफेद (#FFFAF5) निरंतर समान टोन
+- कोई विगनेटिंग नहीं, कोई फॉलऑफ नहीं, किनारों पर कोई कालापन नहीं
+- सभी चार कोने रंग और चमक में समान
+- बाएं से दाएं, ऊपर से नीचे तक पूरी छवि में समान एक्सपोजर
+संरचना - सममित केंद्रीय लेआउट:
+- पूर्ण केंद्र अक्ष संरेखण
+- बाएं और दाएं किनारों पर समान दृश्य भार
+- उत्पाद त्रिकोणीय पदानुक्रम में व्यवस्थित
+- उत्पादों और फ्रेम किनारों के बीच न्यूनतम 10% मार्जिन
+पिछली पंक्ति (शीर्ष केंद्र):
+- केंद्र-पीछे: सोने के डैनचेओंग बॉर्डर वाला मैट ब्लैक गिफ्ट बॉक्स, 연꽃문 कमल उभरा हुआ, सोने में "한스타일 Hstyle"
+- बाएं-पीछे: सोने के ताएगुक प्रतीक वाला क्रीम शॉपिंग बैग
+- दाएं-पीछे: सोने के क्रेन पैटर्न के साथ क्रीम रेशम की परत दिखाने वाला खुला बॉक्स
+मध्य पंक्ति (केंद्र नायक):
+- ठीक केंद्र: क्रीम रेशम के कपड़े पर सोने की peony कढ़ाई वाला गहरा लाल रेशमी हनबोक जियोगोरी (저고리), आस्तीन सममित रूप से फैले हुए, सफेद कॉलर (동정) दिखाई दे रहा है
+सामने की पंक्ति (समान रूप से दूरी पर):
+- बाएं: बेर के फूल वाला पारंपरिक पंखा (부채)
+- केंद्र-बाएं: बेर के फूल की टहनी
+- केंद्र: सोने के 福 वाला शाही नीला बोकजुमेओनी (복주머니)
+- केंद्र-दाएं: क्रीम कुशन पर सोने का बिन्येओ (비녀)
+- दाएं: बेर के फूल की टहनी
+प्रकाश व्यवस्था:
+- नरम विसरित ऊपरी प्रकाश व्यवस्था
+- सभी कोनों और किनारों सहित समान रोशनी
+- फ्रेम किनारों की ओर कोई दिशात्मक छाया नहीं
+- पूरे फ्रेम में लगातार चमक
+कैमरा:
+- सीधे शॉट, कैमरा पूरी तरह से केंद्रित
+- 4:5 आस्पेक्ट रेशियो
+- सभी किनारों से सुरक्षित मार्जिन के साथ बने उत्पाद
+- पूर्ण फ्रेम पृष्ठभूमि कवरेज
+शैली: संतुलित संपादकीय विलासिता, कोरियाई विरासत, वाणिज्यिक उत्पाद फोटोग्राफी
+नकारात्मक संकेत: विगनेटिंग, काले कोने, असमान पृष्ठभूमि, कटे हुए किनारे, ग्रेडिएंट फॉलऑफ, दृश्यमान पृष्ठभूमि के किनारे, सीमाओं पर असंगत प्रकाश व्यवस्था
+नीचे दाएं कोने में छोटे सुनहरे अक्षरों में एक स्टाइलिश हस्तलिखित हस्ताक्षर "Willy"।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768717573973_la4jzd_G-3I-OnXgAAXBks.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - लक्ज़री कोरियन हनबोक प्रोडक्ट मॉकअप (सिमेट्रिकल फ्लैट ले) - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Willy](https://x.com/jw660227)
+- **स्रोत:** [Twitter Post](https://x.com/jw660227/status/2012485594723848458)
+- **प्रकाशित:** 17 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6472)**
+
+---
+
+### No. 112: ई-कॉमर्स मुख्य इमेज - कॉफी और चॉकलेट की अल्ट्रा-सिनेमैटिक स्प्लैश फोटोग्राफी
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+प्रीमियम कैफे विज्ञापन के लिए डिज़ाइन किया गया, हवा में तैरते कॉफी तत्वों की एक अत्यधिक विस्तृत JSON प्रॉम्प्ट, जो एक अल्ट्रा-सिनेमैटिक, वर्टिकल छवि उत्पन्न करता है। यह कैस्केडिंग कॉफी बीन्स, तैरते चॉकलेट बॉनबॉन, घूमती हुई लट्टे आर्ट और दूध व एस्प्रेसो के जमे हुए छींटों को निर्दिष्ट करता है, जिसमें हाइपर-रियलिज्म के लिए नाटकीय उच्च-कंट्रास्ट स्टूडियो लाइटिंग और मैक्रो फोटोग्राफी विवरण का उपयोग किया गया है।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+  "composition": {
+    "orientation": "vertical",
+    "style": "ultra-cinematic",
+    "scene_type": "mid-air suspended elements",
+    "depth_of_field": "cinematic shallow depth"
+  },
+  "subject": {
+    "main_elements": [
+      "गिरते हुए भुने हुए कॉफ़ी बीन्स",
+      "तैरते हुए चॉकलेट बॉनबॉन",
+      "हवा में घूमती हुई लट्टे आर्ट के साथ कॉफ़ी कप",
+      "गति में जमे हुए दूध के छींटे",
+      "गति में जमे हुए एस्प्रेसो के छींटे",
+      "हवा में उड़ते हुए महीन कॉफ़ी ग्राउंड्स"
+    ],
+    "motion_state": "frozen action splash photography"
+  },
+  "color_palette": {
+    "primary_colors": [
+      "गहरा कॉफ़ी ब्राउन",
+      "गर्म क्रीम",
+      "एस्प्रेसो ब्लैक"
+    ],
+    "background": "गहरा मखमली काला"
+  },
+  "lighting": {
+    "type": "dramatic high-contrast studio lighting",
+    "highlights": "तरल पदार्थों पर चमकदार प्रतिबिंब",
+    "shadows": "गहरी सिनेमाई छायाएँ"
+  },
+  "texture_detail": {
+    "liquids": [
+      "चमकदार दूध के छींटे",
+      "चमकदार एस्प्रेसो के छींटे",
+      "माइक्रो-डिटेल के साथ क्रेमा के बुलबुले"
+    ],
+    "solids": [
+      "मैट भुने हुए कॉफ़ी बीन्स",
+      "चिकनी चॉकलेट बॉनबॉन सतहें",
+      "महीन दानेदार कॉफ़ी ग्राउंड्स"
+    ]
+  },
+  "photography_style": {
+    "genre": "प्रीमियम कैफे विज्ञापन",
+    "aesthetic": "एडिटोरियल स्प्लैश फोटोग्राफी",
+    "clarity": "क्रिस्टल क्लियर अल्ट्रा-डिटेल्ड"
+  },
+  "camera": {
+    "camera_model": "Nikon D850 (virtual)",
+    "lens": "105mm macro",
+    "aperture": "f/4.0",
+    "focus": "बैकग्राउंड फॉलऑफ के साथ शार्प सब्जेक्ट फोकस"
+  },
+  "render_quality": {
+    "detail_level": "हाइपर-डिटेल्ड",
+    "realism": "फोटोरियलिस्टिक",
+    "finish": "हाई-एंड कमर्शियल आउटपुट"
+  }
+}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768631177621_l8dp06_G-0YhclaQAEgsW-.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - कॉफी और चॉकलेट की अल्ट्रा-सिनेमैटिक स्प्लैश फोटोग्राफी - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768631177668_8j4gck_G-0YhemaQAAlZOq.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - कॉफी और चॉकलेट की अल्ट्रा-सिनेमैटिक स्प्लैश फोटोग्राफी - Image 2">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Sharon Riley](https://x.com/Just_sharon7)
+- **स्रोत:** [Twitter Post](https://x.com/Just_sharon7/status/2012291576119312710)
+- **प्रकाशित:** 16 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6319)**
+
+---
+
+### No. 113: ई-कॉमर्स मुख्य इमेज - गॉरमेट चॉकलेट कलेक्शन 2x2 ग्रिड
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+गॉरमेट चॉकलेट पर केंद्रित उच्च-रिज़ॉल्यूशन वाली पेशेवर फ़ूड फ़ोटोग्राफ़ी के 2x2 ग्रिड कोलाज बनाने के लिए एक संरचित प्रॉम्प्ट। प्रत्येक पैनल चॉकलेट के एक अलग पहलू (बार, ट्रफ़ल्स, फ़ॉन्ड्यु और बनाने की प्रक्रिया) को दर्शाता है, जिसमें एक आकर्षक और स्वादिष्ट मूड बनाने के लिए प्रकाश व्यवस्था (नरम, विसरित स्टूडियो लाइट) और रंग योजना (गहरे भूरे, गहरे लाल) निर्दिष्ट की गई है।
+
+#### 📝 प्रॉम्पट
+
+```
+{
+  "image_metadata": {
+    "title": "गॉरमेट चॉकलेट कलेक्शन",
+    "layout": "चार-पैनल ग्रिड (2x2 कोलाज)",
+    "theme": "पाक कला और कन्फेक्शनरी",
+    "image_type": "उच्च-रिज़ॉल्यूशन पेशेवर खाद्य फोटोग्राफी"
+  },
+  "panels": [
+    {
+      "position": "top_left",
+      "subject": "कारीगर डार्क चॉकलेट बार",
+      "details": {
+        "base": "डार्क चॉकलेट की दो मोटी स्लैब",
+        "toppings": ["साबुत बादाम", "अखरोट के आधे टुकड़े", "सूखे क्रैनबेरी", "काजू"],
+        "surface": "देहाती, मौसम से प्रभावित लकड़ी की मेज",
+        "composition": "बनावट को उजागर करने वाला क्लोज-अप एंगल्ड शॉट"
+      }
+    },
+    {
+      "position": "top_right",
+      "subject": "विभिन्न प्रकार के चॉकलेट ट्रफल्स का डिब्बा",
+      "details": {
+        "packaging": "क्रीम बेस के साथ सुरुचिपूर्ण गहरा भूरा उपहार बॉक्स",
+        "varieties": [
+          "मिल्क चॉकलेट के घुमाव",
+          "सफेद चॉकलेट धारीदार ट्रफल्स",
+          "कोको-धूल वाले डार्क चॉकलेट बॉल्स",
+          "सोने की पत्ती से सजे चौकोर टुकड़े",
+          "हेज़लनट-टॉप वाले प्रालिन"
+        ],
+        "quantity": "व्यक्तिगत पेपर लाइनर्स में 12 दृश्यमान हस्तनिर्मित टुकड़े"
+      }
+    },
+    {
+      "position": "bottom_left",
+      "subject": "चॉकलेट फोंड्यू फाउंटेन",
+      "details": {
+        "fountain": "बहते हुए पिघले हुए मिल्क चॉकलेट के साथ टियर वाला स्टेनलेस स्टील फाउंटेन",
+        "dipping_items": ["{argument name=\"dipping item 1\" default=\"ताज़ी लाल स्ट्रॉबेरी\"}", "{argument name=\"dipping item 2\" default=\"सफेद और गुलाबी फूले हुए मार्शमैलो\"}"],
+        "background": "अधिक मिठाइयों को दर्शाने वाली नरम बोकेह (धुंधली) पृष्ठभूमि",
+        "vibe": "डेज़र्ट पार्टी या लक्जरी बुफे सेटिंग"
+      }
+    },
+    {
+      "position": "bottom_right",
+      "subject": "चॉकलेट बनाने की प्रक्रिया",
+      "details": {
+        "person": "सफेद पेशेवर पाक वर्दी में शेफ",
+        "action": "एक धातु के जग से साफ पॉलीकार्बोनेट मोल्ड्स में टेम्पर्ड तरल चॉकलेट डालना",
+        "equipment": ["चॉकलेट मोल्ड्स", "मिक्सिंग बाउल्स", "पेशेवर किचन काउंटर"],
+        "focus": "चॉकलेट टेम्परिंग में सटीकता और शिल्प कौशल"
+      }
+    }
+  ],
+  "aesthetic_summary": {
+    "lighting": "खाद्य बनावट को बढ़ाने के लिए नरम, विसरित स्टूडियो लाइटिंग",
+    "color_scheme": "समृद्ध भूरे रंग, गहरे लाल रंग, क्रीमी सफेद और गर्म लकड़ी के टोन",
+    "overall_mood": "भोगपूर्ण, परिष्कृत और स्वादिष्ट"
+  }
+}
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768631150315_8xogzk_G-y5TM2agAA8q6n.jpg" width="600" alt="ई-कॉमर्स मुख्य इमेज - गॉरमेट चॉकलेट कलेक्शन 2x2 ग्रिड - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Bahar azam](https://x.com/BaharAzamm561)
+- **स्रोत:** [Twitter Post](https://x.com/BaharAzamm561/status/2012186879136035098)
+- **प्रकाशित:** 16 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6284)**
+
+---
+
+### No. 114: गेम एसेट - स्टाइल ट्रांसफर और स्टोरीबोर्ड जनरेशन के लिए वर्कफ़्लो
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+यह कोई एक प्रॉम्प्ट नहीं है, बल्कि स्टाइल ट्रांसफर और स्टोरीबोर्ड बनाने के लिए नैनो बनाना प्रो (Nano Banana Pro) का उपयोग करके एक बहु-चरणीय वर्कफ़्लो का विवरण है, जिसमें वांछित स्टाइल ('फुला हुआ' कैरेक्टर) के लिए एक कैरेक्टर इमेज और एक रेफरेंस इमेज दोनों की आवश्यकता होती है।
+
+#### 📝 प्रॉम्पट
+
+```
+मेरे कैरेक्टर की वास्तविक इमेज + एक "फुले हुए" कैरेक्टर की रेफरेंस इमेज
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890736096_xfe39s_G_C2IC_XgAA2YbQ.jpg" width="600" alt="गेम एसेट - स्टाइल ट्रांसफर और स्टोरीबोर्ड जनरेशन के लिए वर्कफ़्लो - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890736113_3oxikz_G_C2IDAWsAAyRJ2.jpg" width="600" alt="गेम एसेट - स्टाइल ट्रांसफर और स्टोरीबोर्ड जनरेशन के लिए वर्कफ़्लो - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890736408_czx7hx_G_C2IDAWUAAhSiy.jpg" width="600" alt="गेम एसेट - स्टाइल ट्रांसफर और स्टोरीबोर्ड जनरेशन के लिए वर्कफ़्लो - Image 3">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [proper](https://x.com/ProperPrompter)
+- **स्रोत:** [Twitter Post](https://x.com/ProperPrompter/status/2013309729167089868)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6836)**
+
+---
+
+### No. 115: गेम एसेट - 2000 के दशक की शुरुआत के वीडियो गेम रेंडर स्टाइल ट्रांसफर
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+एक टेक्स्ट प्रॉम्प्ट जिसे किसी दी गई इमेज को 2000 के दशक की शुरुआत के वीडियो गेम रेंडर के सौंदर्य में बदलने के लिए डिज़ाइन किया गया है, विशेष रूप से माया 4.0 रेंडरिंग के लुक की नकल करते हुए। यह लो-पॉली ज्योमेट्री, लो-रिज़ॉल्यूशन टेक्सचर और दूर की वस्तुओं को धुंधला करने जैसे वायुमंडलीय प्रभावों पर केंद्रित है, जबकि पिक्सेल आर्ट या वॉक्सेल शैलियों से स्पष्ट रूप से बचता है।
+
+#### 📝 प्रॉम्पट
+
+```
+लो पॉली, लो रेस टेक्सचर
+- दूर की वस्तुएं सरल हो जाती हैं और धुंधली दिखती हैं
+- पिक्सेल आर्ट और वॉक्सेल जैसी समस्याओं से बचा जाता है
+- माया 4.0 रेंडरिंग पर आधारित
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890735407_gwm2z0_G_B_Z9fXAAAZLep.jpg" width="600" alt="गेम एसेट - 2000 के दशक की शुरुआत के वीडियो गेम रेंडर स्टाइल ट्रांसफर - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890735785_lglk0f_G_B_hMaW8AAjgyt.jpg" width="600" alt="गेम एसेट - 2000 के दशक की शुरुआत के वीडियो गेम रेंडर स्टाइल ट्रांसफर - Image 2">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [fofr](https://x.com/fofrAI)
+- **स्रोत:** [Twitter Post](https://x.com/fofrAI/status/2013250137661817194)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6837)**
+
+---
+
+### No. 116: गेम एसेट - कैरेक्टर टर्नअराउंड शीट जनरेशन
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+
+#### 📖 विवरण
+
+Nano Banana Pro के साथ उपयोग किया गया एक साधारण टेक्स्ट प्रॉम्प्ट, जो Stable Diffusion से बनाई गई अपलोड की गई स्रोत इमेज के आधार पर एक कैरेक्टर की थ्री-व्यू टर्नअराउंड शीट (सामने, साइड, पीछे) जनरेट करता है। यह दर्शाता है कि कैरेक्टर डिज़ाइन एसेट को तेज़ी से कैसे बनाया जाए।
+
+#### 📝 प्रॉम्पट
+
+```
+कृपया संलग्न लड़की के लिए एक थ्री-व्यू टर्नअराउंड शीट बनाएं।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768890724152_s82h0m_G-_fDj1XYAAA2J-.jpg" width="600" alt="गेम एसेट - कैरेक्टर टर्नअराउंड शीट जनरेशन - Image 1">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Kuchan](https://x.com/kuchan5963)
+- **स्रोत:** [Twitter Post](https://x.com/kuchan5963/status/2013072871703429311)
+- **प्रकाशित:** 19 जनवरी 2026
+- **भाषाएं:** ja
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6824)**
+
+---
+
+### No. 117: गेम एसेट - नाटकीय चरित्र परिवर्तन प्रॉम्प्ट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+
+#### 📖 विवरण
+
+एक नैनो बनाना प्रो प्रॉम्प्ट जिसे मिड क्लोज-अप वाइड-एंगल शॉट्स और एक्सट्रीम, डायनामिक कैमरा एंगल्स का उपयोग करके एक मूल फोटो को चार अलग-अलग फोटोरियलिस्टिक, अल्ट्रा-डिटेल्ड कैरेक्टर स्टाइल में बदलने के लिए डिज़ाइन किया गया है।
+
+#### 📝 प्रॉम्पट
+
+```
+मूल फ़ोटो को एक नाटकीय, फ़ोटोरियलिस्टिक, अति-विस्तृत 4 अलग-अलग शैलियों के पात्रों के सेट में बदलें, जिनमें से प्रत्येक एक मध्य क्लोज-अप वाइड-एंगल शॉट है, जिसमें एक अत्यधिक, गतिशील कैमरा कोण है, जिसमें अलग-अलग पात्र लेंस के ठीक बगल में स्थित हैं और विशाल दिखते हैं।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804342437_nu8lid_G-67I_KW0AA-y2h.jpg" width="600" alt="गेम एसेट - नाटकीय चरित्र परिवर्तन प्रॉम्प्ट - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804342494_29ks18_G-62zL4WAAEtkio.jpg" width="600" alt="गेम एसेट - नाटकीय चरित्र परिवर्तन प्रॉम्प्ट - Image 2">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [ANKIT PATEL 🇮🇳 | AI](https://x.com/Ankit_patel211)
+- **स्रोत:** [Twitter Post](https://x.com/Ankit_patel211/status/2012751932407107585)
+- **प्रकाशित:** 18 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6688)**
+
+---
+
+### No. 118: गेम एसेट - एक घरेलू वस्तु का वास्तुकला के रूप में 3D आइसोमेट्रिक डियोरामा
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+एक साफ़, न्यूनतम 3D आइसोमेट्रिक डियोरामा बनाने के लिए एक प्रॉम्प्ट, जहाँ एक निर्दिष्ट घरेलू वस्तु को एक छोटे वास्तुशिल्प संरचना में बदल दिया जाता है। यह यथार्थवादी सामग्रियों, नरम स्टूडियो लाइटिंग और एक लघु वास्तुशिल्प मॉडल शैली पर ज़ोर देता है।
+
+#### 📝 प्रॉम्पट
+
+```
+एक स्वच्छ, न्यूनतम 3D आइसोमेट्रिक डायोरमा जो एक {argument name="household object" default="HOUSEHOLD OBJECT"} को एक छोटे वास्तुशिल्प ढांचे में बदल रहा है। कार्यात्मक तत्वों को दरवाजों, खिड़कियों और आयतनों में अमूर्त किया गया है, यथार्थवादी सामग्री, नरम स्टूडियो लाइटिंग, गोल किनारे, लघु वास्तुशिल्प मॉडल शैली, तटस्थ पृष्ठभूमि।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804300421_dnjx48_G-6zqv-XgAAiRfz.jpg" width="600" alt="गेम एसेट - एक घरेलू वस्तु का वास्तुकला के रूप में 3D आइसोमेट्रिक डियोरामा - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804300228_vgyh8m_G-6zn0XaUAAJDSL.jpg" width="600" alt="गेम एसेट - एक घरेलू वस्तु का वास्तुकला के रूप में 3D आइसोमेट्रिक डियोरामा - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804300310_bxodc0_G-6zoUpWwAA3YBF.jpg" width="600" alt="गेम एसेट - एक घरेलू वस्तु का वास्तुकला के रूप में 3D आइसोमेट्रिक डियोरामा - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804301814_rfw4oq_G-6zsnAXwAAyVnh.jpg" width="600" alt="गेम एसेट - एक घरेलू वस्तु का वास्तुकला के रूप में 3D आइसोमेट्रिक डियोरामा - Image 4">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Aleena Amir](https://x.com/aleenaamiir)
+- **स्रोत:** [Twitter Post](https://x.com/aleenaamiir/status/2012743833902370831)
+- **प्रकाशित:** 18 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6636)**
+
+---
+
+### No. 119: गेम एसेट - एक कैरेक्टर कॉन्सेप्ट के आधार पर एक आइसोमेट्रिक रूम इलस्ट्रेशन बनाना
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+
+#### 📖 विवरण
+
+एक प्रॉम्प्ट जिसका उपयोग नैनो बनाना प्रो के साथ एक कमरे का आइसोमेट्रिक चित्रण बनाने के लिए किया गया है जो एक विशिष्ट चरित्र के व्यक्तित्व को दर्शाता है, जिसमें चरित्र को छवि से स्पष्ट रूप से बाहर रखा गया है।
+
+#### 📝 प्रॉम्पट
+
+```
+कृपया इस पात्र के कमरे का वर्णन एक काल्पनिक आइसोमेट्रिक चित्रण में करें।
+व्यक्ति का कोई चित्रण अपेक्षित नहीं है।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804335672_ihlc7t_G-6jeQsXAAAjbhJ.jpg" width="600" alt="गेम एसेट - एक कैरेक्टर कॉन्सेप्ट के आधार पर एक आइसोमेट्रिक रूम इलस्ट्रेशन बनाना - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804335434_1znwwv_G-6jbd3XcAA1QBT.jpg" width="600" alt="गेम एसेट - एक कैरेक्टर कॉन्सेप्ट के आधार पर एक आइसोमेट्रिक रूम इलस्ट्रेशन बनाना - Image 2">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [十三不塔](https://x.com/shiisanpuutaa13)
+- **स्रोत:** [Twitter Post](https://x.com/shiisanpuutaa13/status/2012729009126416430)
+- **प्रकाशित:** 18 जनवरी 2026
+- **भाषाएं:** ja
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6680)**
+
+---
+
+### No. 120: गेम एसेट - 360-डिग्री इक्विरेक्टेंगुलर पैनोरमा प्रॉम्प्ट
+
+![Language-EN](https://img.shields.io/badge/Language-EN-blue)
+![Raycast](https://img.shields.io/badge/🚀-Raycast_Friendly-purple)
+
+#### 📖 विवरण
+
+एक अत्यधिक तकनीकी प्रॉम्प्ट जिसे एक सहज 360-डिग्री इक्विरेक्टेंगुलर पैनोरमा इमेज बनाने के लिए डिज़ाइन किया गया है, जो पूरे गोलाकार दृश्य में लगातार प्रकाश और संरचना के लिए अनुकूलित है। यह एक ऐतिहासिक दृश्य को निर्दिष्ट करता है और इसमें दृश्य कलाकृतियों जैसे सीम या दिशात्मक छाया को रोकने के नियम शामिल हैं, जिससे यह वर्चुअल रियलिटी वातावरण के लिए आदर्श बन जाता है।
+
+#### 📝 प्रॉम्पट
+
+```
+[SCENE] = {argument name="scene description" default="ट्रॉय, अनातोलिया, लगभग 12वीं शताब्दी ईसा पूर्व। ट्रोजन हॉर्स को शहर की दीवारों के अंदर खींचने के ठीक बाद के क्षण।"}
+
+21:9 आस्पेक्ट रेश्यो में 360-डिग्री इक्विरैक्टेंगुलर पैनोरमा बनाएं।
+सही इक्विरैक्टेंगुलर प्रोजेक्शन के साथ दृश्य को पूर्ण गोलाकार पैनोरमा के रूप में रेंडर करें।
+पूरे वातावरण को [SCENE] के आधार पर सख्ती से सेट करें।
+कैमरे को एक निश्चित दृष्टिकोण के साथ दृश्य के ठीक केंद्र में रखें।
+वातावरण को बिना किसी बाएं या दाएं किनारे के एक सतत, गोलाकार दुनिया के रूप में डिज़ाइन करें।
+सुनिश्चित करें कि पहले और आखिरी क्षैतिज किनारे पूरी तरह से संरेखित हों।
+वास्तुकला, लोगों और वस्तुओं को पूरे 360° दृश्य के चारों ओर समान रूप से वितरित करें।
+यथार्थवादी वास्तविक दुनिया की रोशनी, सामग्री और भौतिक व्यवहार का उपयोग करें।
+पूरे पैनोरमा में तीखा फोकस रखें।
+कोई प्रमुख प्रकाश दिशा के बिना एक समान प्राकृतिक दिन के उजाले का उपयोग करें।
+सुनिश्चित करें कि पूरे 360° पैनोरमा में प्रकाश की तीव्रता और रंग सुसंगत रहें।
+वातावरण को एक एकल सूर्य स्रोत के बजाय एक समान रूप से फैला हुआ आकाश गुंबद द्वारा प्रकाशित मानें।
+नरम वैश्विक छाया लागू करें जो किसी भी क्षैतिज दिशा का पक्ष न लें।
+दिशात्मक सूर्य के प्रकाश के ढाल से बचें जो सीम लाइटिंग बेमेल का कारण बन सकते हैं।
+आधुनिक तत्वों, UI ओवरले, बॉर्डर, फ्रेम, क्रॉप किए गए दृश्यों, फंतासी स्टाइलिंग या टूटे हुए पैनोरमा सीम से बचें।
+```
+
+#### 🖼️ उत्पन्न चित्र
+
+##### Image 1
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804204059_0knjxw_G-6FROjXwAAhlGv.jpg" width="600" alt="गेम एसेट - 360-डिग्री इक्विरेक्टेंगुलर पैनोरमा प्रॉम्प्ट - Image 1">
+</div>
+
+##### Image 2
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804204223_htd648_G-6FhchXQAAg2v9.jpg" width="600" alt="गेम एसेट - 360-डिग्री इक्विरेक्टेंगुलर पैनोरमा प्रॉम्प्ट - Image 2">
+</div>
+
+##### Image 3
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804204700_mp84c0_G-6FROdXEAA5Ebi.jpg" width="600" alt="गेम एसेट - 360-डिग्री इक्विरेक्टेंगुलर पैनोरमा प्रॉम्प्ट - Image 3">
+</div>
+
+##### Image 4
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804205830_ybuinq_G-3jkdbWIAA-73-.jpg" width="600" alt="गेम एसेट - 360-डिग्री इक्विरेक्टेंगुलर पैनोरमा प्रॉम्प्ट - Image 4">
+</div>
+
+##### Image 5
+
+<div align="center">
+<img src="https://cms-assets.youmind.com/media/1768804205613_2j0lcg_G-3iiIrWsAEbmso.jpg" width="600" alt="गेम एसेट - 360-डिग्री इक्विरेक्टेंगुलर पैनोरमा प्रॉम्प्ट - Image 5">
+</div>
+
+#### 📌 विवरण
+
+- **लेखक:** [Aimi Kōda](https://x.com/aimikoda)
+- **स्रोत:** [Twitter Post](https://x.com/aimikoda/status/2012694679628677523)
+- **प्रकाशित:** 18 जनवरी 2026
+- **भाषाएं:** en
+
+**[👉 अभी आज़माएं →](https://youmind.com/hi-IN/nano-banana-pro-prompts?id=6509)**
+
+---
+
+---
+
+## 📚 अधिक प्रॉम्पट्स उपलब्ध
+
+<div align="center">
+
+### 🎯 5898 और प्रॉम्पट्स यहां नहीं दिखाए गए हैं
+
+Due to GitHub's content length limitations, we can only display the first 120 regular prompts in this README.
+
+**[👉 हमारी वेब गैलरी में सभी प्रॉम्पट्स देखें](https://youmind.com/hi-IN/nano-banana-pro-prompts)**
+
+The gallery features:
+
+✨ सुंदर Masonry ग्रिड लेआउट
+
+🔍 पूर्ण-पाठ खोज और फ़िल्टर
+
+🌍 17 भाषाओं का समर्थन
+
+📱 मोबाइल-अनुकूलित अनुभव
+
+</div>
+
+---
+
+## 🤝 योगदान कैसे करें
+
+हम योगदान का स्वागत करते हैं! आप निम्नलिखित तरीकों से प्रॉम्पट्स जमा कर सकते हैं:
+
+### 🐛 GitHub Issue
+
+1. Click [**नया प्रॉम्पट जमा करें**](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/issues/new?template=submit-prompt.yml)
+2. प्रॉम्पट विवरण और छवि के साथ फॉर्म भरें
+3. जमा करें और टीम समीक्षा की प्रतीक्षा करें
+4. यदि अनुमोदित (हम `approved` लेबल जोड़ेंगे), तो यह स्वचालित रूप से CMS के साथ सिंक हो जाएगा
+5. आपका प्रॉम्पट 4 घंटे के भीतर README में दिखाई देगा
+
+**नोट:** गुणवत्ता नियंत्रण सुनिश्चित करने के लिए हम केवल GitHub Issues के माध्यम से जमा स्वीकार करते हैं।
+
+विस्तृत दिशानिर्देशों के लिए [CONTRIBUTING.md](docs/CONTRIBUTING.md) देखें।
+
+---
+
+## 📄 लाइसेंस
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) के तहत लाइसेंस प्राप्त।
+
+---
+
+## 🙏 आभार
+
+- [Payload CMS](https://payloadcms.com/)
+- [youmind.com](https://youmind.com)
+
+---
+
+## ⭐ स्टार इतिहास
+
+[![Star History Chart](https://api.star-history.com/svg?repos=YouMind-OpenLab/awesome-nano-banana-pro-prompts&type=Date)](https://star-history.com/#YouMind-OpenLab/awesome-nano-banana-pro-prompts&Date)
+
+---
+
+<div align="center">
+
+**[🌐 वेब गैलरी में देखें](https://youmind.com/hi-IN/nano-banana-pro-prompts)** •
+**[📝 एक प्रॉम्पट जमा करें](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/issues/new?template=submit-prompt.yml)** •
+**[⭐ इस रिपॉजिटरी को स्टार करें](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts)**
+
+<sub>🤖 यह README स्वचालित रूप से जेनरेट किया गया है। अंतिम अपडेट: 2026-01-20T20:38:16.925Z</sub>
+
+</div>
